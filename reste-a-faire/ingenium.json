@@ -1,7 +1,7 @@
 {
   "outil": "ingenium",
   "generated": "2026-11-27",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/ingenium",
@@ -13,7 +13,8 @@
   "categories": {
     "livraisons": "Livraisons du plan",
     "mise_en_service": "Mise en service",
-    "reprise_keystone": "Points repris de Keystone (selon ING-03)"
+    "reprise_keystone": "Points repris de Keystone (selon ING-03)",
+    "beta": "Bêta : décisions appliquées et données"
   },
   "history": [
     {
@@ -27,6 +28,10 @@
     {
       "date": "2026-11-27",
       "text": "IN-L1 fait (Ingenium#2, #3, #4) ; IN-L2 en cours : lot 2a fusionné (Ingenium#5 : registre, bascule depuis Keystone, tâches propres), lots 2b et 2c à suivre ; IN-S01 : déployé sur Coolify en démonstration ; IN-S02 : rôle et schéma créés par Matrix, liens à autoriser ; ING-29, ING-30 décidées, ING-31 à ING-35 ajoutées."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "IN-L2 avancé (Ingenium#6 : lot 2b ; Ingenium#8 : lots 2b-bis et 2c sur données fictives) ; IN-R107 et IN-R035 en cours (exports fictifs, PDM simulé ; le réel attend la DSI) ; IN-D1 fait (P-10, Orvane Industries, Ingenium#8, #9) ; IN-D2 fait (ING-29 ter, Ingenium#7) ; ING-36 à ING-47 ajoutées."
     }
   ],
   "items": [
@@ -77,8 +82,8 @@
       "category": "livraisons",
       "kind": "livraison",
       "priority": "prochaine_etape",
-      "status": "partiel",
-      "waiting_on": "Lots 2b (P&ID, assistant d’import, connecteur Codex) et 2c (miroir des plans, connecteur PDM / 3DX) ; ING-05, ING-09 ; vues de reprise (Keystone, Matrix)",
+      "status": "bloque_systeme_externe",
+      "waiting_on": "Exports réels (ING-D3 réelle) et connecteur PDM / 3DEXPERIENCE réel, après validation de la DSI ; vues de reprise (Keystone, Matrix)",
       "effort": "XL",
       "sources": [
         "docs/PLAN.md, livraison 2"
@@ -86,8 +91,8 @@
       "evidence": [],
       "progress": {
         "state": "en_cours",
-        "delivery": "Ingenium#5",
-        "note": "Lot 2a fusionné le 27 nov. 2026 (Ingenium#5) : registre d’ingénierie (Synthèse et quatre disciplines), bascule depuis Keystone (à blanc puis appliquée), tâches propres et libres publiées ; ING-31 à ING-35 par défaut. Suite : lots 2b et 2c."
+        "delivery": "Ingenium#5, #6, #8",
+        "note": "Lots 2a (Ingenium#5, 27 nov. 2026), 2b (Ingenium#6 : validation P&ID, connecteur Codex), 2b-bis et 2c (Ingenium#8 : assistant d’import des listes, miroir des plans, connecteur PDM simulé) fusionnés le 30 nov. 2026 sur les données fictives (P-10). Reste (docs/DELIVERY-2.md § 13) : exports réels, PDM / 3DX réel, nouvelle révision d’un livrable existant dans Codex, retrait d’un repère."
       }
     },
     {
@@ -219,7 +224,7 @@
       "kind": "integration",
       "priority": "a_decider",
       "status": "bloque_systeme_externe",
-      "waiting_on": "ING-03, ING-09 ; accès PDM / 3DX validé par la DSI",
+      "waiting_on": "Accès PDM / 3DX validé par la DSI",
       "effort": "L",
       "sources": [
         "reste-a-faire/keystone.json, R-035",
@@ -227,9 +232,9 @@
       ],
       "evidence": [],
       "progress": {
-        "state": "a_faire",
-        "delivery": null,
-        "note": ""
+        "state": "en_cours",
+        "delivery": "Ingenium#8",
+        "note": "Miroir des plans et connecteur PDM simulé (INGENIUM_PDM off | simulation, tâche pdm-sync). Reste le connecteur réel, l’aperçu PDF et « Ouvrir dans le PDM »."
       },
       "aliases": [
         "R-035"
@@ -265,17 +270,17 @@
       "category": "reprise_keystone",
       "kind": "fonction",
       "priority": "a_decider",
-      "status": "bloque_attente_proprietaire",
-      "waiting_on": "ING-03, ING-04 ; données ING-D3",
+      "status": "bloque_systeme_externe",
+      "waiting_on": "Exports réels de l’entreprise (ING-D3) ; validation de la DSI",
       "effort": "XL",
       "sources": [
         "reste-a-faire/keystone.json, R-107"
       ],
       "evidence": [],
       "progress": {
-        "state": "a_faire",
-        "delivery": null,
-        "note": ""
+        "state": "en_cours",
+        "delivery": "Ingenium#8",
+        "note": "Lecteurs CSV / XML et correspondance de colonnes construits sur des exports natifs fictifs (src/domain/list-import.ts, tests/fixtures/native-exports/). Reste : lecteurs des exports réels (classeur .xlsx, export Openness complet de TIA Portal)."
       },
       "aliases": [
         "R-107"
@@ -303,6 +308,52 @@
       "aliases": [
         "R-214"
       ]
+    },
+    {
+      "evidence": [
+        "src/server/db/seed/fictitious/"
+      ],
+      "id": "IN-D1",
+      "title": "Bêta sur données fictives : entreprise Orvane Industries (P-10)",
+      "description": "ING-21 et ING-D1 à ING-D5 : bureaux d’études, règles de cohérence, outils et exports natifs, liste type du pack, fichier de numérotation des articles fictifs ; pas d’équipe pilote réelle pendant la bêta.",
+      "category": "beta",
+      "kind": "donnees",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "M",
+      "sources": [
+        "docs/DECISIONS.md, P-10 (30 nov. 2026)",
+        "docs/DONNEES.md"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Ingenium#8, #9",
+        "note": "Fusionné le 30 nov. 2026. Les données réelles remplaceront les fictives quand le propriétaire les donnera."
+      }
+    },
+    {
+      "evidence": [
+        "isKeystoneDirector (src/domain/confidential.ts)",
+        "Viewer.keystoneDirector"
+      ],
+      "id": "IN-D2",
+      "title": "Le directeur de portefeuille de Keystone voit les projets confidentiels (ING-29 ter)",
+      "description": "Même règle que CF-1 de Keystone : le rôle Keystone director en vigueur dans clavis.pub_acces passe la barrière de tout projet confidentiel, sans devenir membre de l’équipe.",
+      "category": "beta",
+      "kind": "decision_a_appliquer",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "docs/DECISIONS.md, ING-29 ter (30 nov. 2026)"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Ingenium#7",
+        "note": "Fusionné le 30 nov. 2026."
+      }
     }
   ]
 }

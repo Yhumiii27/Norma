@@ -1,7 +1,7 @@
 {
   "outil": "arche",
   "generated": "2026-10-22",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "branch": "claude/brave-curie-chxbck",
   "origine": {
     "depot": "Yhumiii27/Arche",
@@ -256,6 +256,10 @@
     {
       "date": "2026-11-27",
       "text": "AR-N06 fait (Arche#67, suite Atrium, Norma 3.1.0) ; AR-N07 ajouté et fait (Arche#68 : identifiants stockés renommés, API v2) ; AR-025 : contrat de dépôt de Codex en service suivi (Arche#66)."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "AR-002 et AR-003 faits (Arche#69 : bêta sur données fictives, groupe Orvane Industries, D-1 à D-8 appliquées ; `db:demo-topup` passé sur le serveur) ; AR-054 (données réelles au déploiement général) et AR-055 (demande M-20 à Matrix, brouillon) ajoutés."
     }
   ],
   "items": [
@@ -287,17 +291,17 @@
       "category": "cadrage_decisions",
       "kind": "decision",
       "priority": "a_decider",
-      "status": "bloque_attente_proprietaire",
-      "waiting_on": "Responsable produit",
+      "status": "non_commence",
+      "waiting_on": "",
       "effort": "S",
       "sources": [
         "docs/DECISIONS.md"
       ],
       "evidence": [],
       "progress": {
-        "state": "en_cours",
-        "note": "22 oct. 2026 : réponse par défaut confirmée pour 51 questions. Restent N-26 à N-35 et les données D-1 à D-8. 2 nov. 2026 : réponse par défaut confirmée pour N-26 à N-38 ; toutes les questions sont tranchées. Restent les données D-1 à D-8.",
-        "delivery": null
+        "state": "fait",
+        "delivery": "Arche#69",
+        "note": "22 oct. 2026 : réponse par défaut confirmée pour 51 questions. Restent N-26 à N-35 et les données D-1 à D-8. 2 nov. 2026 : réponse par défaut confirmée pour N-26 à N-38 ; toutes les questions sont tranchées. Restent les données D-1 à D-8. 30 nov. 2026 : les données D-1 à D-8 sont répondues (« La beta ne doit avoir que des données fictives ») et appliquées (Arche#69, jeu de démonstration du groupe fictif Orvane Industries) ; plus aucune question ouverte."
       }
     },
     {
@@ -307,17 +311,17 @@
       "category": "cadrage_decisions",
       "kind": "donnees",
       "priority": "a_decider",
-      "status": "bloque_attente_proprietaire",
-      "waiting_on": "Responsable produit / DAF groupe",
+      "status": "non_commence",
+      "waiting_on": "",
       "effort": "S",
       "sources": [
         "docs/DECISIONS.md C-5, N-22"
       ],
       "evidence": [],
       "progress": {
-        "state": "a_faire",
-        "note": "Attendu dans le questionnaire : D-1 (filiales), D-2 (sites), D-3 (COPIL GPI), D-4 (premiers comptes).",
-        "delivery": null
+        "state": "fait",
+        "delivery": "Arche#69",
+        "note": "Pour la bêta : données fictives (30 nov. 2026, D-1 à D-8) — filiales APM, SAI, SMC dans trois pays, quatre sites avec leur code au format de Matrix (sites.matrix_code, migration 0038), COPIL GPI, comptes, matrice de délégation, liste du pack, définitions RSPDI / ASPD, relevé de l’existant (Arche#69) ; `db:demo-topup` passé sur le serveur de démonstration le 30 nov. 2026. Données réelles au déploiement général : AR-054."
       }
     },
     {
@@ -1585,6 +1589,47 @@
         "state": "fait",
         "delivery": "Arche#68",
         "note": "Migration 0037_atrium_stored_names ; clé de rôle renommée côté Clavis (Clavis#21) et dans la fiche d’opération de Matrix (Matrix#108) ; M-16 sans objet (aucune vue pub_ ne lit ces colonnes). Déployer Arche avant Clavis."
+      }
+    },
+    {
+      "evidence": [],
+      "id": "AR-054",
+      "title": "Données réelles des filiales au déploiement général",
+      "description": "La bêta ne tient que les données fictives du groupe Orvane Industries (D-1 à D-8, 30 nov. 2026). Au déploiement général, charger les données réelles (filiales, sites, COPIL GPI, comptes, matrice de délégation, pack, définitions HS, relevé de l’existant) avec ARCHE_SEED=production (PILOTE.md § 6).",
+      "category": "cadrage_decisions",
+      "kind": "donnees",
+      "priority": "plus_tard",
+      "status": "bloque_attente_proprietaire",
+      "waiting_on": "Décision du propriétaire de sortir de la bêta ; données réelles",
+      "effort": "S",
+      "sources": [
+        "docs/DECISIONS.md § 6 (30 nov. 2026)",
+        "docs/PILOTE.md § 6"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": null,
+        "note": ""
+      }
+    },
+    {
+      "evidence": [],
+      "id": "AR-055",
+      "title": "Demande M-20 à Matrix : sites des filiales fictives dans le référentiel de démonstration",
+      "description": "Ajouter au référentiel de démonstration de Matrix (matrix.pub_sites) les sites kenitra (APM), thies et kaolack (SAI), dont Arche porte déjà le code (sites.matrix_code) ; smc existe déjà.",
+      "category": "cadrage_decisions",
+      "kind": "demande_outil",
+      "priority": "prochaine_etape",
+      "status": "bloque_attente_proprietaire",
+      "waiting_on": "« validé » du propriétaire pour porter M-20 dans le REQUESTS.md de Matrix",
+      "effort": "S",
+      "sources": [
+        "docs/DEMANDES-MATRIX.md, M-20 (brouillon, 30 nov. 2026)"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": null,
+        "note": "Brouillon rédigé avec Arche#69."
       }
     }
   ]

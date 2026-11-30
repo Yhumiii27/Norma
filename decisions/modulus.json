@@ -104,10 +104,10 @@
         "Chacun tient ses clients"
       ],
       "bloque": "L3",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "other",
-        "note": "Modulus doit être notre CRM, il tient donc toute la partie commerciale et la liste des clients qu'il fournit a Keystone — Développement lancé le 30/11/2026.",
+        "note": "Modulus doit être notre CRM, il tient donc toute la partie commerciale et la liste des clients qu'il fournit a Keystone — Développement lancé le 30/11/2026. — Appliqué : Modulus#9 (registre des clients, docs/spec/07-crm.md).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -126,10 +126,10 @@
         "La filiale intermédiaire saisit toujours la demande"
       ],
       "bloque": "L4",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "default",
-        "note": "",
+        "note": "Appliqué : inchangé depuis la livraison 1.",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -449,10 +449,10 @@
       "contexte": "Liste des filiales et de leurs pays (à saisir de préférence dans le référentiel de Matrix, qui fait foi). Modèle : docs/donnees/00-filiales-pays.csv. Détail : docs/DONNEES.md.",
       "aide": "Indiquez où trouver la donnée (fichier, outil, personne) ou collez-la ici ; le fichier complet se dépose dans Codex",
       "bloque": "L1",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : Modulus#9, #10 (jeu fictif du groupe Orvane Industries).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -467,10 +467,10 @@
       "contexte": "Ce qui manque ou diffère du catalogue de Keystone (repris automatiquement). Modèle : docs/donnees/01-machines-standard.csv. Détail : docs/DONNEES.md.",
       "aide": "Indiquez où trouver la donnée (fichier, outil, personne) ou collez-la ici ; le fichier complet se dépose dans Codex",
       "bloque": "L2",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : Modulus#9, #10 (jeu fictif du groupe Orvane Industries).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -485,10 +485,10 @@
       "contexte": "Liste de départ de D-6. Modèle : docs/donnees/02-caracteristiques-par-type.csv. Détail : docs/DONNEES.md.",
       "aide": "Indiquez où trouver la donnée (fichier, outil, personne) ou collez-la ici ; le fichier complet se dépose dans Codex",
       "bloque": "L2",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : Modulus#9, #10 (jeu fictif du groupe Orvane Industries).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -503,10 +503,10 @@
       "contexte": "Options, catégories, prix indicatif, délai. Modèle : docs/donnees/03-options.csv. Détail : docs/DONNEES.md.",
       "aide": "Indiquez où trouver la donnée (fichier, outil, personne) ou collez-la ici ; le fichier complet se dépose dans Codex",
       "bloque": "L2",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : Modulus#9, #10 (jeu fictif du groupe Orvane Industries).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -521,10 +521,10 @@
       "contexte": "Exclut, impose, obligatoire si, une parmi. Modèle : docs/donnees/04-regles-options.csv. Détail : docs/DONNEES.md.",
       "aide": "Indiquez où trouver la donnée (fichier, outil, personne) ou collez-la ici ; le fichier complet se dépose dans Codex",
       "bloque": "L2",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : Modulus#9, #10 (jeu fictif du groupe Orvane Industries).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -539,10 +539,10 @@
       "contexte": "Machines et options (options en delta), articles par code Keystone. Modèle : docs/donnees/05-bom-standard.csv. Détail : docs/DONNEES.md.",
       "aide": "Indiquez où trouver la donnée (fichier, outil, personne) ou collez-la ici ; le fichier complet se dépose dans Codex",
       "bloque": "L2",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : Modulus#9, #10 (jeu fictif du groupe Orvane Industries).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -557,10 +557,10 @@
       "contexte": "Modèle : docs/donnees/06-budgets-et-taux.csv. Détail : docs/DONNEES.md.",
       "aide": "Indiquez où trouver la donnée (fichier, outil, personne) ou collez-la ici ; le fichier complet se dépose dans Codex",
       "bloque": "L2",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : Modulus#9, #10 (jeu fictif du groupe Orvane Industries).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -575,10 +575,10 @@
       "contexte": "Modèle : docs/donnees/07-grilles-de-prix.csv. Détail : docs/DONNEES.md.",
       "aide": "Indiquez où trouver la donnée (fichier, outil, personne) ou collez-la ici ; le fichier complet se dépose dans Codex",
       "bloque": "L2",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : Modulus#9, #10 (jeu fictif du groupe Orvane Industries).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -593,10 +593,10 @@
       "contexte": "Prospects et contacts commerciaux (les clients connus sont lus dans Keystone). Modèle : docs/donnees/08-clients-et-prospects.csv. Détail : docs/DONNEES.md.",
       "aide": "Indiquez où trouver la donnée (fichier, outil, personne) ou collez-la ici ; le fichier complet se dépose dans Codex",
       "bloque": "L3",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : Modulus#9, #10 (jeu fictif du groupe Orvane Industries).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -611,10 +611,10 @@
       "contexte": "Projets livrés des dernières années, avec leurs options spécifiques et leur coût réel. Modèle : docs/donnees/09-affaires-passees.csv. Détail : docs/DONNEES.md.",
       "aide": "Indiquez où trouver la donnée (fichier, outil, personne) ou collez-la ici ; le fichier complet se dépose dans Codex",
       "bloque": "L6",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : Modulus#9, #10 (jeu fictif du groupe Orvane Industries).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -629,13 +629,142 @@
       "contexte": "Tronc commun et questions par type × catégorie. Modèle : docs/donnees/10-questions-cotation.csv. Détail : docs/DONNEES.md.",
       "aide": "Indiquez où trouver la donnée (fichier, outil, personne) ou collez-la ici ; le fichier complet se dépose dans Codex",
       "bloque": "L4",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : Modulus#9, #10 (jeu fictif du groupe Orvane Industries).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
+    },
+    {
+      "id": "modulus:D-18",
+      "ref": "D-18",
+      "outil": "modulus",
+      "groupe": "droits",
+      "nature": "question",
+      "titre": "Qui voit les contacts et le journal d’activité des clients ?",
+      "contexte": "Registre des clients (D-16, Modulus#9) : contacts professionnels et journal d’activité de chaque client.",
+      "proposition": "Commerciaux, direction commerciale, direction générale, chiffreurs.",
+      "alternatives": [
+        "Tout Modulus.",
+        "Commerciaux et direction commerciale seulement."
+      ],
+      "bloque": "MO-C1",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "modulus:D-19",
+      "ref": "D-19",
+      "outil": "modulus",
+      "groupe": "droits",
+      "nature": "question",
+      "titre": "Un commercial modifie-t-il tous les clients, ou seulement ceux dont il est le chargé d’affaires ?",
+      "contexte": "Registre des clients (D-16) : chaque client a un chargé d’affaires.",
+      "proposition": "Tous (le chargé d’affaires est indiqué sur la fiche) ; l’archivage est réservé à la direction commerciale.",
+      "alternatives": [
+        "Les siens seulement, la direction commerciale tous."
+      ],
+      "bloque": "MO-C1",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "modulus:D-20",
+      "ref": "D-20",
+      "outil": "modulus",
+      "groupe": "affaires",
+      "nature": "question",
+      "titre": "modulus.pub_clients publie-t-elle les prospects ?",
+      "contexte": "La liste des clients est donnée à Keystone et aux autres outils par modulus.pub_clients (requête de référence, demande M-3).",
+      "proposition": "Oui, avec leur statut (prospect / client) et les clients archivés (date d’archivage).",
+      "alternatives": [
+        "Clients seulement."
+      ],
+      "bloque": "MO-C2",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "modulus:D-21",
+      "ref": "D-21",
+      "outil": "modulus",
+      "groupe": "affaires",
+      "nature": "question",
+      "titre": "Publier un contact à Keystone (livraison, réception) ?",
+      "contexte": "modulus.pub_clients ne publie aujourd’hui aucun contact.",
+      "proposition": "Non : aucun contact dans les publications.",
+      "alternatives": [
+        "Le contact principal (nom, fonction, e-mail et téléphone professionnels)."
+      ],
+      "bloque": "MO-C2",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "modulus:D-22",
+      "ref": "D-22",
+      "outil": "modulus",
+      "groupe": "affaires",
+      "nature": "question",
+      "titre": "Reprise des clients de Keystone",
+      "contexte": "Spec 07 § 6 : une seule source par objet ; Keystone lira ses clients dans Modulus.",
+      "proposition": "Import unique et journalisé de keystone.pub_clients, rapproché par code3 puis par nom, avant que Keystone ne lise Modulus.",
+      "alternatives": [
+        "Saisie à la main dans Modulus."
+      ],
+      "bloque": "MO-C2",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "modulus:D-23",
+      "ref": "D-23",
+      "outil": "modulus",
+      "groupe": "data",
+      "nature": "question",
+      "titre": "Quand Modulus reçoit-il les données réelles (DATA-0 à DATA-10) ?",
+      "contexte": "La bêta n’a que des données fictives (réponse du 30 nov. 2026).",
+      "proposition": "À la sortie de la bêta, sur décision du propriétaire, par import journalisé des modèles de docs/donnees/ ; d’ici là, données fictives seulement.",
+      "alternatives": [
+        "Dès qu’un fichier est fourni."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "modulus:D-24",
+      "ref": "D-24",
+      "outil": "modulus",
+      "groupe": "affaires",
+      "nature": "question",
+      "titre": "Remplacer la valeur de segment « explosives » par une valeur neutre partout (Modulus, Keystone, publications) ?",
+      "contexte": "Le segment de client admet encore la valeur explosives (Modulus#9) ; les lignes de démonstration portent déjà « other » (Modulus#10). La remplacer demande une migration de Modulus, le changement de la publication modulus.pub_clients par Matrix et Keystone s’il reprend la valeur.",
+      "proposition": "Oui.",
+      "alternatives": [
+        "Non : garder la valeur."
+      ],
+      "bloque": "MO-C4",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "modulus:D-25",
+      "ref": "D-25",
+      "outil": "modulus",
+      "groupe": "data",
+      "nature": "question",
+      "titre": "Aligner les filiales du jeu de démonstration de Modulus sur celles d’Arche ?",
+      "contexte": "Arche a APM, SAI, SMC ; Modulus a APM, SAI et aussi BOR, AUS, KWE, ELA, sans SMC.",
+      "proposition": "Oui.",
+      "alternatives": [
+        "Non : chaque outil garde son jeu."
+      ],
+      "bloque": "MO-C5",
+      "statut": "ouverte",
+      "reponse": null
     }
   ]
 }

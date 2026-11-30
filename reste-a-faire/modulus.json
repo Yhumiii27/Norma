@@ -1,7 +1,7 @@
 {
   "outil": "modulus",
   "generated": "2026-11-24",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/Modulus",
@@ -12,7 +12,8 @@
   "echelle_effort": "non estimé",
   "categories": {
     "livraisons": "Livraisons du plan",
-    "alignement_norma": "Alignement Norma"
+    "alignement_norma": "Alignement Norma",
+    "beta": "Bêta : CRM, décisions appliquées et données"
   },
   "history": [
     {
@@ -42,6 +43,10 @@
     {
       "date": "2026-11-27",
       "text": "MO-N03 fait (Modulus#8, suite Atrium)."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "MO-C1 et MO-C3 faits (Modulus#9 : CRM D-16, données fictives DATA-0 à DATA-10, D-18 à D-23 ajoutées ; Modulus#10 : Orvane Industries, activité neutralisée) ; ajoutés : MO-C2 (reprise des clients, M-3 et K-4), MO-C4 (segment explosives, D-24), MO-C5 (filiales alignées sur Arche, D-25), MO-C6 (recharge du serveur, « validé » attendu)."
     }
   ],
   "items": [
@@ -268,6 +273,137 @@
         "state": "fait",
         "delivery": "Modulus#8",
         "note": "Suite Atrium adoptée : copie de Norma 3.1.0, cookie atrium-theme (ancien nom lu à défaut), plus aucune appellation de l'ancienne suite ni de l'entreprise (Modulus#8, 27 nov. 2026)."
+      }
+    },
+    {
+      "evidence": [
+        "src/domain/crm.ts",
+        "src/features/crm/",
+        "migrations 0002, 0003"
+      ],
+      "id": "MO-C1",
+      "title": "Registre des clients : Modulus est le CRM du groupe (D-16)",
+      "description": "Clients et prospects, sites, contacts professionnels, chargé d’affaires, journal d’activité en ajout seul ; un prospect devient client à sa première commande ; liste publiée par la requête de référence modulus.pub_clients (quatre premières colonnes de keystone.pub_clients).",
+      "category": "beta",
+      "kind": "decision_a_appliquer",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "L",
+      "sources": [
+        "docs/DECISIONS.md § 4 bis (30 nov. 2026)",
+        "docs/spec/07-crm.md",
+        "docs/DELIVERY-1.md § 6"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Modulus#9",
+        "note": "Fusionné le 30 nov. 2026 ; D-18 à D-23 ajoutées, réponses par défaut appliquées."
+      }
+    },
+    {
+      "evidence": [],
+      "id": "MO-C2",
+      "title": "Clients : reprise de Keystone et publication (demandes M-3, K-4)",
+      "description": "Reprise unique et journalisée de keystone.pub_clients (D-22), lecture de matrix.pub_filiales pour contrôler le code de filiale, publication modulus.pub_clients par Matrix (M-3), Keystone qui lit ses clients dans Modulus (K-4).",
+      "category": "beta",
+      "kind": "integration",
+      "priority": "prochaine_etape",
+      "status": "bloque_attente_proprietaire",
+      "waiting_on": "« validé » du propriétaire pour M-3 (Matrix) et K-4 (Keystone)",
+      "effort": "M",
+      "sources": [
+        "docs/DEMANDES.md, M-3 et K-4 (brouillons)",
+        "docs/DELIVERY-1.md § 6"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": null,
+        "note": ""
+      }
+    },
+    {
+      "evidence": [],
+      "id": "MO-C3",
+      "title": "Bêta sur données fictives : groupe Orvane Industries (DATA-0 à DATA-10)",
+      "description": "Jeu de démonstration fictif enrichi (clients, sites, contacts, activités, affaires, configurations vendues) ; activité du groupe décrite de façon neutre.",
+      "category": "beta",
+      "kind": "donnees",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "M",
+      "sources": [
+        "docs/DECISIONS.md § 4 bis",
+        "docs/DONNEES.md, « Jeu de démonstration »"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Modulus#9, #10",
+        "note": "Fusionné le 30 nov. 2026. Données réelles : D-23 (à la sortie de la bêta)."
+      }
+    },
+    {
+      "evidence": [],
+      "id": "MO-C4",
+      "title": "Remplacer la valeur de segment `explosives` par une valeur neutre",
+      "description": "Le segment de client garde la valeur `explosives` (src/domain/vocab.ts, contrainte de drizzle/0002_crm.sql, spec 07). La remplacer partout par une valeur neutre : nouvelle migration de Modulus (contrainte et lignes), publication modulus.pub_clients chez Matrix, et Keystone s’il reprend la valeur.",
+      "category": "beta",
+      "kind": "alignement",
+      "priority": "prochaine_etape",
+      "status": "bloque_attente_proprietaire",
+      "waiting_on": "Question D-24 ; puis Matrix (publication) et Keystone",
+      "effort": "S",
+      "sources": [
+        "src/domain/vocab.ts (CUSTOMER_SEGMENTS)",
+        "docs/spec/07-crm.md",
+        "PR Modulus#10"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": null,
+        "note": "Modulus#10 a déjà mis le segment « other » sur les lignes de démonstration ; la valeur reste admise par la base."
+      }
+    },
+    {
+      "evidence": [],
+      "id": "MO-C5",
+      "title": "Aligner les filiales du jeu de démonstration sur celles d’Arche",
+      "description": "Modulus a APM et SAI comme Arche, mais pas SMC, et a BOR, AUS, KWE, ELA qu’Arche n’a pas.",
+      "category": "beta",
+      "kind": "donnees",
+      "priority": "prochaine_etape",
+      "status": "bloque_attente_proprietaire",
+      "waiting_on": "Question D-25",
+      "effort": "S",
+      "sources": [
+        "src/server/db/seed/crm-demo.ts",
+        "Arche docs/DECISIONS.md § 6"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": null,
+        "note": ""
+      }
+    },
+    {
+      "evidence": [],
+      "id": "MO-C6",
+      "title": "Recharger le jeu de démonstration sur le serveur de Modulus",
+      "description": "Remplacer les données de démonstration du serveur par le jeu d’Orvane Industries (suppression puis nouveau chargement).",
+      "category": "beta",
+      "kind": "exploitation",
+      "priority": "prochaine_etape",
+      "status": "bloque_attente_proprietaire",
+      "waiting_on": "« validé » du propriétaire (suppression de données, REGLES § 10)",
+      "effort": "S",
+      "sources": [
+        "deploy/README.md"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": null,
+        "note": ""
       }
     }
   ]

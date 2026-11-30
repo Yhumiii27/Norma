@@ -21,12 +21,12 @@
         "(c) Oui, réservation indicative : la mention prévient sans refuser le dépôt."
       ],
       "bloque": "CX-020",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "other",
-        "date": "2026-11-27",
+        "date": "2026-11-30",
         "source": "page Suivi Atrium",
-        "note": "Réponse en cours de saisie, apparemment inachevée (dernière lecture le 27 nov. 2026, 11 h 12) : « La personne qui modifie un document doit bloquer la modification par d'autres personnes et une autre demande d modification ne peut être ouverte sur un même document si une modification est déjà en cours.\nSi plusieurs personnes doivent travailler sur le document a modifier alors ils se partageront le document dans un onedrive que l'on ne gère pas pour travailler a plusieurs sur le document. Seule la personne qui »"
+        "note": "« La personne qui modifie un document doit bloquer la modification par d’autres personnes et une autre demande de modification ne peut être ouverte sur un même document si une modification est déjà en cours. Si plusieurs personnes doivent travailler sur le document à modifier alors ils se partageront le document dans un OneDrive que l’on ne gère pas pour travailler à plusieurs sur le document. Seule la personne qui est « propriétaire de la modification » pourra remettre le fichier en base et lancer le workflow de validation. » — Appliqué : Codex#45 (D-34)."
       }
     },
     {
@@ -42,10 +42,10 @@
         "Une durée (préciser en note, par exemple 5 jours ouvrés)."
       ],
       "bloque": "O-12",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "default",
-        "note": "Développement lancé le 30/11/2026. (O-12)",
+        "note": "Développement lancé le 30/11/2026. (O-12) — Appliqué : Codex#45 (D-34).",
         "date": "2026-11-27",
         "source": "page Suivi Atrium"
       }
@@ -63,10 +63,10 @@
         "Oui : la réservation l’emporte, le modificateur attend la libération."
       ],
       "bloque": "O-12",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "default",
-        "note": "Développement lancé le 30/11/2026. (O-12)",
+        "note": "Développement lancé le 30/11/2026. (O-12) — Appliqué : Codex#45 (D-34).",
         "date": "2026-11-27",
         "source": "page Suivi Atrium"
       }
@@ -81,10 +81,10 @@
       "contexte": "Cursus dépose les pièces justificatives dans Codex (type DPE, catégories). Chaque catégorie doit porter sa durée de conservation, validée par le DPO.",
       "aide": "Catégorie ; durée ; point de départ (fin de contrat, date de la pièce…)",
       "bloque": "CU-037",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "Fait un inventaire des documents et applique la durée de conservation légale pour chacun d'entre eux. — Développement lancé le 30/11/2026.",
+        "note": "Fait un inventaire des documents et applique la durée de conservation légale pour chacun d'entre eux. — Développement lancé le 30/11/2026. — Appliqué : Codex#45 (D-35, docs/conservation-legale.md) ; 9 types et 9 catégories à confirmer par le juriste.",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -106,7 +106,7 @@
       "statut": "repondue",
       "reponse": {
         "choix": "default",
-        "note": "",
+        "note": "Reportée (D-35) : décidée, non construite (CX-135).",
         "date": "2026-11-27",
         "source": "page Suivi Atrium"
       }

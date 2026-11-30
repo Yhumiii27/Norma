@@ -54,10 +54,10 @@
         "Oui, le directeur voit tous les projets confidentiels."
       ],
       "bloque": "R-216",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "alt1",
-        "note": "Alternative retenue : Oui, le directeur voit tous les projets confidentiels. — Développement lancé le 30/11/2026.",
+        "note": "Alternative retenue : Oui, le directeur voit tous les projets confidentiels. — Développement lancé le 30/11/2026. — Appliqué : Keystone#93 ; même règle dans Ingenium (ING-29 ter, Ingenium#7) et Codex (D-33, Codex#46).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       },

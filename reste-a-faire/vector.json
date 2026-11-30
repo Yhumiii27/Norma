@@ -1,7 +1,7 @@
 {
   "outil": "vector",
   "generated": "2026-11-24",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/vector",
@@ -12,7 +12,8 @@
   "echelle_effort": "non estimé",
   "categories": {
     "livraisons": "Livraisons du plan",
-    "alignement_norma": "Alignement Norma"
+    "alignement_norma": "Alignement Norma",
+    "beta": "Bêta : décisions appliquées et données"
   },
   "history": [
     {
@@ -46,6 +47,10 @@
     {
       "date": "2026-11-27",
       "text": "VE-N03 fait (Vector#4, suite Atrium)."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "VE-D1 à VE-D3 faits (Vector#5 : réponses du 30 nov. 2026, D-3 pièces de rechange par Modulus et chrono, D-2 / D-9 / T-4 / U-3 construits, DA-1 à DA-8 données fictives ; Vector#6 : Orvane Industries) ; VE-D4 (demandes DK-3, DMO-1, DM-3) et VE-D5 (recharge du serveur) attendent le « validé »."
     }
   ],
   "items": [
@@ -252,6 +257,110 @@
         "state": "fait",
         "delivery": "Vector#4",
         "note": "Suite Atrium adoptée : copie de Norma 3.1.0, cookie atrium-theme (ancien nom lu à défaut), plus aucune appellation de l'ancienne suite ni de l'entreprise (Vector#4, 27 nov. 2026)."
+      }
+    },
+    {
+      "evidence": [
+        "src/domain/requests.ts",
+        "migration 0002_spare_parts_modulus"
+      ],
+      "id": "VE-D1",
+      "title": "Pièces de rechange par Modulus et numéro du chrono des projets (D-3)",
+      "description": "Une demande « pièce de rechange » porte l’affaire Modulus (AF-AAAA-NNNN), la lettre de l’offre, la commande du client et un numéro pris dans le chrono des projets sans projet Keystone (shipment_requests.project_source = chrono).",
+      "category": "beta",
+      "kind": "decision_a_appliquer",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "M",
+      "sources": [
+        "docs/DECISIONS.md § 2 (30 nov. 2026)",
+        "docs/DELIVERY-1.md § 5"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Vector#5",
+        "note": "Fusionné le 30 nov. 2026. Le numéro est saisi et contrôlé par sa forme en attendant l’API de réservation du chrono de Keystone (DK-3, VE-D4) ; références Modulus en lecture seule tant que Modulus ne publie pas ses commandes de pièces (DMO-1)."
+      }
+    },
+    {
+      "evidence": [],
+      "id": "VE-D2",
+      "title": "Réponses par défaut construites : D-2, D-9, T-4, U-3",
+      "description": "D-2 enlèvement d’une commande d’achat (Incoterm E ou F, n° de commande) ; D-9 criblage valable six mois ; T-4 réception confirmée par le demandeur hors projet Keystone ; U-3 liste des autres expéditions sans détail.",
+      "category": "beta",
+      "kind": "decision_a_appliquer",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "docs/DECISIONS.md § 2 (30 nov. 2026)"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Vector#5",
+        "note": "Toutes les questions de Vector sont décidées (30 nov. 2026) ; D-13 (CO₂) : « plus tard »."
+      }
+    },
+    {
+      "evidence": [],
+      "id": "VE-D3",
+      "title": "Bêta sur données fictives : entreprise Orvane Industries (DA-1 à DA-8)",
+      "description": "Jeu de démonstration réécrit pour l’entreprise fictive commune à la suite ; les modèles docs/donnees/*.csv restent pour la mise en service réelle.",
+      "category": "beta",
+      "kind": "donnees",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "docs/DECISIONS.md § 2 (DA-1 à DA-8)"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Vector#5, #6",
+        "note": "Fusionné le 30 nov. 2026."
+      }
+    },
+    {
+      "evidence": [],
+      "id": "VE-D4",
+      "title": "Demandes DK-3 (Keystone), DMO-1 (Modulus) et DM-3 mise à jour (Matrix)",
+      "description": "DK-3 : API de réservation d’un numéro du chrono des projets ; DMO-1 : publication des commandes de pièces de rechange de Modulus ; DM-3 : publications de Vector mises à jour (colonnes de pub_demandes en fin).",
+      "category": "beta",
+      "kind": "demande_outil",
+      "priority": "prochaine_etape",
+      "status": "bloque_attente_proprietaire",
+      "waiting_on": "« validé » du propriétaire pour porter les demandes dans les REQUESTS.md de Keystone, Modulus et Matrix",
+      "effort": "S",
+      "sources": [
+        "docs/DEMANDES.md (brouillons, 30 nov. 2026)"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": null,
+        "note": "Brouillons rédigés avec Vector#5."
+      }
+    },
+    {
+      "evidence": [],
+      "id": "VE-D5",
+      "title": "Recharger le jeu de démonstration sur le serveur de Vector",
+      "description": "Le serveur de démonstration tient encore l’ancien jeu ; le remplacer par celui d’Orvane Industries (suppression des données de démonstration puis nouveau chargement).",
+      "category": "beta",
+      "kind": "exploitation",
+      "priority": "prochaine_etape",
+      "status": "bloque_attente_proprietaire",
+      "waiting_on": "« validé » du propriétaire (suppression de données, REGLES § 10)",
+      "effort": "S",
+      "sources": [
+        "docs/DELIVERY-1.md § 5"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": null,
+        "note": ""
       }
     }
   ]
