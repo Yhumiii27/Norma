@@ -1,7 +1,7 @@
 {
   "outil": "keystone",
   "generated": "2026-10-10",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "branch": "main-2a2fep",
   "origine": {
     "depot": "Yhumiii27/Keystone",
@@ -382,6 +382,10 @@
     {
       "date": "2026-11-27",
       "text": "R-N06 fait (Keystone#88, suite Atrium) ; R-N07 fait (Keystone#89 « clé en main », #91 code stocké lump_sum_turnkey, migration 0085) ; R-216 ajouté : confidentialité des projets et équipe du projet (Keystone#90, migration 0086), publications à appliquer par Matrix ; questions CF-1 à CF-3 ajoutées."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "R-216 : CF-1 appliquée (Keystone#93, le directeur de portefeuille voit les projets confidentiels)."
     }
   ],
   "items": [
@@ -6702,8 +6706,8 @@
       ],
       "progress": {
         "state": "en_cours",
-        "delivery": "Keystone#90",
-        "note": "Construit et fusionné le 27 nov. 2026 (Keystone#90) : niveau normal | confidentiel fixé par les responsables du projet, projet confidentiel absent pour les autres de toute liste, recherche, export et total ; choix par défaut CF-1 (un directeur non membre ne le voit pas), CF-2, CF-3 (limite connue : quelques compteurs globaux calculés sur toute l’entreprise). Reste : publications appliquées par Matrix."
+        "delivery": "Keystone#90, #93",
+        "note": "Construit et fusionné le 27 nov. 2026 (Keystone#90) : niveau normal | confidentiel fixé par les responsables du projet, projet confidentiel absent pour les autres de toute liste, recherche, export et total ; choix par défaut CF-1 (un directeur non membre ne le voit pas), CF-2, CF-3 (limite connue : quelques compteurs globaux calculés sur toute l’entreprise). Reste : publications appliquées par Matrix. 30 nov. 2026 : CF-1 répondue (« oui ») et appliquée (Keystone#93) : le directeur de portefeuille voit tous les projets confidentiels ; même règle dans Ingenium (ING-29 ter) et Codex (D-33)."
       }
     }
   ]

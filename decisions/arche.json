@@ -1389,10 +1389,10 @@
       "contexte": "Une ligne par filiale : code à 3 lettres, nom, pays, zone, devise, CA du dernier exercice clos (k€).",
       "aide": "APM ; Atlas Process Maroc ; MA ; Afrique du Nord ; MAD ; 45 000\n…",
       "bloque": "L2",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : Arche#69 (données fictives du groupe Orvane Industries, docs/DECISIONS.md § 6).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -1407,10 +1407,10 @@
       "contexte": "Une ligne par site : filiale, nom, ville, pays.",
       "aide": "APM ; Usine de Kénitra ; Kénitra ; MA",
       "bloque": "L2",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : Arche#69 (données fictives du groupe Orvane Industries, docs/DECISIONS.md § 6).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -1424,10 +1424,10 @@
       "titre": "Membres du COPIL GPI",
       "contexte": "Noms et adresses e-mail ; qui préside.",
       "bloque": "L3",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : Arche#69 (données fictives du groupe Orvane Industries, docs/DECISIONS.md § 6).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -1441,10 +1441,10 @@
       "titre": "Premiers comptes et rôles",
       "contexte": "Administrateur(s), Dir.IG, DAF groupe, SSE groupe, PDG… : nom, e-mail, rôle, filiale ou zone.",
       "bloque": "L1b",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : Arche#69 (données fictives du groupe Orvane Industries, docs/DECISIONS.md § 6).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -1458,10 +1458,10 @@
       "titre": "Matrice de délégation du groupe",
       "contexte": "Si elle existe : seuils par typologie et par objet (coût, délai, provision, périmètre). Sinon les valeurs d’amorce s’appliquent (C-4).",
       "bloque": "L3",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : Arche#69 (données fictives du groupe Orvane Industries, docs/DECISIONS.md § 6).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -1475,10 +1475,10 @@
       "titre": "Liste type du pack ingénierie",
       "contexte": "Pièces attendues par type d’investissement et leur poids (C-9).",
       "bloque": "L5",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : Arche#69 (données fictives du groupe Orvane Industries, docs/DECISIONS.md § 6).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -1492,10 +1492,10 @@
       "titre": "Définitions RSPDI et ASPD, preuves attendues des jalons HS",
       "contexte": "À fournir par le SSE groupe (C-3).",
       "bloque": "L5",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : Arche#69 (données fictives du groupe Orvane Industries, docs/DECISIONS.md § 6).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -1509,10 +1509,10 @@
       "titre": "Relevé de l’existant pour les objectifs",
       "contexte": "Délai moyen actuel d’un jalon, nombre de documents par projet (C-10).",
       "bloque": "pilote",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : Arche#69 (données fictives du groupe Orvane Industries, docs/DECISIONS.md § 6).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }

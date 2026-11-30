@@ -127,10 +127,10 @@
         "Reste dans Keystone."
       ],
       "bloque": "livraison 2",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "default",
-        "note": "",
+        "note": "Appliqué : P-10 (Ingenium docs/DECISIONS.md, 30 nov. 2026).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -150,10 +150,10 @@
         "Tout le référentiel (prix d'achat compris) sort vers le nouvel outil."
       ],
       "bloque": "phase 2 articles",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "default",
-        "note": "",
+        "note": "Appliqué : P-10 (Ingenium docs/DECISIONS.md, 30 nov. 2026).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -172,10 +172,10 @@
         "Deux nomenclatures : d'ingénierie (EBOM) dans le nouvel outil, d'achat (MBOM) dans Keystone, avec un passage explicite de l'une à l'autre."
       ],
       "bloque": "phase 2 nomenclature",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "default",
-        "note": "",
+        "note": "Appliqué : P-10 (Ingenium docs/DECISIONS.md, 30 nov. 2026).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -194,10 +194,10 @@
         "Copie de la BOM standard de la machine du catalogue, sans tenir compte des options vendues."
       ],
       "bloque": "livraison 3",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "default",
-        "note": "",
+        "note": "Appliqué : P-10 (Ingenium docs/DECISIONS.md, 30 nov. 2026).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -215,10 +215,10 @@
         "Le miroir reste dans Keystone."
       ],
       "bloque": "livraison 2",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "default",
-        "note": "",
+        "note": "Appliqué : P-10 (Ingenium docs/DECISIONS.md, 30 nov. 2026).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -237,10 +237,10 @@
         "Coupé en deux : interfaces techniques dans le nouvel outil, interfaces « site » dans Keystone."
       ],
       "bloque": "phase 2",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "default",
-        "note": "",
+        "note": "Appliqué : P-10 (Ingenium docs/DECISIONS.md, 30 nov. 2026).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -259,10 +259,10 @@
         "Sort dès la livraison 2 du nouvel outil, quelle que soit l'échéance."
       ],
       "bloque": "phase 2 CE",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "default",
-        "note": "",
+        "note": "Appliqué : P-10 (Ingenium docs/DECISIONS.md, 30 nov. 2026).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -280,10 +280,10 @@
         "Reste dans Keystone."
       ],
       "bloque": "phase 2",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "default",
-        "note": "",
+        "note": "Appliqué : P-10 (Ingenium docs/DECISIONS.md, 30 nov. 2026).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -302,10 +302,10 @@
         "Rien ne change : la clé « englead » reste dans Keystone."
       ],
       "bloque": "phase 2",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "default",
-        "note": "",
+        "note": "Appliqué : P-10 (Ingenium docs/DECISIONS.md, 30 nov. 2026).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -323,10 +323,10 @@
         "L'AMDEC machine de conception est tenue dans le nouvel outil ; HazOp et ATEX restent dans Vigie."
       ],
       "bloque": "plus tard",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "default",
-        "note": "",
+        "note": "Appliqué : P-10 (Ingenium docs/DECISIONS.md, 30 nov. 2026).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -345,10 +345,10 @@
         "Revues de conception, mais les actions sont des actions QSE de Vigie."
       ],
       "bloque": "livraison 3",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "default",
-        "note": "",
+        "note": "Appliqué : P-10 (Ingenium docs/DECISIONS.md, 30 nov. 2026).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -366,10 +366,10 @@
         "Le plan ITP (points d'inspection par système) est défini dans le nouvel outil ; la saisie des résultats reste dans Keystone."
       ],
       "bloque": "plus tard",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "default",
-        "note": "",
+        "note": "Appliqué : P-10 (Ingenium docs/DECISIONS.md, 30 nov. 2026).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -387,10 +387,10 @@
         "Rien sur la charge dans le nouvel outil."
       ],
       "bloque": "livraison 3",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "default",
-        "note": "",
+        "note": "Appliqué : P-10 (Ingenium docs/DECISIONS.md, 30 nov. 2026).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -408,10 +408,10 @@
         "Dès la livraison 3."
       ],
       "bloque": "plus tard",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "default",
-        "note": "",
+        "note": "Appliqué : P-10 (Ingenium docs/DECISIONS.md, 30 nov. 2026).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -474,10 +474,10 @@
         "Le bureau d'études d'une seule filiale ou d'un seul site."
       ],
       "bloque": "phase 1",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "other",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Développement lancé le 30/11/2026. — Appliqué : P-10 (données fictives, pas d’équipe pilote réelle pendant la bêta ; Ingenium#8).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -605,10 +605,10 @@
         "Tables gardées en archive dans Keystone (pas de suppression), écrans retirés."
       ],
       "bloque": "phase 4",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "default",
-        "note": "",
+        "note": "Appliqué : P-10 (Ingenium docs/DECISIONS.md, 30 nov. 2026).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -645,10 +645,10 @@
       "contexte": "Une ligne par discipline : code, libellé, rôle du référent (pas de nom ici), nombre d'ingénieurs et de projeteurs, outils utilisés.",
       "aide": "process ; Process ; responsable process ; 4 ingénieurs ; 2 projeteurs ; AutoCAD P&ID, Excel\n…",
       "bloque": "livraison 2",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : P-10 (données fictives d’Orvane Industries, Ingenium#8).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -663,10 +663,10 @@
       "contexte": "Une ligne par règle : disciplines concernées, ce qui est comparé, gravité (bloquante ou non). Keystone en a 6 de démonstration.",
       "aide": "process ↔ électrique ; puissance des moteurs de la liste process = bilan de puissance ; bloquante\n…",
       "bloque": "livraison 2",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : P-10 (données fictives d’Orvane Industries, Ingenium#8).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -681,10 +681,10 @@
       "contexte": "Pour construire la lecture réelle des listes (R-107) : un fichier anonymisé par outil et par type de liste, et où ils sont déposés (Codex).",
       "aide": "EPLAN ; liste des matériels ; .xlsx ; référence Codex …\nTIA Portal ; table des variables API ; .xlsx ; …",
       "bloque": "livraison 2",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : P-10 (données fictives d’Orvane Industries, Ingenium#8).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -699,10 +699,10 @@
       "contexte": "Par type de machine : familles, poids (total 100 %), nombre minimal de pièces attendues. La liste actuelle est provisoire (5 familles à 20 %).",
       "aide": "EMP ; pid 25 % (1) ; bom 25 % (1) ; layout 20 % (1) ; electrique 20 % (2) ; analyse_fonctionnelle 10 % (1)\n…",
       "bloque": "phase 2",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : P-10 (données fictives d’Orvane Industries, Ingenium#8).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -717,10 +717,10 @@
       "contexte": "Le fichier XML (anonymisé) ou sa structure, son emplacement sur le serveur local, et la réponse de l'ingénierie : 3DEXPERIENCE ou SolidWorks PDM attribue-t-il les numéros ?",
       "aide": "Système maître : …\nEmplacement du fichier : …\nStructure : <article ref=… />",
       "bloque": "phase 2 articles",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "donnee",
-        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026. — Appliqué : P-10 (données fictives d’Orvane Industries, Ingenium#8).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
@@ -836,10 +836,10 @@
         "Attendre le connecteur Codex."
       ],
       "bloque": "lot 2b",
-      "statut": "repondue",
+      "statut": "decidee",
       "reponse": {
         "choix": "default",
-        "note": "",
+        "note": "Appliqué : P-10 (Ingenium docs/DECISIONS.md, 30 nov. 2026).",
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       },
@@ -891,6 +891,221 @@
       "titre": "Clôture d’un contrôle de cohérence",
       "contexte": "Qui clôt un contrôle de cohérence entre disciplines ?",
       "proposition": "Le responsable ingénierie (ING-19) ; les ingénieurs de la discipline le prennent en charge ou le renvoient à leur outil."
+    },
+    {
+      "id": "ingenium:ING-29-ter",
+      "ref": "ING-29-ter",
+      "outil": "ingenium",
+      "groupe": "personnes",
+      "nature": "question",
+      "titre": "Le directeur de portefeuille de Keystone voit-il les projets confidentiels dans Ingenium ?",
+      "contexte": "Règle CF-1 de Keystone (Keystone#93) : le directeur de portefeuille voit tous les projets confidentiels.",
+      "proposition": "Non : seule l’équipe du projet le voit (ING-29).",
+      "alternatives": [
+        "Oui : la même règle que dans Keystone, sans devenir membre de l’équipe."
+      ],
+      "bloque": "IN-D2",
+      "statut": "decidee",
+      "reponse": {
+        "choix": "alt1",
+        "note": "« oui applique la même règle dans Ingenium et Codex » — Appliqué : Ingenium#7 (isKeystoneDirector) ; Codex#46 (D-33).",
+        "date": "2026-11-30",
+        "source": "décision du propriétaire, 30 nov. 2026"
+      }
+    },
+    {
+      "id": "ingenium:ING-36",
+      "ref": "ING-36",
+      "outil": "ingenium",
+      "groupe": "personnes",
+      "nature": "question",
+      "titre": "Département propriétaire des dépôts dans Codex",
+      "contexte": "Codex demande un code de département (3 lettres) pour tout document déposé. Lequel pour les livrables d’ingénierie ?",
+      "proposition": "Un seul code pour Ingenium, ING (variable INGENIUM_CODEX_DEPARTMENT), à créer dans le référentiel de Codex s’il n’existe pas.",
+      "alternatives": [
+        "Le département de la personne qui dépose (lu dans Clavis).",
+        "Un code par discipline."
+      ],
+      "bloque": "dépôt réel dans Codex",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-37",
+      "ref": "ING-37",
+      "outil": "ingenium",
+      "groupe": "personnes",
+      "nature": "question",
+      "titre": "Diffusion lue dans Codex",
+      "contexte": "Quand la révision proposée est en vigueur dans Codex, Ingenium l’enregistre-t-il seul ?",
+      "proposition": "Non : Ingenium l’affiche (« En vigueur dans Codex : enregistrez la diffusion ») et le responsable ingénierie ou le gestionnaire documentaire l’enregistre d’un clic (ING-33 inchangée).",
+      "alternatives": [
+        "Oui : une tâche planifiée enregistre la diffusion dès que Codex la montre en vigueur (auteur « Codex »)."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-38",
+      "ref": "ING-38",
+      "outil": "ingenium",
+      "groupe": "personnes",
+      "nature": "question",
+      "titre": "Qui rattache les repères P&ID",
+      "contexte": "Validation P&ID (lot 2b, Ingenium#6).",
+      "proposition": "Tout ingénieur de l’équipe du projet (toutes disciplines) et le responsable ingénierie ; les premières étapes par les ingénieurs process, la revue et le bon pour construction par le responsable ingénierie (spec 02).",
+      "alternatives": [
+        "Les ingénieurs process et automatisme seulement.",
+        "Le responsable ingénierie seul."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-39",
+      "ref": "ING-39",
+      "outil": "ingenium",
+      "groupe": "perimetre",
+      "nature": "question",
+      "titre": "Écart de révision avec Codex (R-109)",
+      "contexte": "Les repères viennent d’une révision plus ancienne que celle en vigueur dans Codex.",
+      "proposition": "La revue et le bon pour construction sont refusés tant que la liste de la dernière révision n’est pas importée ; une tâche « Liste de repères à réimporter » va aux ingénieurs process.",
+      "alternatives": [
+        "Un simple avertissement, sans blocage."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-40",
+      "ref": "ING-40",
+      "outil": "ingenium",
+      "groupe": "perimetre",
+      "nature": "question",
+      "titre": "Repère absent d’une liste importée",
+      "contexte": "Import d’une liste de repères P&ID.",
+      "proposition": "Gardé et signalé dans le plan d’import (jamais supprimé ; un repère quitte le P&ID par une modification).",
+      "alternatives": [
+        "Marqué « retiré » avec motif (à construire)."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-41",
+      "ref": "ING-41",
+      "outil": "ingenium",
+      "groupe": "transition",
+      "nature": "question",
+      "titre": "Démonstration : P&ID basculé",
+      "contexte": "Comme ING-32 pour le registre.",
+      "proposition": "Oui : le jeu de démonstration applique la reprise du P&ID simulé de Keystone ; une base de production démarre tenue dans Keystone.",
+      "alternatives": [
+        "Non : l’administrateur bascule depuis « Activité et intégrations »."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-42",
+      "ref": "ING-42",
+      "outil": "ingenium",
+      "groupe": "perimetre",
+      "nature": "question",
+      "titre": "Contrôles détectés à l’import d’une liste",
+      "contexte": "Assistant d’import des listes des disciplines (lot 2b-bis, Ingenium#8).",
+      "proposition": "Ils sont montrés dans le plan d’import, puis ouverts à l’application (gravité de la règle, discipline qui importe propriétaire, jamais deux fois tant qu’un même contrôle est ouvert).",
+      "alternatives": [
+        "Montrés seulement : l’ingénieur ouvre lui-même ceux qu’il retient."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-43",
+      "ref": "ING-43",
+      "outil": "ingenium",
+      "groupe": "perimetre",
+      "nature": "question",
+      "titre": "« Figer cette révision comme entrée »",
+      "contexte": "Les disciplines choisies reçoivent la révision en entrée.",
+      "proposition": "Comme une entrée à confirmer par chaque discipline (tâche « Entrée à confirmer ») ; le livrable brouillon est figé.",
+      "alternatives": [
+        "L’entrée est confirmée d’office par l’import."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-44",
+      "ref": "ING-44",
+      "outil": "ingenium",
+      "groupe": "perimetre",
+      "nature": "question",
+      "titre": "Révision d’une liste importée",
+      "contexte": "Assistant d’import des listes des disciplines.",
+      "proposition": "La liste s’importe à la révision en cours du livrable qu’elle constitue (une nouvelle révision se commence d’abord dans le registre).",
+      "alternatives": [
+        "Toute révision, le livrable passant à la révision importée."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-45",
+      "ref": "ING-45",
+      "outil": "ingenium",
+      "groupe": "personnes",
+      "nature": "question",
+      "titre": "Qui synchronise le coffre PDM",
+      "contexte": "« Synchroniser le coffre », en plus de la tâche horaire (lot 2c, Ingenium#8).",
+      "proposition": "Projeteurs (droit parts), responsable ingénierie et administrateur.",
+      "alternatives": [
+        "Administrateur seul."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-46",
+      "ref": "ING-46",
+      "outil": "ingenium",
+      "groupe": "transition",
+      "nature": "question",
+      "titre": "Démonstration : plans basculés",
+      "contexte": "Comme ING-32 et ING-41.",
+      "proposition": "Oui : le jeu de démonstration applique la reprise des plans simulés de Keystone puis lit une fois le coffre simulé ; une base de production démarre tenue dans Keystone.",
+      "alternatives": [
+        "Non : l’administrateur bascule depuis « Activité et intégrations »."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-47",
+      "ref": "ING-47",
+      "outil": "ingenium",
+      "groupe": "perimetre",
+      "nature": "question",
+      "titre": "Plan sorti du coffre",
+      "contexte": "Miroir des plans (lot 2c).",
+      "proposition": "Gardé dans Ingenium et marqué « plus dans le coffre » (jamais supprimé), publié avec dans_le_coffre = false.",
+      "alternatives": [
+        "Retiré de la publication pub_plans."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
     }
   ]
 }

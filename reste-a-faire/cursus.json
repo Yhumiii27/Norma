@@ -1,7 +1,7 @@
 {
   "outil": "cursus",
   "generated": "2026-10-10",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/Cursus",
@@ -85,6 +85,10 @@
     {
       "date": "2026-11-27",
       "text": "CU-N08 fait (Cursus#57, suite Atrium) ; CU-N01 : parties 6 à 8 fusionnées (Cursus#58, #59, #60), restent les panneaux de Temps hors de la grille, quelques composants, le récapitulatif des astreintes, les libellés de shared/ et les mois."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "CU-N01 fait (Cursus#62, partie 9 : interface entièrement en chaînes sources) ; CU-037 : pièces OPCO versées dans Codex sans personne (Cursus#63, CU-037-Q1) ; CU-192 ajouté (reprise des pièces OPCO locales, « validé » attendu)."
     }
   ],
   "items": [
@@ -932,8 +936,8 @@
       "evidence": [],
       "progress": {
         "state": "en_cours",
-        "delivery": "Cursus#52",
-        "note": "Connecteur aligné sur le contrat de Codex#38 (Cursus#52, 26 nov. 2026), Codex simulé pour la démonstration. Reste : identifiants posés des deux côtés, lien Matrix sur codex.pub_types_document, reprise des pièces locales ; CU-037-Q1 (dossiers OPCO sans matricule) appliquée par défaut."
+        "delivery": "Cursus#52, #63",
+        "note": "Connecteur aligné sur le contrat de Codex#38 (Cursus#52, 26 nov. 2026), Codex simulé pour la démonstration. Reste : identifiants posés des deux côtés, lien Matrix sur codex.pub_types_document, reprise des pièces locales ; CU-037-Q1 répondue (alternative : catégorie opco sans personne) et appliquée le 30 nov. 2026 (Cursus#63, Codex#47) ; la reprise des pièces OPCO déjà gardées en local attend le « validé » (CU-192)."
       },
       "details": {
         "preuves": "server/src/integrations/ged.ts:17-22 (DepotGed : chaque appel lève GED_NON_RACCORDEE) · server/src/pieces.ts:126, :130 · shared/reglages.ts (réglage « GED » refusé)"
@@ -4485,7 +4489,7 @@
       "category": "alignement_norma",
       "kind": "alignement_norma",
       "priority": "prochaine_etape",
-      "status": "partiel",
+      "status": "non_commence",
       "waiting_on": "",
       "effort": null,
       "sources": [
@@ -4494,9 +4498,9 @@
       ],
       "evidence": [],
       "progress": {
-        "state": "en_cours",
-        "delivery": "Cursus#51, #53, #54, #55, #56, #58, #59, #60",
-        "note": "Parties 1 à 8 fusionnées : en plus des écrans déjà repris, annuaire, Organigramme, Entretiens / 360°, Mes objectifs, Personnes sur site, Relevés, Chantiers (#58), Plan & budget, Indicateurs sociaux, Mon planning, Comptes, Journal, Messagerie, Déclarer, Aide, Mise en service (#59), Référentiels, Paramètres, Mon espace, planning d’équipe, compte rendu et organigramme imprimés (#60). Restent : panneaux de Temps hors de la grille, quelques composants isolés, récapitulatif imprimé des astreintes, libellés de shared/ et noms des mois."
+        "state": "fait",
+        "delivery": "Cursus#51, #53, #54, #55, #56, #58, #59, #60, #62",
+        "note": "Partie 9, la dernière, fusionnée le 30 nov. 2026 (Cursus#62) : panneaux de Temps hors de la grille, astreintes, forfait annuel en heures, composants isolés, documents imprimés. Toute l’interface est en chaînes sources ; restent en français, par choix noté dans CLAUDE.md : libellés et messages de shared/, exports CSV, dates et mois, messages d’erreur des actions."
       }
     },
     {
@@ -4646,6 +4650,27 @@
         "state": "fait",
         "delivery": "Cursus#57",
         "note": "Suite Atrium, Norma 3.1.0, base commune reconnue sous ses deux noms : fusionné le 27 nov. 2026 (Cursus#57)."
+      }
+    },
+    {
+      "evidence": [],
+      "id": "CU-192",
+      "title": "Reprendre dans Codex les pièces OPCO gardées en local",
+      "description": "Les pièces de dossiers OPCO gardées en local avant le versement ne partent vers Codex qu’après `npm run pieces:reprise-opco -- --appliquer`, étape d’exploitation jamais lancée sur des données réelles sans le propriétaire.",
+      "category": "integrations_keystone_sage_e_mails",
+      "kind": "exploitation",
+      "priority": "prochaine_etape",
+      "status": "bloque_attente_proprietaire",
+      "waiting_on": "« validé » du propriétaire",
+      "effort": "S",
+      "sources": [
+        "PR Cursus#63",
+        "docs/ARCHITECTURE.md"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": null,
+        "note": ""
       }
     }
   ]
