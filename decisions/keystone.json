@@ -1,6 +1,6 @@
 {
   "outil": "keystone",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "groupes": {
     "session": "Questions des sessions",
     "data": "Données à fournir"
@@ -54,8 +54,13 @@
         "Oui, le directeur voit tous les projets confidentiels."
       ],
       "bloque": "R-216",
-      "statut": "ouverte",
-      "reponse": null,
+      "statut": "repondue",
+      "reponse": {
+        "choix": "alt1",
+        "note": "Alternative retenue : Oui, le directeur voit tous les projets confidentiels. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      },
       "nature": "question",
       "groupe": "session",
       "ref": "CF-1",
@@ -70,8 +75,13 @@
         "Totaux calculés sur tous les projets, sans détail des projets confidentiels."
       ],
       "bloque": "R-216",
-      "statut": "ouverte",
-      "reponse": null,
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      },
       "nature": "question",
       "groupe": "session",
       "ref": "CF-2",
@@ -86,8 +96,13 @@
         "Les calculer par personne, sans les projets confidentiels dont elle n’est pas membre."
       ],
       "bloque": "R-216",
-      "statut": "ouverte",
-      "reponse": null,
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      },
       "nature": "question",
       "groupe": "session",
       "ref": "CF-3",

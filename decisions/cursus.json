@@ -1,6 +1,6 @@
 {
   "outil": "cursus",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "groupes": {
     "session": "Questions des sessions",
     "data": "Données à fournir"
@@ -20,8 +20,13 @@
         "Demander à Codex d’accepter une catégorie « opco » sans personne."
       ],
       "bloque": "CU-037",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "alt1",
+        "note": "Alternative retenue : Demander à Codex d’accepter une catégorie « opco » sans personne. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "cursus:CU-142-Q1",
@@ -36,8 +41,13 @@
         "Oui : affecter une équipe entière en une fois."
       ],
       "bloque": "CU-142",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-27",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "cursus:CU-142-Q2",
@@ -53,8 +63,13 @@
         "Un maximum bloquant."
       ],
       "bloque": "CU-142",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-27",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "cursus:CU-142-Q3",
@@ -69,8 +84,13 @@
         "Aussi par e-mail (une fois le transport des e-mails choisi, norma:MAIL-1)."
       ],
       "bloque": "CU-142",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-27",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "cursus:CU-051-Q1",

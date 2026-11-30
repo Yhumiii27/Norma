@@ -1,6 +1,6 @@
 {
   "outil": "clavis",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "origine": {
     "depot": "Yhumiii27/Clavis",
     "fichier": "docs/PROPOSITION-DROITS.md, docs/DEMANDES-MATRIX.md",
@@ -138,8 +138,13 @@
       "proposition": "permise avec un motif, journalisée et listée (écran « Rôles incompatibles », fiche)",
       "alternatives": [],
       "bloque": "",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-27",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "clavis:DR-8",
@@ -152,8 +157,13 @@
       "proposition": "les droits, le profil, l'activation et le compte des personnes de son périmètre (départements, sites) ; jamais un droit d'administrateur ou de direction, ni les profils, applications, rôles Clavis ; ni le départ",
       "alternatives": [],
       "bloque": "",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-27",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "clavis:DR-9",
@@ -162,7 +172,7 @@
       "groupe": "droits",
       "nature": "question",
       "titre": "Comptes de service : qui en répond ?",
-      "contexte": "docs/PROPOSITION-DROITS.md de Clavis : réponse par défaut appliquée (lots B à E, 24 nov. 2026).",
+      "contexte": "docs/PROPOSITION-DROITS.md de Clavis : réponse par défaut appliquée (lots B à E, 24 nov. 2026). Réponse « autre » sans précision le 27/11/2026 : à préciser.",
       "proposition": "un propriétaire (un salarié), qui revoit leurs droits dans la revue des accès",
       "alternatives": [],
       "bloque": "",
@@ -180,8 +190,13 @@
       "proposition": "directement à la DSI (pas d'étape responsable)",
       "alternatives": [],
       "bloque": "",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "clavis:DR-11",
@@ -194,8 +209,13 @@
       "proposition": "non (CLAVIS_MFA_REQUIRED=none par défaut, la DSI pose admins à la mise en service)",
       "alternatives": [],
       "bloque": "",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "clavis:DR-13",
@@ -208,8 +228,13 @@
       "proposition": "seulement à l'affichage, sans rien copier, et désactivé tant que le propriétaire ne l'a pas confirmé (CLAVIS_CURSUS=off)",
       "alternatives": [],
       "bloque": "",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-27",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "clavis:DR-12",
@@ -222,8 +247,13 @@
       "proposition": "la personne et l'outil seulement (l'outil relit clavis.pub_acces) ; désactivées par défaut (CLAVIS_WEBHOOKS)",
       "alternatives": [],
       "bloque": "",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-27",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "clavis:DM-2",
@@ -238,8 +268,13 @@
         "Attendre."
       ],
       "bloque": "CL lot D",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-27",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "clavis:DM-3",
@@ -254,8 +289,13 @@
         "Attendre ; garder CLAVIS_CURSUS=off."
       ],
       "bloque": "CL lot E, DR-13",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-27",
+        "source": "page Suivi Atrium"
+      }
     }
   ]
 }

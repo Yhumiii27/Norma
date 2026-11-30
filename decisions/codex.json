@@ -1,6 +1,6 @@
 {
   "outil": "codex",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "groupes": {
     "session": "Questions des sessions",
     "data": "Données à fournir"
@@ -42,8 +42,13 @@
         "Une durée (préciser en note, par exemple 5 jours ouvrés)."
       ],
       "bloque": "O-12",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "Développement lancé le 30/11/2026. (O-12)",
+        "date": "2026-11-27",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "codex:O-12-eco",
@@ -58,8 +63,13 @@
         "Oui : la réservation l’emporte, le modificateur attend la libération."
       ],
       "bloque": "O-12",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "Développement lancé le 30/11/2026. (O-12)",
+        "date": "2026-11-27",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "codex:DPE-1",
@@ -71,8 +81,13 @@
       "contexte": "Cursus dépose les pièces justificatives dans Codex (type DPE, catégories). Chaque catégorie doit porter sa durée de conservation, validée par le DPO.",
       "aide": "Catégorie ; durée ; point de départ (fin de contrat, date de la pièce…)",
       "bloque": "CU-037",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "Fait un inventaire des documents et applique la durée de conservation légale pour chacun d'entre eux. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "codex:DPE-2",
@@ -88,8 +103,13 @@
         "Ne rien chiffrer : protection par le disque et les droits du système."
       ],
       "bloque": "CU-037",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-27",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "outil": "codex",
@@ -98,8 +118,13 @@
         "Les gestionnaires documentaires voient tous les documents, projets confidentiels compris."
       ],
       "bloque": "CX-134",
-      "statut": "ouverte",
-      "reponse": null,
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      },
       "nature": "question",
       "groupe": "session",
       "ref": "D-33-a",
@@ -114,8 +139,13 @@
         "Les exclure de l’export complet et des comptes."
       ],
       "bloque": "CX-134",
-      "statut": "ouverte",
-      "reponse": null,
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      },
       "nature": "question",
       "groupe": "session",
       "ref": "D-33-b",

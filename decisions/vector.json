@@ -1,6 +1,6 @@
 {
   "outil": "vector",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "origine": {
     "depot": "Yhumiii27/vector",
     "fichier": "scripts/questionnaire/questions.json",
@@ -39,8 +39,13 @@
         "Un autre nom (le donner en note)"
       ],
       "bloque": "L1",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:T-1",
@@ -56,8 +61,13 @@
         "Vector reprend tout, y compris la réception sur site et les réserves"
       ],
       "bloque": "L2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:D-1",
@@ -73,8 +83,13 @@
         "L’entreprise seulement, sans extension prévue"
       ],
       "bloque": "L1",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:D-2",
@@ -90,8 +105,13 @@
         "Tous les achats, même livrés par le fournisseur (suivi seulement)"
       ],
       "bloque": "L2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:D-3",
@@ -107,8 +127,13 @@
         "Les filiales saisissent elles-mêmes leurs demandes dans Vector"
       ],
       "bloque": "L2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "other",
+        "note": "les pièces détachés passent aussi par modulus qui fait une offre puis les commandes sont faites et l'expédition.\nC'est donc un numéro de projet qui est pris dans le chrono des numéros de projets mais il ne passe pas par une gestion de projet dans keystone — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:D-4",
@@ -123,8 +148,13 @@
         "Une demande = une expédition"
       ],
       "bloque": "L2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:D-5",
@@ -141,8 +171,13 @@
         "Pas de validation"
       ],
       "bloque": "L3",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:D-6",
@@ -158,8 +193,13 @@
         "Selon la politique achats (à fournir)"
       ],
       "bloque": "L3",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:D-7",
@@ -176,8 +216,13 @@
         "Saisie à la main seulement"
       ],
       "bloque": "L5",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:D-8",
@@ -193,8 +238,13 @@
         "Cours de la BCE importés (demande DSI : appel extérieur)"
       ],
       "bloque": "L3",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:D-9",
@@ -210,8 +260,13 @@
         "Pas de criblage (déconseillé)"
       ],
       "bloque": "L4",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:D-10",
@@ -227,8 +282,13 @@
         "Validation préalable obligatoire par le QHSE dans Vigie"
       ],
       "bloque": "L4",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:D-12",
@@ -244,8 +304,13 @@
         "Aucun : seulement des références aux documents faits ailleurs"
       ],
       "bloque": "L4",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:D-18",
@@ -261,8 +326,13 @@
         "Vector prépare aussi le dossier de présentation à la banque"
       ],
       "bloque": "L4",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:D-11",
@@ -278,8 +348,13 @@
         "Pondérations à donner"
       ],
       "bloque": "L5",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:D-13",
@@ -295,8 +370,13 @@
         "Non"
       ],
       "bloque": "L5",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:D-17",
@@ -312,8 +392,13 @@
         "Pas d’assurance du groupe (acheteur)"
       ],
       "bloque": "L5",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:T-2",
@@ -328,8 +413,13 @@
         "Type documentaire distinct pour Vector"
       ],
       "bloque": "L4",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:T-3",
@@ -344,8 +434,13 @@
         "Dans Vector, qui lit keystone.pub_nomenclatures"
       ],
       "bloque": "L2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:T-4",
@@ -360,8 +455,13 @@
         "Toujours dans Vector, les réserves envoyées à Keystone par son API"
       ],
       "bloque": "L5",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:D-14",
@@ -377,8 +477,13 @@
         "Jamais"
       ],
       "bloque": "L6",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:D-15",
@@ -393,8 +498,13 @@
         "Portail dès la livraison 3"
       ],
       "bloque": "L3",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:D-16",
@@ -409,8 +519,13 @@
         "Agrégateur à choisir avec la DSI"
       ],
       "bloque": "L6",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:D-19",
@@ -426,8 +541,13 @@
         "Lecture d’une vue Sage sur le serveur"
       ],
       "bloque": "L6",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:U-1",
@@ -443,8 +563,13 @@
         "Ajouter un rôle « assistant(e) expéditions »"
       ],
       "bloque": "L1",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:U-2",
@@ -460,8 +585,13 @@
         "Seulement Manager et Finance"
       ],
       "bloque": "L1",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:U-3",
@@ -476,8 +606,13 @@
         "Toutes, sans valeurs ni coûts"
       ],
       "bloque": "L2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:DA-1",
@@ -488,8 +623,13 @@
       "titre": "Transporteurs, transitaires, emballeurs, assureurs habituels",
       "contexte": "Modèle docs/donnees/01-partenaires.csv : raison sociale, pays, type, modes, zones, contacts professionnels.",
       "bloque": "L3",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:DA-2",
@@ -500,8 +640,13 @@
       "titre": "Sites de départ, magasins et adresses d’enlèvement",
       "contexte": "Modèle docs/donnees/02-sites-et-adresses.csv (complète matrix.pub_sites : heures d’ouverture, quai, capacité de levage).",
       "bloque": "L2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:DA-3",
@@ -512,8 +657,13 @@
       "titre": "Codes SH utilisés et désignations douanières validées",
       "contexte": "Modèle docs/donnees/03-codes-sh.csv ; reprendre ceux des articles de Keystone, à valider par le transitaire ou la douane.",
       "bloque": "L4",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:DA-4",
@@ -524,8 +674,13 @@
       "titre": "Politique Incoterms du groupe",
       "contexte": "Modèle docs/donnees/04-politique-incoterms.csv : Incoterm par type de vente, de client, de destination.",
       "bloque": "L2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:DA-5",
@@ -536,8 +691,13 @@
       "titre": "Standards d’emballage",
       "contexte": "Modèle docs/donnees/05-emballages.csv : caisses types, palettes, conteneurs, normes (HPE, NIMP 15).",
       "bloque": "L2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:DA-6",
@@ -548,8 +708,13 @@
       "titre": "Pays : risques, embargos, accords d’origine",
       "contexte": "Modèle docs/donnees/06-pays.csv ; à valider par la conformité.",
       "bloque": "L4",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:DA-7",
@@ -560,8 +725,13 @@
       "titre": "Standards de coût et historique de 12 mois d’expéditions",
       "contexte": "Modèle docs/donnees/07-standards-couts.csv et 08-historique-expeditions.csv (tableur actuel) : estimation et indicateurs de départ.",
       "bloque": "L5",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "vector:DA-8",
@@ -572,8 +742,13 @@
       "titre": "Modèles de documents de l’entreprise",
       "contexte": "Packing list, facture proforma, marques, instructions d’expédition actuels (fichiers à déposer dans Codex).",
       "bloque": "L4",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     }
   ]
 }
