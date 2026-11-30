@@ -1,6 +1,6 @@
 {
   "outil": "matrix",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "groupes": {
     "session": "Questions des sessions"
   },
@@ -39,8 +39,13 @@
       "contexte": "Fiche d’opération du renommage du serveur commun en Atrium (Matrix docs/renommage-atrium.md § 14).",
       "proposition": "À fixer hors des heures d’usage et hors de la sauvegarde de 2 h 15.",
       "bloque": "MX-N11",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-27",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "outil": "matrix",
@@ -110,8 +115,13 @@
       "contexte": "Fiche d’opération du renommage du serveur commun en Atrium (Matrix docs/renommage-atrium.md § 14). La copie demande un accès SSH à l’hôte (P8).",
       "proposition": "Le propriétaire, si la session de Claude n’a pas d’accès à l’hôte.",
       "bloque": "MX-N11",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-27",
+        "source": "page Suivi Atrium"
+      }
     }
   ]
 }

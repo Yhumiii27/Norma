@@ -1,6 +1,6 @@
 {
   "outil": "vigie",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "groupes": {
     "session": "Questions des sessions",
     "data": "Données à fournir"
@@ -14,7 +14,7 @@
       "groupe": "session",
       "nature": "question",
       "titre": "Tables hors pgSchema (pgTable réécrit par le migrateur)",
-      "contexte": "REGLES § 4 demande des tables déclarées par pgSchema('vigie').table(…). Vigie garde pgTable : migrateServer() réécrit \"public\". en \"vigie\". (P-02), PGlite reste dans public.",
+      "contexte": "REGLES § 4 demande des tables déclarées par pgSchema('vigie').table(…). Vigie garde pgTable : migrateServer() réécrit \"public\". en \"vigie\". (P-02), PGlite reste dans public. À discuter (réponse « à discuter » du 27/11/2026 sur la page Suivi Atrium).",
       "proposition": "A — Dérogation inscrite dans Norma : la réécriture au migrateur est admise pour Vigie (recommandée).",
       "alternatives": [
         "B — Lot dédié : tables déclarées par pgSchema, PGlite repris dans le schéma ; les applications locales étant reportées (27 nov. 2026), la reprise se limite aux bases de démonstration et de développement."

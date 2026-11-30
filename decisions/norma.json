@@ -1,6 +1,6 @@
 {
   "outil": "norma",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "nom": "Suite et socle (Norma)",
   "origine": {
     "depot": "Yhumiii27/Norma",
@@ -395,8 +395,13 @@
         "Revenir au contrat de la proposition (§ 4.2), sans en_attente ni resultat."
       ],
       "bloque": "phase 1 du tronc commun",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "norma:NV-1",
@@ -433,8 +438,13 @@
         "Tous les outils en même temps."
       ],
       "bloque": "NO-009, MX-N09",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "norma:MAIL-1",
@@ -450,8 +460,13 @@
         "SMTP interne."
       ],
       "bloque": "résumé quotidien, mots de passe provisoires",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "norma:REN-2",

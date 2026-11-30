@@ -1,6 +1,6 @@
 {
   "outil": "modulus",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "origine": {
     "depot": "Yhumiii27/modulus",
     "fichier": "scripts/questionnaire/questions.json",
@@ -104,8 +104,13 @@
         "Chacun tient ses clients"
       ],
       "bloque": "L3",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "other",
+        "note": "Modulus doit être notre CRM, il tient donc toute la partie commerciale et la liste des clients qu'il fournit a Keystone — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "modulus:D-17",
@@ -121,8 +126,13 @@
         "La filiale intermédiaire saisit toujours la demande"
       ],
       "bloque": "L4",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "modulus:D-5",
@@ -439,8 +449,13 @@
       "contexte": "Liste des filiales et de leurs pays (à saisir de préférence dans le référentiel de Matrix, qui fait foi). Modèle : docs/donnees/00-filiales-pays.csv. Détail : docs/DONNEES.md.",
       "aide": "Indiquez où trouver la donnée (fichier, outil, personne) ou collez-la ici ; le fichier complet se dépose dans Codex",
       "bloque": "L1",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "modulus:DATA-1",
@@ -452,8 +467,13 @@
       "contexte": "Ce qui manque ou diffère du catalogue de Keystone (repris automatiquement). Modèle : docs/donnees/01-machines-standard.csv. Détail : docs/DONNEES.md.",
       "aide": "Indiquez où trouver la donnée (fichier, outil, personne) ou collez-la ici ; le fichier complet se dépose dans Codex",
       "bloque": "L2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "modulus:DATA-2",
@@ -465,8 +485,13 @@
       "contexte": "Liste de départ de D-6. Modèle : docs/donnees/02-caracteristiques-par-type.csv. Détail : docs/DONNEES.md.",
       "aide": "Indiquez où trouver la donnée (fichier, outil, personne) ou collez-la ici ; le fichier complet se dépose dans Codex",
       "bloque": "L2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "modulus:DATA-3",
@@ -478,8 +503,13 @@
       "contexte": "Options, catégories, prix indicatif, délai. Modèle : docs/donnees/03-options.csv. Détail : docs/DONNEES.md.",
       "aide": "Indiquez où trouver la donnée (fichier, outil, personne) ou collez-la ici ; le fichier complet se dépose dans Codex",
       "bloque": "L2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "modulus:DATA-4",
@@ -491,8 +521,13 @@
       "contexte": "Exclut, impose, obligatoire si, une parmi. Modèle : docs/donnees/04-regles-options.csv. Détail : docs/DONNEES.md.",
       "aide": "Indiquez où trouver la donnée (fichier, outil, personne) ou collez-la ici ; le fichier complet se dépose dans Codex",
       "bloque": "L2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "modulus:DATA-5",
@@ -504,8 +539,13 @@
       "contexte": "Machines et options (options en delta), articles par code Keystone. Modèle : docs/donnees/05-bom-standard.csv. Détail : docs/DONNEES.md.",
       "aide": "Indiquez où trouver la donnée (fichier, outil, personne) ou collez-la ici ; le fichier complet se dépose dans Codex",
       "bloque": "L2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "modulus:DATA-6",
@@ -517,8 +557,13 @@
       "contexte": "Modèle : docs/donnees/06-budgets-et-taux.csv. Détail : docs/DONNEES.md.",
       "aide": "Indiquez où trouver la donnée (fichier, outil, personne) ou collez-la ici ; le fichier complet se dépose dans Codex",
       "bloque": "L2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "modulus:DATA-7",
@@ -530,8 +575,13 @@
       "contexte": "Modèle : docs/donnees/07-grilles-de-prix.csv. Détail : docs/DONNEES.md.",
       "aide": "Indiquez où trouver la donnée (fichier, outil, personne) ou collez-la ici ; le fichier complet se dépose dans Codex",
       "bloque": "L2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "modulus:DATA-8",
@@ -543,8 +593,13 @@
       "contexte": "Prospects et contacts commerciaux (les clients connus sont lus dans Keystone). Modèle : docs/donnees/08-clients-et-prospects.csv. Détail : docs/DONNEES.md.",
       "aide": "Indiquez où trouver la donnée (fichier, outil, personne) ou collez-la ici ; le fichier complet se dépose dans Codex",
       "bloque": "L3",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "modulus:DATA-9",
@@ -556,8 +611,13 @@
       "contexte": "Projets livrés des dernières années, avec leurs options spécifiques et leur coût réel. Modèle : docs/donnees/09-affaires-passees.csv. Détail : docs/DONNEES.md.",
       "aide": "Indiquez où trouver la donnée (fichier, outil, personne) ou collez-la ici ; le fichier complet se dépose dans Codex",
       "bloque": "L6",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "modulus:DATA-10",
@@ -569,8 +629,13 @@
       "contexte": "Tronc commun et questions par type × catégorie. Modèle : docs/donnees/10-questions-cotation.csv. Détail : docs/DONNEES.md.",
       "aide": "Indiquez où trouver la donnée (fichier, outil, personne) ou collez-la ici ; le fichier complet se dépose dans Codex",
       "bloque": "L4",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     }
   ]
 }

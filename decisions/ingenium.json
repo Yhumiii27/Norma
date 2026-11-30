@@ -1,6 +1,6 @@
 {
   "outil": "ingenium",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "origine": {
     "depot": "Yhumiii27/ingenium",
     "fichier": "cadrage ingenierie/QUESTIONS.json",
@@ -84,8 +84,13 @@
         "Lancer le nouvel outil après le pilote de Keystone (R-001, R-011), sans geler Keystone."
       ],
       "bloque": "phase 0",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-04",
@@ -101,8 +106,13 @@
         "Reste dans Keystone ; le nouvel outil ne fait que le P&ID et le référentiel technique."
       ],
       "bloque": "livraison 2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-05",
@@ -117,8 +127,13 @@
         "Reste dans Keystone."
       ],
       "bloque": "livraison 2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-06",
@@ -135,8 +150,13 @@
         "Tout le référentiel (prix d'achat compris) sort vers le nouvel outil."
       ],
       "bloque": "phase 2 articles",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-07",
@@ -152,8 +172,13 @@
         "Deux nomenclatures : d'ingénierie (EBOM) dans le nouvel outil, d'achat (MBOM) dans Keystone, avec un passage explicite de l'une à l'autre."
       ],
       "bloque": "phase 2 nomenclature",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-08",
@@ -169,8 +194,13 @@
         "Copie de la BOM standard de la machine du catalogue, sans tenir compte des options vendues."
       ],
       "bloque": "livraison 3",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-09",
@@ -185,8 +215,13 @@
         "Le miroir reste dans Keystone."
       ],
       "bloque": "livraison 2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-10",
@@ -202,8 +237,13 @@
         "Coupé en deux : interfaces techniques dans le nouvel outil, interfaces « site » dans Keystone."
       ],
       "bloque": "phase 2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-11",
@@ -219,8 +259,13 @@
         "Sort dès la livraison 2 du nouvel outil, quelle que soit l'échéance."
       ],
       "bloque": "phase 2 CE",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-12",
@@ -235,8 +280,13 @@
         "Reste dans Keystone."
       ],
       "bloque": "phase 2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-13",
@@ -252,8 +302,13 @@
         "Rien ne change : la clé « englead » reste dans Keystone."
       ],
       "bloque": "phase 2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-14",
@@ -268,8 +323,13 @@
         "L'AMDEC machine de conception est tenue dans le nouvel outil ; HazOp et ATEX restent dans Vigie."
       ],
       "bloque": "plus tard",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-15",
@@ -285,8 +345,13 @@
         "Revues de conception, mais les actions sont des actions QSE de Vigie."
       ],
       "bloque": "livraison 3",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-16",
@@ -301,8 +366,13 @@
         "Le plan ITP (points d'inspection par système) est défini dans le nouvel outil ; la saisie des résultats reste dans Keystone."
       ],
       "bloque": "plus tard",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-17",
@@ -317,8 +387,13 @@
         "Rien sur la charge dans le nouvel outil."
       ],
       "bloque": "livraison 3",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-18",
@@ -333,8 +408,13 @@
         "Dès la livraison 3."
       ],
       "bloque": "plus tard",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-19",
@@ -350,8 +430,13 @@
         "Les mêmes rôles, plus un « responsable de discipline » par discipline (process, mécanique, électrique, automatisme)."
       ],
       "bloque": "livraison 1",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-20",
@@ -367,8 +452,13 @@
         "Comme aujourd'hui : le CP valide dans Keystone."
       ],
       "bloque": "phase 2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-21",
@@ -384,8 +474,13 @@
         "Le bureau d'études d'une seule filiale ou d'un seul site."
       ],
       "bloque": "phase 1",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "other",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-22",
@@ -400,8 +495,13 @@
         "Le code de Keystone seulement, comme les autres outils."
       ],
       "bloque": "livraison 1",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-23",
@@ -417,8 +517,13 @@
         "La liste Mes tâches en page d'accueil."
       ],
       "bloque": "livraison 1",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-24",
@@ -434,8 +539,13 @@
         "« Mes projets » seulement."
       ],
       "bloque": "livraison 1",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-25",
@@ -451,8 +561,13 @@
         "Pas de tâches libres : seulement celles calculées."
       ],
       "bloque": "livraison 1",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-26",
@@ -468,8 +583,13 @@
         "Pas de reprise : le nouvel outil démarre vide sur les nouveaux projets ; les projets en cours restent dans Keystone jusqu'à leur fin."
       ],
       "bloque": "phase 1",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-27",
@@ -485,8 +605,13 @@
         "Tables gardées en archive dans Keystone (pas de suppression), écrans retirés."
       ],
       "bloque": "phase 4",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-28",
@@ -502,8 +627,13 @@
         "Socle copié de Vector."
       ],
       "bloque": "phase 0",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-D1",
@@ -515,8 +645,13 @@
       "contexte": "Une ligne par discipline : code, libellé, rôle du référent (pas de nom ici), nombre d'ingénieurs et de projeteurs, outils utilisés.",
       "aide": "process ; Process ; responsable process ; 4 ingénieurs ; 2 projeteurs ; AutoCAD P&ID, Excel\n…",
       "bloque": "livraison 2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-D2",
@@ -528,8 +663,13 @@
       "contexte": "Une ligne par règle : disciplines concernées, ce qui est comparé, gravité (bloquante ou non). Keystone en a 6 de démonstration.",
       "aide": "process ↔ électrique ; puissance des moteurs de la liste process = bilan de puissance ; bloquante\n…",
       "bloque": "livraison 2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-D3",
@@ -541,8 +681,13 @@
       "contexte": "Pour construire la lecture réelle des listes (R-107) : un fichier anonymisé par outil et par type de liste, et où ils sont déposés (Codex).",
       "aide": "EPLAN ; liste des matériels ; .xlsx ; référence Codex …\nTIA Portal ; table des variables API ; .xlsx ; …",
       "bloque": "livraison 2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-D4",
@@ -554,8 +699,13 @@
       "contexte": "Par type de machine : familles, poids (total 100 %), nombre minimal de pièces attendues. La liste actuelle est provisoire (5 familles à 20 %).",
       "aide": "EMP ; pid 25 % (1) ; bom 25 % (1) ; layout 20 % (1) ; electrique 20 % (2) ; analyse_fonctionnelle 10 % (1)\n…",
       "bloque": "phase 2",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "id": "ingenium:ING-D5",
@@ -567,8 +717,13 @@
       "contexte": "Le fichier XML (anonymisé) ou sa structure, son emplacement sur le serveur local, et la réponse de l'ingénierie : 3DEXPERIENCE ou SolidWorks PDM attribue-t-il les numéros ?",
       "aide": "Système maître : …\nEmplacement du fichier : …\nStructure : <article ref=… />",
       "bloque": "phase 2 articles",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "repondue",
+      "reponse": {
+        "choix": "donnee",
+        "note": "La beta ne doit avoir que des données fictives. Créé donc des données pour une entreprise fictive — Réponse : données fictives d'une entreprise fictive, créées pour la beta. — Développement lancé le 30/11/2026.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      }
     },
     {
       "outil": "ingenium",
@@ -638,8 +793,13 @@
         "Dès une livraison 1 bis."
       ],
       "bloque": "",
-      "statut": "ouverte",
-      "reponse": null,
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      },
       "nature": "question",
       "groupe": "interface",
       "ref": "ING-31",
@@ -654,8 +814,13 @@
         "Non : la démonstration commence tenue dans Keystone, l’administrateur bascule."
       ],
       "bloque": "",
-      "statut": "ouverte",
-      "reponse": null,
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      },
       "nature": "question",
       "groupe": "transition",
       "ref": "ING-32",
@@ -671,8 +836,13 @@
         "Attendre le connecteur Codex."
       ],
       "bloque": "lot 2b",
-      "statut": "ouverte",
-      "reponse": null,
+      "statut": "repondue",
+      "reponse": {
+        "choix": "default",
+        "note": "",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      },
       "nature": "question",
       "groupe": "personnes",
       "ref": "ING-33",
@@ -687,8 +857,13 @@
         "Toutes les personnes ayant le rôle Ingenium.EngineeringLead dans Clavis."
       ],
       "bloque": "",
-      "statut": "ouverte",
-      "reponse": null,
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      },
       "nature": "question",
       "groupe": "personnes",
       "ref": "ING-34",
@@ -703,8 +878,13 @@
         "Aussi l’ingénieur de la discipline responsable."
       ],
       "bloque": "",
-      "statut": "ouverte",
-      "reponse": null,
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "Réponse par défaut confirmée, appliquée par défaut.",
+        "date": "2026-11-30",
+        "source": "page Suivi Atrium"
+      },
       "nature": "question",
       "groupe": "personnes",
       "ref": "ING-35",
