@@ -2,7 +2,7 @@
 
 Liste commune à tous les outils, tenue dans Norma (`reste-a-faire/<outil>.json`, schéma `reste-a-faire/SCHEMA.md`), mise à jour le 1 décembre 2026. Produite par `npm run suivi` avec la page `.artifacts/suivi.html` (« Suivi Atrium ») ; ne pas la modifier à la main.
 
-**Avancement** : 871 faits, 103 en cours, 222 à faire, sur 1196 points.
+**Avancement** : 871 faits, 104 en cours, 222 à faire, sur 1197 points.
 
 ## Sommaire
 
@@ -19,8 +19,8 @@ Liste commune à tous les outils, tenue dans Norma (`reste-a-faire/<outil>.json`
 | [Modulus](#modulus) | 10 | 5 | 5 | 20 | 0 | 0 | 2026-12-01 |
 | [Vector](#vector) | 10 | 0 | 7 | 17 | 0 | 0 | 2026-12-01 |
 | [Ingenium](#ingenium) | 12 | 7 | 3 | 22 | 0 | 3 | 2026-12-01 |
-| [Norma (socle)](#norma) | 9 | 2 | 1 | 12 | 0 | 0 | 2026-12-01 |
-| **Total** | **871** | **103** | **222** | **1196** | | | |
+| [Norma (socle)](#norma) | 9 | 3 | 1 | 13 | 0 | 0 | 2026-12-01 |
+| **Total** | **871** | **104** | **222** | **1197** | | | |
 
 Priorité, statut et effort suivent le schéma commun ; l’échelle d’effort et la règle de reprise de chaque outil sont rappelées dans sa section. Les points faits sont listés sans leur description.
 
@@ -1529,7 +1529,7 @@ Faits : IN-D1 Bêta sur données fictives : entreprise Orvane Industries (P-10) 
 
 ## Norma (socle)
 
-9 faits, 2 en cours, 1 à faire. Source : Yhumiii27/Norma, `reste-a-faire/norma.json` ; reprise : tenu directement dans Norma. Effort : S < 2 jours, M ≤ 1 semaine, L ≤ 3 semaines, XL > 3 semaines.
+9 faits, 3 en cours, 1 à faire. Source : Yhumiii27/Norma, `reste-a-faire/norma.json` ; reprise : tenu directement dans Norma. Effort : S < 2 jours, M ≤ 1 semaine, L ≤ 3 semaines, XL > 3 semaines.
 
 ### Socle commun (règles, charte, registre, dépendances) (3 restants, 4 faits)
 
@@ -1549,7 +1549,11 @@ Faits : NO-001 Règles communes, charte, registre et dépendances ; NO-002 Texte
 
 Faits : NO-003 Questionnaire du responsable produit dans le socle ; NO-004 Reste à faire global de la solution ; NO-011 Une seule page de suivi : reste à faire et décisions de toute la suite.
 
-### Reprise par les outils (0 restants, 2 faits)
+### Reprise par les outils (1 restants, 2 faits)
+
+- **NO-013 · Démonstration commune Orvane Industries : appliquer le référentiel dans chaque outil** — *Prochaine étape · attend le responsable produit · effort L* · **en cours**  
+  Référentiel unique demo/orvane.json (personnes, rôles, clients, projets, affaires, CAPEX, documents, expéditions, QHSE, RH, essais) et ordre de chargement par les vrais flux (demo/README.md) ; chaque outil réécrit son jeu de démonstration d'après lui, Matrix applique les référentiels et les liens prévus, puis chargement sur le serveur commun.
+  *Avancement : Référentiel proposé le 1er déc. 2026 (PR de Norma) ; outils non modifiés. · Attend : Réponses DEMO-1 à DEMO-9 · Sources : demo/README.md, decisions/norma.json, DEMO-1 à DEMO-9, décision du propriétaire du 1er déc. 2026*
 
 Faits : NO-005 Arche, Crucible et Modulus passent au questionnaire commun ; NO-006 Les outils pointent vers le reste à faire global.
 
@@ -1572,6 +1576,7 @@ Faits : NO-005 Arche, Crucible et Modulus passent au questionnaire commun ; NO-0
 - 2026-12-01 — **Ingenium** : Ingenium#13 (lecture des vues de reprise de Keystone telles que publiées, ING-70, ING-71) et Ingenium#14 (page 404 en français, traduction, jeu de démonstration NDC-031 / RDP-072 enrichi) fusionnées ; IN-S04 fait (démonstration rechargée, la dernière fois à 14:09) ; IN-S05 fait (DI-K2, DI-K3 par Keystone#97, DI-M2 par Matrix, M-32) ; mode INGENIUM_KEYSTONE=views essayé puis remis à simulation : IN-S07 ajouté (aligner les démonstrations d’Ingenium et de Keystone), IN-S08 (adresses des autres outils sur le serveur, en attente d’accord) et IN-S09 (db:demo-topup) ajoutés.
 - 2026-12-01 — **Ingenium** : Ingenium#15 : démonstration alignée sur celle de Keystone (18 projets, personas = personnes de Keystone, FTU-052 confidentiel à la place de RDP-072, simulation = instantané des vues de Keystone) et npm run db:demo-topup ; IN-S07 fait côté code (rechargement et mode views sur le serveur en attente du « validé »), IN-S09 fait ; IN-S08 fait (NEXT_PUBLIC_KEYSTONE_URL, _CODEX_URL, _VIGIE_URL, _MATRIX_URL posées, Ingenium reconstruit) ; IN-S10 ajouté (brouillon DI-K7 à Keystone, non envoyé).
 - 2026-12-01 — **Norma (socle)** : Suivi mis à jour après les travaux du 1er décembre 2026 (Ingenium, Modulus, Vector, Keystone, Matrix, Codex, Cursus, Arche) ; questions ajoutées : ingenium:ING-48 à ING-53 et ING-60 à ING-69, modulus:DMO-1-a à DMO-1-d, vector:DV-1-a à DV-1-c, cursus:CU-192-Q1 ; NO-012 (transport des e-mails, rappel).
+- 2026-12-01 — **Norma (socle)** : Démonstration commune : référentiel demo/orvane.json et demo/README.md proposés (NO-013) ; questions norma:DEMO-1 à DEMO-9.
 - 2026-11-30 — **Keystone** : R-216 : CF-1 appliquée (Keystone#93, le directeur de portefeuille voit les projets confidentiels).
 - 2026-11-30 — **Codex** : CX-020 fait (Codex#45, O-12 / D-34) ; CX-113 en cours (Codex#45, DPE-1 / D-35, 9 types à confirmer par le juriste) ; CX-134 : directeur de portefeuille (Codex#46) ; CX-R07 : catégorie opco sans personne (Codex#47, D-36) ; CX-135 ajouté (DPE-2, décidé, non construit).
 - 2026-11-30 — **Vigie** : VG-N11 fait (Vigie#56, traduction de l’interface, partie 4).
@@ -1614,4 +1619,3 @@ Faits : NO-005 Arche, Crucible et Modulus passent au questionnaire commun ; NO-0
 - 2026-11-27 — **Matrix** : Norma 3.0.0 : suite renommée Atrium, cookie atrium-theme (ancien nom lu à défaut) ; point d'adoption MX-N10. MX-N11 : renommage du serveur commun, opération séparée.
 - 2026-11-27 — **Matrix** : MX-N10 fait (Matrix#107 : dépôt Atrium, contrats v2 des messages, « Filiale partenaire ») ; MX-N11 en cours (fiche d’opération prête, serveur non renommé) ; noms stockés d’Arche dans la fiche (Matrix#108) ; catalogue sans l’ancien nom (Matrix#109).
 - 2026-11-27 — **Matrix** : MX-R12 ajouté (Matrix#110 : Ingenium dans le socle ; sur le serveur, rôle ingenium_app, schéma ingenium et mot de passe posés, 03-droits.sql rejoué sans écart, 16 liens restent) ; MX-R13 ajouté (DM-1 à DM-3 de Clavis, à appliquer) ; MX-R14 ajouté (publications de confidentialité et d’équipe de Keystone, Matrix#111, #112, à appliquer après 0086) ; question REN-1 close (doublon de R-1).
-- 2026-11-27 — **Modulus** : Norma 2.4.0 : MO-N02 ajouté (tronc commun des menus, Mes tâches / Mes approbations de toute la suite).

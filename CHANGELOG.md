@@ -1,5 +1,24 @@
 # Norma — journal des versions
 
+## 3.2.0 — 1er décembre 2026
+
+Décision du propriétaire du même jour : recréer une démonstration fictive cohérente pour toute la suite, de taille moyenne,
+construite par les vrais flux entre outils ; remise à zéro des outils métier, réécriture des seuls référentiels dans Matrix
+et des seules personnes fictives dans Clavis.
+
+- **Démonstration commune** (`demo/`, proposition) : référentiel unique `demo/orvane.json` — Orvane Industries, 3 zones,
+  3 filiales, 6 sites actifs, 45 personnes (matricule `EMP-10xx` et adresse `@atrium.example` communs, un rôle par outil
+  avec la clé exacte de l'outil, chaque rôle de validation tenu, valideur distinct du demandeur), 12 clients, catalogue de
+  Modulus, 8 projets Keystone (dont 1 confidentiel), 11 affaires, 7 CAPEX à tous les stades, livrables et documents Codex,
+  expéditions, événements et études de sécurité, titres de Cursus, essais de Crucible ; dates relatives au jour métier,
+  numéros attribués par l'outil propriétaire (clé stable `cle` pour les renvois). `demo/README.md` : principes, ordre de
+  chargement par les flux (Arche, Modulus et Keystone en deux temps), contenu du jeu de chaque outil, flux non rejouables
+  (F1 à F17) et leur remplacement. Contrôles `test/demo.test.mjs`.
+- `demo` est distribué aux outils (`DISTRIBUE` de `outils/norma.mjs`) : les jeux de démonstration liront
+  `norma/demo/orvane.json` au lieu d'en recopier le contenu.
+- **Suivi** : questions `norma:DEMO-1` à `DEMO-9` (`decisions/norma.json`), point `NO-013` (`reste-a-faire/norma.json`).
+- **Version mineure** : aucun outil ne change son code tant que DEMO-1 n'est pas répondue.
+
 ## 3.1.1 — 27 novembre 2026
 
 - **Filiale partenaire** (décision du propriétaire du même jour) : la filiale partenaire de Crucible s'appelle partout
