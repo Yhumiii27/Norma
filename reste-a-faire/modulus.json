@@ -55,6 +55,10 @@
     {
       "date": "2026-12-01",
       "text": "MO-C9 fait (DK-3 côté Modulus, Modulus#16 : numéro du chrono réservé dans Keystone à la commande de pièces, activé sur le serveur, MODULUS_KEYSTONE_NUMBERS=api) ; MO-C2 fait (Modulus#17 : reprise des clients de Keystone, exécutée sur le serveur, 14 créés, 16 déjà connus) ; DMO-1-a mise à jour et DMO-1-e ajoutée."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "DMO-1-e décidée par le propriétaire (choix par défaut : commande de pièces refusée sans code court) ; codes courts des 15 clients de démonstration posés (Modulus#18, npm run db:demo-topup exécuté sur le serveur) : plus aucun client sans code dans Modulus ni dans Keystone."
     }
   ],
   "items": [

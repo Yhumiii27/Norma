@@ -40,6 +40,10 @@
     {
       "date": "2026-12-01",
       "text": "Ingenium#13 (lecture des vues de reprise de Keystone telles que publiées, ING-70, ING-71) et Ingenium#14 (page 404 en français, traduction, jeu de démonstration NDC-031 / RDP-072 enrichi) fusionnées ; IN-S04 fait (démonstration rechargée, la dernière fois à 14:09) ; IN-S05 fait (DI-K2, DI-K3 par Keystone#97, DI-M2 par Matrix, M-32) ; mode INGENIUM_KEYSTONE=views essayé puis remis à simulation : IN-S07 ajouté (aligner les démonstrations d’Ingenium et de Keystone), IN-S08 (adresses des autres outils sur le serveur, en attente d’accord) et IN-S09 (db:demo-topup) ajoutés."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Ingenium#15 : démonstration alignée sur celle de Keystone (18 projets, personas = personnes de Keystone, FTU-052 confidentiel à la place de RDP-072, simulation = instantané des vues de Keystone) et npm run db:demo-topup ; IN-S07 fait côté code (rechargement et mode views sur le serveur en attente du « validé »), IN-S09 fait ; IN-S08 fait (NEXT_PUBLIC_KEYSTONE_URL, _CODEX_URL, _VIGIE_URL, _MATRIX_URL posées, Ingenium reconstruit) ; IN-S10 ajouté (brouillon DI-K7 à Keystone, non envoyé)."
     }
   ],
   "items": [
@@ -435,7 +439,8 @@
     },
     {
       "evidence": [
-        "Essai du 1er déc. 2026 : INGENIUM_KEYSTONE=views puis retour à simulation"
+        "Essai du 1er déc. 2026 : INGENIUM_KEYSTONE=views puis retour à simulation",
+        "Ingenium#15 : démonstration alignée sur celle de Keystone"
       ],
       "id": "IN-S07",
       "title": "Aligner les jeux de démonstration d’Ingenium et de Keystone avant le mode views",
@@ -443,16 +448,16 @@
       "category": "mise_en_service",
       "kind": "exploitation",
       "priority": "prochaine_etape",
-      "status": "non_commence",
-      "waiting_on": "Jeu de démonstration de Keystone (personnes, équipes, projet confidentiel) aligné sur celui d’Ingenium",
+      "status": "bloque_attente_proprietaire",
+      "waiting_on": "« Validé » du propriétaire pour recharger la démonstration sur le serveur et passer INGENIUM_KEYSTONE=views",
       "effort": "M",
       "sources": [
         "Session du 1er déc. 2026 (essai du mode views sur le serveur)"
       ],
       "progress": {
-        "state": "a_faire",
-        "delivery": null,
-        "note": "Serveur remis à INGENIUM_KEYSTONE=simulation le 1er déc. 2026."
+        "state": "en_cours",
+        "delivery": "Ingenium#15",
+        "note": "Fait côté code (Ingenium#15) : 18 projets de Keystone, personas = personnes de la démonstration de Keystone, FTU-052 projet confidentiel à la place de RDP-072, simulation = instantané des vues de Keystone. Reste sur le serveur : rechargement de la démonstration et passage en views, en attente du « validé » du propriétaire."
       }
     },
     {
@@ -463,16 +468,16 @@
       "category": "mise_en_service",
       "kind": "exploitation",
       "priority": "prochaine_etape",
-      "status": "bloque_attente_proprietaire",
-      "waiting_on": "Accord du propriétaire pour poser les variables (nouvelle construction de l’image)",
+      "status": "non_commence",
+      "waiting_on": "",
       "effort": "S",
       "sources": [
         "Session du 1er déc. 2026"
       ],
       "progress": {
-        "state": "a_faire",
-        "delivery": null,
-        "note": "Constaté le 1er déc. 2026."
+        "state": "fait",
+        "delivery": "Serveur, 1er déc. 2026",
+        "note": "NEXT_PUBLIC_KEYSTONE_URL, NEXT_PUBLIC_CODEX_URL, NEXT_PUBLIC_VIGIE_URL et NEXT_PUBLIC_MATRIX_URL posées sur le serveur ; Ingenium reconstruit."
       }
     },
     {
@@ -491,9 +496,30 @@
         "Modulus : npm run db:demo-topup (Modulus#15)"
       ],
       "progress": {
+        "state": "fait",
+        "delivery": "Ingenium#15",
+        "note": "npm run db:demo-topup : n’ajoute que ce qui manque à une base de démonstration existante."
+      }
+    },
+    {
+      "evidence": [],
+      "id": "IN-S10",
+      "title": "Demande DI-K7 à Keystone : une démonstration qui parle d’ingénierie",
+      "description": "Brouillon de demande au jeu de démonstration de Keystone (aucune vue ni colonne nouvelle) : tâches d’ingénierie nommées par discipline sur HLT-026, NDC-031 et EWA-051, affectées à des personnes avec une adresse publiée ; un moyen de distinguer le référent d’ingénierie d’un projet ; Antoine Girard dans l’équipe de NDC-031 ; un équipement pour FTU-052 et pour EWA-051.",
+      "category": "mise_en_service",
+      "kind": "demande",
+      "priority": "prochaine_etape",
+      "status": "bloque_attente_proprietaire",
+      "waiting_on": "« Validé » du propriétaire pour envoyer la demande à Keystone",
+      "effort": "S",
+      "sources": [
+        "docs/DEMANDES.md d’Ingenium, DI-K7",
+        "IN-S07"
+      ],
+      "progress": {
         "state": "a_faire",
         "delivery": null,
-        "note": "Point possible, relevé le 1er déc. 2026."
+        "note": "Brouillon écrit le 1er déc. 2026, non envoyé."
       }
     }
   ]
