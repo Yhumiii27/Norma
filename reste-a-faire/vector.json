@@ -59,6 +59,10 @@
     {
       "date": "2026-12-01",
       "text": "VE-D7 clos côté Vector : le numéro du chrono est réservé par Modulus à la commande (Modulus#16) et recopié par Vector, qui ne réserve pas."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Audit du 1er déc. 2026 (Vector#10) : VE-A1 à VE-A3 faits (transition en une transaction, criblage valable six mois, chrono vérifié dans Keystone) ; VE-S1 ajouté (VECTOR_KEYSTONE_CHRONO à activer après accord)."
     }
   ],
   "items": [
@@ -418,6 +422,99 @@
         "state": "fait",
         "delivery": null,
         "note": "Clos sans développement le 1er déc. 2026 : Vector ne réserve pas, il recopie le numéro réservé par Modulus à la commande (Modulus#16, DMO-1-a) — sinon deux numéros pour une commande."
+      }
+    },
+    {
+      "id": "VE-A1",
+      "title": "Transition de livraison en une seule transaction, avec audit",
+      "description": "transitionAction verrouille l’expédition, écrit les faits datés, évalue les blocages sur les faits lus dans la même transaction, puis écrit état, jalon et ligne d’audit (avec les faits) ; une transition refusée n’écrit rien.",
+      "category": "beta",
+      "kind": "correctif_audit",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "Audit des workflows de la suite du 1er déc. 2026"
+      ],
+      "evidence": [
+        "Vector#10"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Vector#10",
+        "note": "Fusionné le 1er déc. 2026 (Vector#10)."
+      }
+    },
+    {
+      "id": "VE-A2",
+      "title": "Criblage sanctions valable six mois (D-9)",
+      "description": "Un criblage « ok » de plus de six mois compte comme à refaire (effectiveCheckState, src/domain/compliance.ts) : réservation refusée, « criblage expiré » sur la fiche et l’écran Douane.",
+      "category": "beta",
+      "kind": "correctif_audit",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "Audit des workflows de la suite du 1er déc. 2026"
+      ],
+      "evidence": [
+        "Vector#10"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Vector#10",
+        "note": "Fusionné le 1er déc. 2026 (Vector#10)."
+      },
+      "aliases": [
+        "D-9"
+      ]
+    },
+    {
+      "id": "VE-A3",
+      "title": "Numéro du chrono vérifié dans keystone.pub_numeros_projets (DK-3)",
+      "description": "Connecteur src/server/integrations/keystone/project-numbers.ts, variable VECTOR_KEYSTONE_CHRONO off | simulation | views : un numéro non réservé est refusé (API 422 chrono_number_not_reserved), une vue illisible est un refus « source indisponible » (API 503), jamais une erreur de page.",
+      "category": "beta",
+      "kind": "correctif_audit",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "Audit des workflows de la suite du 1er déc. 2026"
+      ],
+      "evidence": [
+        "Vector#10"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Vector#10",
+        "note": "Fusionné le 1er déc. 2026 (Vector#10)."
+      },
+      "aliases": [
+        "DK-3"
+      ]
+    },
+    {
+      "id": "VE-S1",
+      "title": "À activer sur le serveur : VECTOR_KEYSTONE_CHRONO=views",
+      "description": "Poser VECTOR_KEYSTONE_CHRONO=views sur le serveur de Vector (lecture de keystone.pub_numeros_projets, appliquée par Matrix, M-31) ; sans elle, seule la forme du numéro est contrôlée.",
+      "category": "beta",
+      "kind": "mise_en_production",
+      "priority": "prochaine_etape",
+      "status": "bloque_attente_proprietaire",
+      "waiting_on": "Accord du propriétaire pour modifier la configuration du serveur",
+      "effort": "S",
+      "sources": [
+        "Vector#10",
+        "docs/spec/05-echanges.md § 2 bis"
+      ],
+      "evidence": [],
+      "progress": {
+        "state": "a_faire",
+        "delivery": null,
+        "note": "En attente de l’accord du propriétaire (1er déc. 2026)."
       }
     }
   ]

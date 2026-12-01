@@ -264,6 +264,10 @@
     {
       "date": "2026-12-01",
       "text": "AR-055 fait : M-20 traitée par Matrix (M-30, Matrix#114) et appliquée sur le serveur."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Audit du 1er déc. 2026 : AR-056 fait (Arche#71) — versions de dossier figées gelées en base par déclencheur."
     }
   ],
   "items": [
@@ -1634,6 +1638,28 @@
         "state": "fait",
         "delivery": "Arche#70, Matrix#114",
         "note": "Envoyée le 30 nov. 2026 (Arche#70), traitée par Matrix (M-30) et appliquée sur le serveur ; référentiels remis en cohérence le 1er déc. 2026 (site smc réactivé)."
+      }
+    },
+    {
+      "id": "AR-056",
+      "title": "Versions de dossier figées refusées en base",
+      "description": "Une version de dossier figée (empreinte SHA-256 de son contenu canonique) n’était immuable que par le code. Migration 0039 : déclencheur dossier_versions_frozen (contenu, empreinte, numéro, figement, modèle, retour en brouillon, second dépôt Codex et suppression refusés, cascade comprise) et dossier_versions_no_truncate ; restent permis les changements d’état, row_version et le premier dépôt Codex.",
+      "category": "dossiers_circuits",
+      "kind": "correctif_audit",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "Audit des workflows de la suite du 1er déc. 2026"
+      ],
+      "evidence": [
+        "Arche#71 : migration 0039_frozen_dossier_versions, src/server/db/frozen-dossier.test.ts"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Arche#71",
+        "note": "Fusionné le 1er déc. 2026 (Arche#71)."
       }
     }
   ]

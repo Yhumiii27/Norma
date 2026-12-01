@@ -94,6 +94,10 @@
     {
       "date": "2026-12-01",
       "text": "Migrations 0007 à 0010 appliquées sur le serveur (CX-134, CX-020, CX-R07) ; CODEX_MIGRATION_BACKUP retirée (CX-048) ; DPE-2 décidée, chiffrement au repos à construire (CX-135)."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Audit du 1er déc. 2026 (Codex#48) : CX-136 à CX-139 faits (domaines des états, gel en base, un jeton par outil, cross-spawn) ; CX-140 ajouté (jetons et migration 0011 à activer après accord)."
     }
   ],
   "items": [
@@ -3800,6 +3804,115 @@
       "aliases": [
         "DPE-2"
       ]
+    },
+    {
+      "id": "CX-136",
+      "title": "Contraintes de domaine des colonnes d’état (Norma § 4)",
+      "description": "Migration générée 0011_domaines_des_etats : contrainte de domaine sur les états, origines, rattachements, confidentialités et règles de conservation des documents, révisions, circuits, demandes de modification, types, fonctions et passages du planificateur ; listes typées dans src/db/schema.ts.",
+      "category": "securite_et_conformite",
+      "kind": "correctif_audit",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "Audit des workflows de la suite du 1er déc. 2026"
+      ],
+      "evidence": [
+        "Codex#48"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Codex#48",
+        "note": "Fusionné le 1er déc. 2026 (Codex#48)."
+      }
+    },
+    {
+      "id": "CX-137",
+      "title": "Gel en base des révisions en vigueur, étapes décidées et circuits clos",
+      "description": "Déclencheurs revisions_frozen (seul le passage « en vigueur → remplacée » admis), workflow_steps_frozen et workflows_frozen posés par openDb() ; tests tests/integration/frozen-approvals.test.ts.",
+      "category": "securite_et_conformite",
+      "kind": "correctif_audit",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "Audit des workflows de la suite du 1er déc. 2026"
+      ],
+      "evidence": [
+        "Codex#48"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Codex#48",
+        "note": "Fusionné le 1er déc. 2026 (Codex#48)."
+      }
+    },
+    {
+      "id": "CX-138",
+      "title": "Un jeton par outil pour POST /api/documents",
+      "description": "CODEX_DOCUMENTS_TOKENS (paires outil=jeton) : le jeton désigne l’application, sourceRef sous son préfixe, gel juridique réservé à Arche, application journalisée ; l’ancien CODEX_DOCUMENTS_TOKEN commun reste accepté avec un avertissement tant que la nouvelle variable n’est pas posée.",
+      "category": "securite_et_conformite",
+      "kind": "correctif_audit",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "Audit des workflows de la suite du 1er déc. 2026"
+      ],
+      "evidence": [
+        "Codex#48"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Codex#48",
+        "note": "Fusionné le 1er déc. 2026 (Codex#48)."
+      }
+    },
+    {
+      "id": "CX-139",
+      "title": "Mise à jour de cross-spawn (avis de sécurité critique)",
+      "description": "Dépendance cross-spawn montée au-delà de la version visée par l’avis critique.",
+      "category": "exploitation_et_deploiement",
+      "kind": "correctif_audit",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "Audit des workflows de la suite du 1er déc. 2026"
+      ],
+      "evidence": [
+        "Codex#48"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Codex#48",
+        "note": "Fusionné le 1er déc. 2026 (Codex#48)."
+      }
+    },
+    {
+      "id": "CX-140",
+      "title": "À activer sur le serveur : jetons par outil et migration 0011",
+      "description": "Appliquer la migration 0011 sur le serveur ; poser CODEX_DOCUMENTS_TOKENS (arche=…, ingenium=…, keystone=… quand ils déposent), donner à chaque outil son jeton, puis retirer CODEX_DOCUMENTS_TOKEN.",
+      "category": "exploitation_et_deploiement",
+      "kind": "mise_en_production",
+      "priority": "prochaine_etape",
+      "status": "bloque_attente_proprietaire",
+      "waiting_on": "Accord du propriétaire pour modifier la configuration du serveur",
+      "effort": "S",
+      "sources": [
+        "Codex#48",
+        "docs/api.md, « Application identifiée par son jeton »"
+      ],
+      "evidence": [],
+      "progress": {
+        "state": "a_faire",
+        "delivery": null,
+        "note": "En attente de l’accord du propriétaire (1er déc. 2026)."
+      }
     }
   ]
 }

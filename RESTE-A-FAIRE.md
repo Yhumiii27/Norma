@@ -2,25 +2,25 @@
 
 Liste commune à tous les outils, tenue dans Norma (`reste-a-faire/<outil>.json`, schéma `reste-a-faire/SCHEMA.md`), mise à jour le 1 décembre 2026. Produite par `npm run suivi` avec la page `.artifacts/suivi.html` (« Suivi Atrium ») ; ne pas la modifier à la main.
 
-**Avancement** : 871 faits, 104 en cours, 222 à faire, sur 1197 points.
+**Avancement** : 885 faits, 105 en cours, 227 à faire, sur 1217 points.
 
 ## Sommaire
 
 | Outil | Fait | En cours | À faire | Total | Bloquant production (restants) | À décider (restants) | Mis à jour |
 |---|---:|---:|---:|---:|---:|---:|---|
-| [Keystone](#keystone) | 147 | 29 | 52 | 228 | 14 | 20 | 2026-12-01 |
-| [Codex](#codex) | 66 | 15 | 66 | 147 | 0 | 54 | 2026-12-01 |
+| [Keystone](#keystone) | 149 | 29 | 54 | 232 | 14 | 20 | 2026-12-01 |
+| [Codex](#codex) | 70 | 15 | 67 | 152 | 0 | 54 | 2026-12-01 |
 | [Vigie](#vigie) | 301 | 13 | 55 | 369 | 6 | 29 | 2026-11-30 |
 | [Cursus](#cursus) | 181 | 2 | 17 | 200 | 1 | 0 | 2026-12-01 |
-| [Arche](#arche) | 51 | 9 | 2 | 62 | 3 | 1 | 2026-12-01 |
+| [Arche](#arche) | 52 | 9 | 2 | 63 | 3 | 1 | 2026-12-01 |
 | [Crucible](#crucible) | 33 | 4 | 3 | 40 | 1 | 1 | 2026-11-27 |
 | [Clavis](#clavis) | 22 | 2 | 6 | 30 | 0 | 0 | 2026-11-27 |
-| [Matrix](#matrix) | 29 | 15 | 5 | 49 | 1 | 3 | 2026-12-01 |
+| [Matrix](#matrix) | 31 | 16 | 5 | 52 | 1 | 3 | 2026-12-01 |
 | [Modulus](#modulus) | 10 | 5 | 5 | 20 | 0 | 0 | 2026-12-01 |
-| [Vector](#vector) | 10 | 0 | 7 | 17 | 0 | 0 | 2026-12-01 |
-| [Ingenium](#ingenium) | 12 | 7 | 3 | 22 | 0 | 3 | 2026-12-01 |
+| [Vector](#vector) | 13 | 0 | 8 | 21 | 0 | 0 | 2026-12-01 |
+| [Ingenium](#ingenium) | 14 | 7 | 4 | 25 | 0 | 3 | 2026-12-01 |
 | [Norma (socle)](#norma) | 9 | 3 | 1 | 13 | 0 | 0 | 2026-12-01 |
-| **Total** | **871** | **104** | **222** | **1197** | | | |
+| **Total** | **885** | **105** | **227** | **1217** | | | |
 
 Priorité, statut et effort suivent le schéma commun ; l’échelle d’effort et la règle de reprise de chaque outil sont rappelées dans sa section. Les points faits sont listés sans leur description.
 
@@ -28,9 +28,9 @@ Priorité, statut et effort suivent le schéma commun ; l’échelle d’effort 
 
 ## Keystone
 
-147 faits, 29 en cours, 52 à faire. Source : Yhumiii27/Keystone, `docs/reste-a-developper.json` (commit `b24fd0d`) ; reprise : copie fidèle. Effort : S < 2 jours, M ≤ 1 semaine, L ≤ 3 semaines, XL > 3 semaines.
+149 faits, 29 en cours, 54 à faire. Source : Yhumiii27/Keystone, `docs/reste-a-developper.json` (commit `b24fd0d`) ; reprise : copie fidèle. Effort : S < 2 jours, M ≤ 1 semaine, L ≤ 3 semaines, XL > 3 semaines.
 
-### Plateforme et mise en production (17 restants, 16 faits)
+### Plateforme et mise en production (18 restants, 16 faits)
 
 - **R-003 · Héberger une instance multi-utilisateur (bêta puis production)** — *Bloquant production · partiel · effort M* · **en cours (Livraison 8)**  
   La PR #1 (ouverte, non fusionnée) apporte un Dockerfile Coolify : un seul conteneur next start sur le port 3000, PGlite et fichiers sur un volume /data. Il reste à la rebaser sur la livraison 6, construire et tester l’image, ajouter NEXT_PUBLIC_CODEX_URL aux arguments de build, configurer TLS et domaine, et protéger l’accès tant que l’authentification manque. Ensuite viennent la préproduction et la production avec PostgreSQL et un worker ; leur cible (Azure, serveur interne ou cloud) reste à décider. Analyse comparative du 25 oct. 2026 : l’hébergement d’une instance multi-utilisateur est un prérequis de production (bloquant), rappelé par l’analyse comparative ; aucun changement de priorité.
@@ -74,6 +74,9 @@ Priorité, statut et effort suivent le schéma commun ; l’échelle d’effort 
 - **R-221 · Copier les sauvegardes de Keystone hors de l’hôte** — *Prochaine étape · attend le responsable produit · effort S*  
   Les instantanés de Keystone sont écrits dans /data/backups, sur le même hôte que l’application : une panne ou une perte de l’hôte les emporte. Les copier hors de l’hôte (sauvegarde du serveur commun, autre disque ou autre machine), selon le guide d’exploitation de la suite.
   *Avancement : Ajouté le 1er déc. 2026 après R-220. Il faut une destination extérieure (stockage S3 ou autre serveur), que le propriétaire choisit ; la copie y est chiffrée (REGLES § 9 : aucune donnée ne sort du serveur interne sans l’accord de la DSI). · Attend : Choix par le propriétaire d’une destination extérieure à l’hôte (stockage S3 ou autre serveur) · Sources : docs/EXPLOITATION.md § 13, Session du 1er déc. 2026 (R-220)*
+- **R-225 · À activer sur le serveur : migration 0088, jeton Codex et vues de projet avec confidentialité** — *Prochaine étape · attend le responsable produit · effort S*  
+  Déployer la migration 0088 ; poser CODEX_DOCUMENTS_TOKEN / _SECRET et CODEX_DEPARTMENT de Keystone (jeton donné par Codex, CX-140) ; envoyer à Matrix la note de réapplication des vues de projet avec confidentialite (brouillon docs/delivery-9/notes-confidentiality-share.md), puis application par Matrix (MX-R14).
+  *Avancement : En attente de l’accord du propriétaire (1er déc. 2026). · Attend : Accord du propriétaire (configuration du serveur, « validé » de la note à Matrix) · Sources : Keystone#98, docs/delivery-9/notes-confidentiality-share.md*
 - **R-018 · Mémoriser les préférences par utilisateur (langue, menu, projet, zone)** — *Plus tard · partiel · effort S*  
   Une fois l’authentification en place, stocker en base, par utilisateur, la langue (français par défaut, choix FR/EN suivant l’utilisateur sur tous ses postes, X-1), l’état du menu, le dernier projet, la zone et les préférences de notification, qui vivent aujourd’hui dans des cookies du navigateur.
   *Attend : Authentification réelle et vrais comptes (R-038, R-039) · Sources : X-1, X-6b, 01 OQ1, 00 §7.2, DELIVERY-1.md §7*
@@ -86,14 +89,14 @@ Priorité, statut et effort suivent le schéma commun ; l’échelle d’effort 
 
 Faits : R-001 Fusionner la livraison 6 dans main ; R-002 Passer de PGlite à un serveur PostgreSQL ; R-006 Mettre en place des tâches planifiées côté serveur ; R-007 Gérer les secrets et la configuration de production ; R-008 Durcir la sécurité HTTP ; R-009 Ajouter journalisation, supervision et alertes ; R-010 Sécuriser les écritures concurrentes en multi-utilisateur ; R-011 Démarrer la production sans données de démonstration ; R-013 Remplacer l’horloge figée au 25 sept. 2026 par l’horloge réelle ; R-015 Notifier les événements clés aux personnes concernées (X-6a) ; R-016 Mettre en place l’intégration continue et versionner les tests de bout en bout ; R-017 Tenir la charge avec de vrais volumes de données ; R-175 Analyser par antivirus les fichiers déposés dans Keystone ; R-176 Ajouter des pages d'erreur et « page introuvable » traduites ; R-199 Rappels d’échéances et rapports programmés (envoi automatique) ; R-220 Rallumer les sauvegardes propres de Keystone sur le serveur.
 
-### Authentification, utilisateurs et droits (4 restants, 14 faits)
+### Authentification, utilisateurs et droits (4 restants, 15 faits)
 
 - **R-044 · Créer le rôle Finance (contrat, facturation, grille de taux)** — *Bloquant production · non commencé · effort M* · **en cours (Livraison 8)**  
   Ajouter un rôle Finance (persona, ROLE_SCREENS, contrôles serveur, exports, i18n). Directeur, CP du projet et Finance modifient la page Contrat ; les achats perdent ce droit (P-4). Finance et directeur tiennent la grille des taux et coefficients, les CP la consultent (P-12).
   *Avancement : Livraison 8 : rôle Finance (9e persona Léa Marchand), droits P-4 sur le contrat, lecture seule sur Budget / Heures / Facturation ; questions ouvertes : factures, périmètre des projets. · Attend : Responsable produit : droits de Finance sur l’émission et le « payé » des factures client · Sources : P-4, P-12, A-10, 04 Q7, DELIVERY-2.md §7, DELIVERY-3.md §6, §7, DELIVERY-6.md §5*
 - **R-216 · Confidentialité des projets et équipe du projet, publiées aux autres outils** — *Prochaine étape · attend un système externe · effort M* · **en cours (Keystone#90, #93)**  
   Décisions du propriétaire du 27 nov. 2026 (ING-29, ING-30, source de la confidentialité) : un projet confidentiel n’est vu que de son équipe (équipe nommée, personnes affectées à une tâche ou à une activité, parties prenantes internes) ; Keystone donne la confidentialité et l’équipe à tous les outils (confidentialite en fin de pub_projets, nouvelle vue pub_equipes_projets, définies par Matrix).
-  *Avancement : Construit et fusionné le 27 nov. 2026 (Keystone#90) : niveau normal \| confidentiel fixé par les responsables du projet, projet confidentiel absent pour les autres de toute liste, recherche, export et total ; choix par défaut CF-1 (un directeur non membre ne le voit pas), CF-2, CF-3 (limite connue : quelques compteurs globaux calculés sur toute l’entreprise). Reste : publications appliquées par Matrix. 30 nov. 2026 : CF-1 répondue (« oui ») et appliquée (Keystone#93) : le directeur de portefeuille voit tous les projets confidentiels ; même règle dans Ingenium (ING-29 ter) et Codex (D-33). · Attend : Matrix : appliquer les deux publications après le déploiement de la migration 0086 (Matrix#111, #112) · Sources : docs/DECISIONS.md, « Confidentialité des projets et équipe projet » (27 nov. 2026), docs/delivery-9/notes-confidentiality.md*
+  *Avancement : Construit et fusionné le 27 nov. 2026 (Keystone#90) : niveau normal \| confidentiel fixé par les responsables du projet, projet confidentiel absent pour les autres de toute liste, recherche, export et total ; choix par défaut CF-1 (un directeur non membre ne le voit pas), CF-2, CF-3 (limite connue : quelques compteurs globaux calculés sur toute l’entreprise). Reste : publications appliquées par Matrix. 30 nov. 2026 : CF-1 répondue (« oui ») et appliquée (Keystone#93) : le directeur de portefeuille voit tous les projets confidentiels ; même règle dans Ingenium (ING-29 ter) et Codex (D-33). 1er déc. 2026 (Keystone#98, R-223) : confidentialite en fin des 17 requêtes de référence de projet et de pub_equipes_projets ; vues à réappliquer par Matrix (R-225). · Attend : Matrix : appliquer les deux publications après le déploiement de la migration 0086 (Matrix#111, #112) · Sources : docs/DECISIONS.md, « Confidentialité des projets et équipe projet » (27 nov. 2026), docs/delivery-9/notes-confidentiality.md*
 - **R-040 · Décider où s’attribuent les rôles (groupes Entra ou écran Keystone)** — *À décider · attend le responsable produit · effort M*  
   Choisir si les rôles (directeur, CP, chef de service, achats, qualité, futur rôle Finance) viennent des groupes Entra ID ou d’un écran d’administration des utilisateurs. Un tel écran, absent du prototype, demande la validation du responsable produit.
   *Attend : Choix du responsable produit et de l’IT · Sources : I-2a, P-4, P-12, CLAUDE.md « No new tools without approval »*
@@ -101,9 +104,9 @@ Faits : R-001 Fusionner la livraison 6 dans main ; R-002 Passer de PGlite à un 
   Le responsable produit a retenu « pas d'accès client au lancement » (I-2b) ; le portail est construit mais le client n'est qu'un profil de démonstration rattaché à une organisation codée en dur. Avant d'ouvrir le portail, décider du mode de connexion des clients (invités Entra B2B ou lien par e-mail), de leur rattachement à une organisation et des conditions d'utilisation, puis le brancher.
   *Avancement :  25 oct. 2026 (responsable produit) : tout ce à quoi la filiale (client interne) accédait dans Keystone remonte désormais dans Arche par les vues pub_, plus dans Keystone ; le portail Keystone ne concerne plus que les clients externes. 10 nov. 2026 : sans objet (portail client retiré, D9-22). · Attend : Décision du responsable produit et de la DSI sur la date d'ouverture du portail et le mode de connexion client · Sources : I-2b, 00 §8.12, 00 §10 I-2, P-10c, DELIVERY-6.md §4 (Client portal), §8 P-1*
 
-Faits : R-038 Remplacer « Voir en tant que » par la connexion Microsoft Entra ID ; R-039 Passer des 8 personas figés à de vrais utilisateurs ; R-041 Fonder les droits de modification sur l’équipe projet nominative ; R-042 Refuser au client les écrans hors portail et les projets d’autres organisations ; R-043 Masquer au client réunions internes, transcriptions, NC et achats de son projet ; R-045 Retirer aux chefs de service la création de projet ; R-046 Masquer taux horaires et prix fournisseurs aux rôles non autorisés ; R-047 Réserver le dépôt et la révision Codex à l’équipe interne du projet ; R-048 Limiter chaque chef de service aux demandes de ressources de son service ; R-049 Restreindre « Mon travail » d’autrui selon la hiérarchie et les projets ; R-050 Réserver l’envoi des comptes rendus à l’organisateur et au CP ; R-051 Ajouter la délégation des validations à un suppléant sur une période ; R-052 Étendre la recherche globale au portefeuille, filtrée selon les droits ; R-190 Filiale = client interne ; projet rattaché à son CAPEX.
+Faits : R-038 Remplacer « Voir en tant que » par la connexion Microsoft Entra ID ; R-039 Passer des 8 personas figés à de vrais utilisateurs ; R-041 Fonder les droits de modification sur l’équipe projet nominative ; R-042 Refuser au client les écrans hors portail et les projets d’autres organisations ; R-043 Masquer au client réunions internes, transcriptions, NC et achats de son projet ; R-045 Retirer aux chefs de service la création de projet ; R-046 Masquer taux horaires et prix fournisseurs aux rôles non autorisés ; R-047 Réserver le dépôt et la révision Codex à l’équipe interne du projet ; R-048 Limiter chaque chef de service aux demandes de ressources de son service ; R-049 Restreindre « Mon travail » d’autrui selon la hiérarchie et les projets ; R-050 Réserver l’envoi des comptes rendus à l’organisateur et au CP ; R-051 Ajouter la délégation des validations à un suppléant sur une période ; R-052 Étendre la recherche globale au portefeuille, filtrée selon les droits ; R-190 Filiale = client interne ; projet rattaché à son CAPEX ; R-223 Colonne confidentialite en fin de toutes les publications de projet.
 
-### Intégrations avec les autres systèmes (19 restants, 9 faits)
+### Intégrations avec les autres systèmes (20 restants, 10 faits)
 
 - **R-022 · Réconcilier les codes projet (#000, XXX000, Cursus, Vigie) dans la fiche projet** — *Bloquant production · attend le responsable produit · effort M*  
   La fiche projet doit porter et réconcilier le numéro ingénierie #000 (liste incrémentée) et le code analytique XXX000 créé dans Sage et donc imposé, au lieu de les générer. Elle doit aussi tenir la correspondance avec les identifiants Cursus (chantier K-26xx) et Vigie (K-2025-042), clé commune de tous les connecteurs.
@@ -116,7 +119,7 @@ Faits : R-038 Remplacer « Voir en tant que » par la connexion Microsoft Entra 
   *Avancement : Livraison 8 : import de l’annuaire Cursus côté Keystone (matricule ↔ personne), en veille (CURSUS_DIRECTORY=off) tant que Cursus n’expose pas son annuaire. · Attend : Nouvel accès « annuaire » côté Cursus · Sources : NEW-CURSUS-2, C-3, BACKLOG.md §1 bis, 11 §3.1, DELIVERY-5.md §5.2, §8, Analyse comparative avec les solutions du commerce, 25 oct. 2026*
 - **R-033 · Construire le connecteur Codex (index, approbations, dépôts, liens profonds)** — *Bloquant production · attend un système externe · effort L* · **en cours (Livraison 8)**  
   Créer src/server/integrations/codex/ sur le modèle Vigie/Cursus : miroir en lecture de l’index (révisions, statuts, téléchargements réels à la place de l’historique fabriqué), outbox des approbations signées dans Keystone vers Codex (P-7b, D-1b) et dépôt par le formulaire Codex pré-rempli (D-1a) au lieu de la création locale simulée, modes mock et http, synchro réelle, liens profonds par document et par sélection (zip), « Ouvrir / Modifier dans Codex » réels. Aujourd’hui seule l’URL de base existe. Analyse comparative du 25 oct. 2026 : la lecture réelle de l’index Codex (vues pub_ ou API) à la place des mocks est un standard du marché ; priorité transverse, dépend de Codex. Même attente pour Arche (connecteur capex, R-187) : lire les vues pub_ réelles des autres outils plutôt que les simulations.
-  *Avancement : Livraison 8 : côté Keystone du connecteur Codex (liens, état réel, lecture horaire de l’index ; les fiches en attente d’un projet ou d’un type sont relues seules) ; l’API Codex (D-1), le formulaire de dépôt (R-125) et les téléchargements restent à faire. Keystone#86, #87 (27 nov. 2026) : liens « Ouvrir dans Codex » sur le lien profond /documents/{id} du contrat de Codex (CX-08). · Attend : API et routes de Codex (index, approbations, dépôt pré-rempli, liens profonds, D-1) · Sources : I-3a, P-7b, D-1a, D-1b, P-7c, NEW-D3-1, D-1, A-15, A-9, DELIVERY-3.md §5, §7, DELIVERY-6.md §6, §8 D-1, Analyse comparative avec les solutions du commerce, 25 oct. 2026*
+  *Avancement : Livraison 8 : côté Keystone du connecteur Codex (liens, état réel, lecture horaire de l’index ; les fiches en attente d’un projet ou d’un type sont relues seules) ; l’API Codex (D-1), le formulaire de dépôt (R-125) et les téléchargements restent à faire. Keystone#86, #87 (27 nov. 2026) : liens « Ouvrir dans Codex » sur le lien profond /documents/{id} du contrat de Codex (CX-08). 1er déc. 2026 (Keystone#98, R-222) : connecteur aligné sur ce que Codex propose ; décisions d’étape et lancements de circuit sans équivalent chez Codex (brouillons CK-1 à CK-4, R-224). · Attend : API et routes de Codex (index, approbations, dépôt pré-rempli, liens profonds, D-1) · Sources : I-3a, P-7b, D-1a, D-1b, P-7c, NEW-D3-1, D-1, A-15, A-9, DELIVERY-3.md §5, §7, DELIVERY-6.md §6, §8 D-1, Analyse comparative avec les solutions du commerce, 25 oct. 2026*
 - **R-034 · Construire le connecteur Sage X3 (extractions quotidiennes et envois)** — *Bloquant production · attend le responsable produit · effort XL* · **en cours (Livraison 8)**  
   Importer chaque jour les extractions Sage proposées par le responsable produit : fichier fournisseurs (SC-7b), stock, commandes et références X3, réceptions, factures fournisseurs et statut « Payée » (SC-2), coûts par code analytique et codes NIM. Définir ensuite ce qui repart vers X3 (commandes approuvées, annulations, mouvements de stock, factures). Aujourd’hui tout est un mock sur l’instantané du prototype et aucun planificateur ne lance d’import périodique. Analyse comparative du 25 oct. 2026 : un connecteur ERP réel (fournisseurs, commandes, factures, réalisé) est une fonction avancée des outils du marché (Deltek, Planview) ; Keystone n’a qu’un mock (src/server/integrations/x3/mock-mode.ts). Priorité suggérée P1.
   *Avancement : Livraison 8 : simulation Sage X3 honnête (« Import simulé (Sage X3 non connecté) ») ; le vrai connecteur attend les extractions X3 (format, fréquence, périmètre — I-3b). · Attend : Partage des rôles Keystone / X3 (A-1a, avec finance, achats et logistique), extractions Sage et procédure d’achats (P-5a) · Sources : I-3b, A-1a, SC-2, SC-4b, SC-7b, NEW-D4-4, P-5c, S-6, C-2a, 00 §7.12, 08 §0, DELIVERY-4.md §6, §8, DELIVERY-6.md §6, Analyse comparative avec les solutions du commerce, 25 oct. 2026*
@@ -138,6 +141,9 @@ Faits : R-038 Remplacer « Voir en tant que » par la connexion Microsoft Entra 
 - **R-036 · Envoyer les notifications par e-mail, avec préférences par utilisateur** — *Prochaine étape · non commencé · effort L* · **en cours (Livraison 9)**  
   Ajouter le canal e-mail (Microsoft Graph via l’application Entra, ou SMTP) : envoi immédiat pour ce qui attend une action et pour les clients, résumé quotidien pour le reste, préférences réglées par chacun. Les invitations SAT et les notifications client, affichées comme envoyées, ne partent pas aujourd’hui, et le pied du panneau de notifications annonce à tort un résumé e-mail, un canal Teams (non retenu par X-6b) et des préférences inexistantes. Analyse comparative du 25 oct. 2026 : le canal e-mail avec rappels d’échéances et rapports programmés est un standard du marché (Smartsheet, Wrike, MS Project) ; aucune dépendance SMTP ni Graph n’est encore en place. Priorité suggérée P1 (voir aussi R-199 pour les rappels et rapports programmés).
   *Avancement : Livraison 9 : e-mail immédiat ou résumé quotidien par famille et par personne, invitations SAT envoyées, pied du panneau corrigé (sans Teams) ; reste le transport réel (relais SMTP ou Microsoft 365 Mail.Send), l’expéditeur et l’URL publique, fournis par la DSI. · Attend : IT : relais SMTP ou déclaration de Keystone dans Microsoft 365 ; comptes réels avec adresse e-mail · Sources : X-6b, I-3c, DELIVERY-5.md §6, §8 X-6, DELIVERY-6.md §6 (Mail), Analyse comparative avec les solutions du commerce, 25 oct. 2026*
+- **R-224 · Demandes CK-1 à CK-4 à Codex (connecteur)** — *Prochaine étape · attend le responsable produit · effort S*  
+  Brouillons : ce dont Keystone aurait besoin de Codex pour les décisions d’étape, les lancements de circuit et la régénération d’un document déjà déposé (docs/delivery-9/notes-codex-connector.md).
+  *Avancement : Brouillons écrits le 1er déc. 2026, non envoyés. · Attend : « Validé » du propriétaire pour envoyer les demandes à Codex · Sources : docs/delivery-9/notes-codex-connector.md, Keystone#98*
 - **R-181 · Décider qui crée le projet dans Codex et Vigie à sa création dans Keystone** — *À décider · attend le responsable produit · effort M*  
   Keystone créera le chantier Cursus (NEW-CURSUS-1), mais rien n'est décidé pour Codex (espace documentaire du projet) ni pour Vigie, qui utilise ses propres identifiants de projet. Décider si la création d'un projet dans Keystone ouvre automatiquement le projet dans Codex et Vigie avec le code commun, puis le construire dans les connecteurs.
   *Attend : Décision du responsable produit ; API de création de projet côté Codex et Vigie · Sources : NEW-SYS-1, NEW-CURSUS-1 (équivalent pour Cursus), I-3a, DELIVERY-5.md §5.1 (projets Vigie « K-2025-042 »)*
@@ -163,7 +169,7 @@ Faits : R-038 Remplacer « Voir en tant que » par la connexion Microsoft Entra 
   Exposer une API REST générale documentée (OpenAPI) sur les projets, le planning, les tâches, les coûts et les registres, avec jetons d’accès et droits par rôle, des webhooks sur les événements clés (jalon, CR, NC, commande) et des connecteurs Power Automate / Zapier. Standard du marché. Aujourd’hui seuls existent les endpoints Cursus (/api/cursus/v1), l’export et les photos ; pas d’API générale ni de webhooks. Analyse comparative du 25 oct. 2026 : priorité P2, à valider par le responsable produit (périmètre et sécurité).
   *Avancement : 01/11/2026 (K-202) : plus tard, après l’hébergement et l’avis de la DSI. · Attend : Validation du responsable produit et de la DSI (exposition d’une API) · Sources : Analyse comparative avec les solutions du commerce, 25 oct. 2026*
 
-Faits : R-020 Configurer les connecteurs hors de l’application, par l’IT (D-7a) ; R-021 Afficher l’état réel des connecteurs non branchés ; R-029 Créer le point d’entrée des événements poussés par Cursus ; R-180 Exposer à Cursus les tâches Keystone de chaque personne par semaine ; R-187 Besoins machines des filiales : connecteur capex, réponse chiffrée, création du projet à la commande ; R-195 Vue pub_jalons des échéances des projets (pour Crucible) ; R-196 Catégorie « R&D » des projets lisible dans pub_projets (pour Crucible) ; R-217 Lire les clients dans Modulus (K-4) ; R-218 Réserver un numéro du chrono sans créer de projet (DK-3).
+Faits : R-020 Configurer les connecteurs hors de l’application, par l’IT (D-7a) ; R-021 Afficher l’état réel des connecteurs non branchés ; R-029 Créer le point d’entrée des événements poussés par Cursus ; R-180 Exposer à Cursus les tâches Keystone de chaque personne par semaine ; R-187 Besoins machines des filiales : connecteur capex, réponse chiffrée, création du projet à la commande ; R-195 Vue pub_jalons des échéances des projets (pour Crucible) ; R-196 Catégorie « R&D » des projets lisible dans pub_projets (pour Crucible) ; R-217 Lire les clients dans Modulus (K-4) ; R-218 Réserver un numéro du chrono sans créer de projet (DK-3) ; R-222 Connecteur Codex aligné sur POST /api/documents et les vues pub_ de Codex.
 
 ### Projets, cycle de vie et modèles par type de machine (3 restants, 7 faits)
 
@@ -367,7 +373,7 @@ Faits : R-N02 Contraintes de format en base pour chaque colonne ; R-N03 Coque co
 
 ## Codex
 
-66 faits, 15 en cours, 66 à faire. Source : Yhumiii27/Codex, `docs/reste-a-faire.md (et docs/avancement-v2.md)` (commit `4296c52`) ; reprise : un item par point numéroté (#### n.) ; état d’après la ligne « Fait le » / « Fait en partie » ; bloc d’origine → priorité et statut. Effort : faible → S, moyen → M, important → L (échelle de Codex).
+70 faits, 15 en cours, 67 à faire. Source : Yhumiii27/Codex, `docs/reste-a-faire.md (et docs/avancement-v2.md)` (commit `4296c52`) ; reprise : un item par point numéroté (#### n.) ; état d’après la ligne « Fait le » / « Fait en partie » ; bloc d’origine → priorité et statut. Effort : faible → S, moyen → M, important → L (échelle de Codex).
 
 ### Fonctionnel (19 restants, 20 faits)
 
@@ -431,7 +437,7 @@ Faits : R-N02 Contraintes de format en base pour chaque colonne ; R-N03 Coque co
 
 Faits : CX-001 Liste « Mes demandes » (modification et retrait envoyées à Vigie) ; CX-002 Recherches enregistrées : permettre d'en créer, d'en supprimer et d'en partager ; CX-003 Dates : contrôle de format côté serveur et cohérence émission ≤ effet ≤ expiration ; CX-004 Auteur : pouvoir désigner une autre personne que le créateur ; CX-005 Le demandeur ne peut pas rappeler sa demande de validation ; CX-007 Conservation « durée de vie de l'actif » et « départ du salarié » : date d'événement à saisir (15 types) ; CX-008 Documents obsolètes ou archivés : aucun avertissement, et le fichier reste servi à tous ; CX-009 Rejet d'une étape de validation sans motif ; CX-010 « À traiter » : révisions confiées par un ECO, rejets, brouillons et échéances du propriétaire ; CX-011 Pages dédiées par département ou par métier ; CX-012 Recherche : facettes manquantes et tri ; CX-013 Dates d'expiration et de revue sans effet sur le cycle de vie ; CX-014 « Comparer » : comparer le contenu, pas seulement les attributs ; CX-015 Aperçu des fichiers Office : service de conversion en PDF ; CX-016 Lien « remplacé par » entre documents ; CX-017 Export complet pour la réversibilité ; CX-018 Conservation : classe modifiable document par document et répercussion des règles du type ; CX-019 Reprise des documents d'une personne qui part ; CX-020 Modifications simultanées : métadonnées écrasées sans avertissement, brouillon sans réservation ; CX-021 Preuve d'approbation d'une révision (fiche de visa).
 
-### Sécurité et conformité (11 restants, 12 faits)
+### Sécurité et conformité (11 restants, 15 faits)
 
 - **CX-134 · Documents des projets confidentiels de Keystone réservés à l’équipe du projet (D-33)** — *Prochaine étape · attend un système externe · effort M* · **en cours (Codex#44, #46)**  
   Keystone donne la confidentialité de ses projets et leur équipe (pub_projets.confidentialite, pub_equipes_projets) ; un document rattaché à un projet confidentiel n’existe que pour l’équipe du projet (listes, recherche, compteurs, exports, circuits, journal ; fiche en 404).
@@ -467,7 +473,7 @@ Faits : CX-001 Liste « Mes demandes » (modification et retrait envoyées à Vi
   Ce qui reste à développer, une fois que l'utilisateur a dit quels types ou sous-types contiennent des données personnelles et quelles durées s'appliquent (O-07, O-05 ; validation par le DPO, question M17 à poser) : (a) un indicateur « données personnelles » par type ou sous-type dans le registre, recopié sur le document ; (b) une restriction d'accès propre à ces documents, par exemple un plancher Confidentiel et une exclusion éventuelle des profils seesAll hors RH ; (c) une date de départ du salarié, saisie ou fournie par une source RH ou l'annuaire, pour calculer le déclencheur employee_departure (retention.ts:25) ; (d) une destruction effective (purge des fichiers dans storage.ts et des métadonnées, avec une trace minimale et un procès-verbal), qui n'existe pour aucun type (lien avec M03) ; (e) un champ « personne concernée » qui permette la recherche et l'export pour l'exercice des droits. Attention, la liste France / Royaume-Uni / Maroc citée par M17 vient des données fictives de la maquette (P03). Les lois applicables dépendent de l'organigramme réel (O-04).
   *Attend : Décision de l’utilisateur (O-01 à O-11 de docs/decisions.md ou question de l’audit) · Sources : docs/reste-a-faire.md, point 96 (Attend une décision de l'utilisateur › Sécurité et conformité)*
 
-Faits : CX-022 Historique des métadonnées (valeurs avant et après) ; CX-023 Authentification entre serveurs : registre ouvert, jetons statiques sans signature ni rotation ; CX-024 Limitation de débit des API ; CX-025 En-têtes de sécurité HTTP absents ; CX-026 Brouillons : leur existence et leur activité restent visibles hors du cercle de rédaction ; CX-027 Journal d'audit en ajout seul : un reclassement réécrit l'historique ; CX-028 Journaliser les consultations ; CX-029 Validations : circuits, titres et commentaires visibles après la perte d'accès au document ; CX-030 Exports CSV non journalisés ; CX-031 Empreinte SHA-256 des fichiers : intégrité (« coffre-fort ») et détection des doublons ; CX-032 Fichiers déposés : antivirus et formats admis ; CX-033 Journal d'audit : actions d'administration et commentaires non journalisés, horodatage sans fuseau.
+Faits : CX-022 Historique des métadonnées (valeurs avant et après) ; CX-023 Authentification entre serveurs : registre ouvert, jetons statiques sans signature ni rotation ; CX-024 Limitation de débit des API ; CX-025 En-têtes de sécurité HTTP absents ; CX-026 Brouillons : leur existence et leur activité restent visibles hors du cercle de rédaction ; CX-027 Journal d'audit en ajout seul : un reclassement réécrit l'historique ; CX-028 Journaliser les consultations ; CX-029 Validations : circuits, titres et commentaires visibles après la perte d'accès au document ; CX-030 Exports CSV non journalisés ; CX-031 Empreinte SHA-256 des fichiers : intégrité (« coffre-fort ») et détection des doublons ; CX-032 Fichiers déposés : antivirus et formats admis ; CX-033 Journal d'audit : actions d'administration et commentaires non journalisés, horodatage sans fuseau ; CX-136 Contraintes de domaine des colonnes d’état (Norma § 4) ; CX-137 Gel en base des révisions en vigueur, étapes décidées et circuits clos ; CX-138 Un jeton par outil pour POST /api/documents.
 
 ### Intégrations (17 restants, 2 faits)
 
@@ -525,7 +531,7 @@ Faits : CX-022 Historique des métadonnées (valeurs avant et après) ; CX-023 A
 
 Faits : CX-034 Modificateur désigné par Vigie : son droit de rédiger n'est pas contrôlé ; CX-035 Décision Vigie acceptée mais inapplicable : réponse 409 et décision perdue.
 
-### Exploitation et déploiement (9 restants, 8 faits)
+### Exploitation et déploiement (10 restants, 9 faits)
 
 - **CX-036 · Nettoyage des fichiers orphelins** — *Prochaine étape · partiel · effort S* · **en cours**  
   À faire : une tâche de rapprochement, lancée par le planificateur (voir le point « Planificateur »). - Elle liste les fichiers de `FILES_DIR` et, pour SharePoint, ceux de `_staging/`. - Elle supprime les fichiers qu'aucun `working_versions.file_key` ne référence et qui sont plus anciens qu'un délai de grâce, pour ne pas toucher à un dépôt en cours. - Elle relance `nameStoredFile` sur les clés restées sous leur nom provisoire : suffixe `-upload.ext` en local, dossier `_staging` sur SharePoint. La partie SharePoint ne pourra être vérifiée que sur un vrai tenant (T-01).
@@ -551,11 +557,14 @@ Faits : CX-034 Modificateur désigné par Vigie : son droit de rédiger n'est pa
 - **CX-051 · Base Postgres serveur à la place de PGlite embarqué** — *Prochaine étape · partiel · effort L* · **en cours**  
   Point confirmé. À faire : - choisir le pilote selon `DATABASE_URL` : node-postgres avec un pool, et PGlite pour le développement, la démo et l'app Mac ; - ne plus lancer de remplissage de démo en production ; - lancer les migrations au déploiement et non au premier appel ; - revoir le niveau d'isolation des transactions qui relisent avant d'écrire (les compteurs d'ID sont faits, point 40) ; - déclarer `DATABASE_URL` dans .env.example. La cible dépend de l'hébergement (audit §6.6 q3, M22). Une base partagée avec Keystone, si O-03 la retient, imposerait aussi ce passage. L'abstraction du pilote peut se faire dès maintenant.
   *Avancement : Fait en partie le 18 octobre 2026 (option, PGlite reste le défaut ; `docs/postgres.md`) : `DATABASE_URL` fait travailler Codex sur un serveur PostgreSQL 18 (pilote node-postgres, pool de `CODEX_DB_POOL_MAX` connexions, 10 par défaut ; `src/db/sql-client.ts`), avec les mêmes migrations, fonctions et déclencheurs, `pg_trgm` et ICU, posés sous un verrou consultatif (deux serveurs démarrés ensemble sur une base vide : une migration, un amorçage) ; serveur antérieur à PostgreSQL 18 refusé (`pg_unicode_fast`) ; valeurs lues comme sur PGlite (`int8` en nombre, dates à minuit UTC, marque d'ordre … · Sources : docs/reste-a-faire.md, point 51 (Développable maintenant › Exploitation et déploiement)*
+- **CX-140 · À activer sur le serveur : jetons par outil et migration 0011** — *Prochaine étape · attend le responsable produit · effort S*  
+  Appliquer la migration 0011 sur le serveur ; poser CODEX_DOCUMENTS_TOKENS (arche=…, ingenium=…, keystone=… quand ils déposent), donner à chaque outil son jeton, puis retirer CODEX_DOCUMENTS_TOKEN.
+  *Avancement : En attente de l’accord du propriétaire (1er déc. 2026). · Attend : Accord du propriétaire pour modifier la configuration du serveur · Sources : Codex#48, docs/api.md, « Application identifiée par son jeton »*
 - **CX-112 · Hébergement et déploiement** — *À décider · attend le responsable produit · effort M*  
   Qui héberge, qui exploite et où sont les données n'a pas été décidé. Ce choix ne figure pas parmi O-01..O-11 : c'est la question §6.6 q3 de l'audit. Une fois le choix fait : une image (sortie `standalone` de Next), la procédure de déploiement avec migrations, le reverse proxy et TLS, la supervision (journaux, santé) et le plan de reprise. Seule une image générique pourrait être préparée avant.
   *Avancement : Préparé le 18 octobre 2026 (lot 10, étape 6) : image générique (`Dockerfile` en trois étapes, `.dockerignore` limité à ce que lit le build), sortie `standalone` de Next.js seulement avec `CODEX_STANDALONE=1` (build par défaut, `npm start` et app Mac inchangés), utilisateur non root, volume `/var/lib/codex` (données, sauvegardes, exports), `HEALTHCHECK` sur `/api/health`, variables au lancement seulement, `CODEX_SEED` non posé, commandes de sauvegarde, d'export et d'intégrité incluses ; construite et essayée dans la session (docs/exploitation.md §10). Rien de choisi pour l'exploitant : ni … · Attend : Décision de l’utilisateur (O-01 à O-11 de docs/decisions.md ou question de l’audit) · Sources : docs/reste-a-faire.md, point 112 (Attend une décision de l'utilisateur › Exploitation et déploiement)*
 
-Faits : CX-037 Vérifier la configuration au démarrage ; CX-039 Index de base de données manquants ; CX-040 Compteurs d'identifiants (max+1) non sûrs en concurrence ; CX-041 Passer aux migrations incrémentales avant la première base de production ; CX-042 Le build dépend de Google Fonts ; CX-043 Version de Node non déclarée ; CX-044 Erreurs : pas de global-error.tsx, messages non traçables ; CX-045 Séparer l'amorçage du référentiel et les données de démonstration.
+Faits : CX-037 Vérifier la configuration au démarrage ; CX-039 Index de base de données manquants ; CX-040 Compteurs d'identifiants (max+1) non sûrs en concurrence ; CX-041 Passer aux migrations incrémentales avant la première base de production ; CX-042 Le build dépend de Google Fonts ; CX-043 Version de Node non déclarée ; CX-044 Erreurs : pas de global-error.tsx, messages non traçables ; CX-045 Séparer l'amorçage du référentiel et les données de démonstration ; CX-139 Mise à jour de cross-spawn (avis de sécurité critique).
 
 ### Qualité, tests et documentation (0 restants, 6 faits)
 
@@ -1078,7 +1087,7 @@ Faits : CU-N01 Interface par chaînes sources et sélecteur FR / EN ; CU-N03 Jou
 
 ## Arche
 
-51 faits, 9 en cours, 2 à faire. Source : Yhumiii27/Arche, `docs/reste-a-developper.json` (commit `bc15602`) ; reprise : copie fidèle. Effort : S < 2 jours, M ≤ 1 semaine, L ≤ 3 semaines, XL > 3 semaines.
+52 faits, 9 en cours, 2 à faire. Source : Yhumiii27/Arche, `docs/reste-a-developper.json` (commit `bc15602`) ; reprise : copie fidèle. Effort : S < 2 jours, M ≤ 1 semaine, L ≤ 3 semaines, XL > 3 semaines.
 
 ### Plateforme et mise en production (3 restants, 8 faits)
 
@@ -1102,9 +1111,9 @@ Faits : AR-006 Connexion Entra ID et mode démo ; AR-007 Profils, portées et is
 
 Faits : AR-016 CAPEX : création, lots, équipe et gabarit de staffing ; AR-017 Budget par versions et classes d’estimation E50 / E30 / E10 ; AR-018 Typologie Light / Stratégique ; AR-019 Cycle DIG-PRODI paramétré : phases, K3, critères des jalons ; AR-039 Multi-devises : devise par filiale, taux de change datés, consolidation en euros ; AR-045 Cash-flow prévisionnel phasé par mois et comparé à la baseline G2 ; AR-047 Import des réalisés et des engagements depuis l’ERP (Sage) par API ; AR-051 Backlog d’idées d’investissement en amont de la demande formelle.
 
-### Dossiers vivants et circuits de décision (0 restants, 6 faits)
+### Dossiers vivants et circuits de décision (0 restants, 7 faits)
 
-Faits : AR-021 Dossiers vivants : sections, complétude, versions, figement, empreinte ; AR-022 Consultations d’experts, circuits G1 / K3 / G2 / G3, signature simple, Mes validations ; AR-023 Matrice de délégation et MoC ; AR-024 BP : VAN, TRI, délai de retour ; AR-041 Notifications e-mail aux étapes des circuits, relances, escalade automatique et délégation d’absence ; AR-052 Concepteur no-code de formulaires et de circuits par l’administrateur.
+Faits : AR-021 Dossiers vivants : sections, complétude, versions, figement, empreinte ; AR-022 Consultations d’experts, circuits G1 / K3 / G2 / G3, signature simple, Mes validations ; AR-023 Matrice de délégation et MoC ; AR-024 BP : VAN, TRI, délai de retour ; AR-041 Notifications e-mail aux étapes des circuits, relances, escalade automatique et délégation d’absence ; AR-052 Concepteur no-code de formulaires et de circuits par l’administrateur ; AR-056 Versions de dossier figées refusées en base.
 
 ### Besoins machines et Keystone (1 restants, 3 faits)
 
@@ -1291,13 +1300,13 @@ Faits : CL-N01 Sélecteur FR / EN et bouton d’affichage dans l’en-tête de p
 
 ## Matrix
 
-29 faits, 15 en cours, 5 à faire. Source : Yhumiii27/Matrix, `docs/proposition.md (§ 6 lot 6, § 7), docs/decisions.md, docs/mise-en-service.md, REQUESTS.md` (commit `4c6b688`) ; reprise : écarts E-01 à E-15 (« Fait le » / « Écarté le » → fait), questions ouvertes, demandes acceptées et non faites, mise en service ; les lots 1 à 5 de la feuille de route n’ont pas d’état écrit et ne sont pas repris. Effort : S quelques jours, M une à deux semaines, L plus (échelle de Matrix).
+31 faits, 16 en cours, 5 à faire. Source : Yhumiii27/Matrix, `docs/proposition.md (§ 6 lot 6, § 7), docs/decisions.md, docs/mise-en-service.md, REQUESTS.md` (commit `4c6b688`) ; reprise : écarts E-01 à E-15 (« Fait le » / « Écarté le » → fait), questions ouvertes, demandes acceptées et non faites, mise en service ; les lots 1 à 5 de la feuille de route n’ont pas d’état écrit et ne sont pas repris. Effort : S quelques jours, M une à deux semaines, L plus (échelle de Matrix).
 
 ### Écarts avec le marché (lot 6) (0 restants, 15 faits)
 
 Faits : MX-E01 Source unique des référentiels ; MX-E02 Authentification nominative ; MX-E03 Tests automatisés et intégration continue ; MX-E04 Persistance applicative en base avec verrouillage ; MX-E05 Alertes de changement de schéma ; analyse d'impact ; MX-E06 Diff de schéma avant/après lisible par table ; suivi des migrations appliquées ; MX-E07 Lignage colonne à colonne et graphe des flux générés automatiquement ; MX-E08 Glossaire métier ; colonnes sensibles pilotées en base ; MX-E09 Qualité des données ; MX-E10 Workflow de demande d'accès ; MX-E11 Affichage de `journal_unifie` et `rex_unifie` ; écran pour `matrix.correspondances` ; MX-E12 Export ; API de lecture du catalogue ; MX-E13 Recherche plein texte ; popularité ; MX-E14 Collecte robuste ; MX-E15 IA.
 
-### Décisions ouvertes (2 restants, 2 faits)
+### Décisions ouvertes (2 restants, 4 faits)
 
 - **MX-M03 · Confirmer le remplacement de Lucca par Cursus** — *À décider · attend le responsable produit*  
   Décision M-03 / D06 provisoire : tout est préparé comme si Cursus remplaçait Lucca (docs/remplacement-lucca.md), rien n’est retiré tant que ce n’est pas confirmé.
@@ -1306,13 +1315,16 @@ Faits : MX-E01 Source unique des référentiels ; MX-E02 Authentification nomina
   Question ouverte citée par la fiche de mise en service : TLS de la connexion de Power BI au serveur commun.
   *Sources : docs/mise-en-service.md § 8*
 
-Faits : MX-M24 M-24 · Purge du journal de Cursus par le rôle dédié cursus_purge ; MX-M25 M-25 · Vector au socle du serveur commun (schéma vector, rôle vector_app).
+Faits : MX-M24 M-24 · Purge du journal de Cursus par le rôle dédié cursus_purge ; MX-M25 M-25 · Vector au socle du serveur commun (schéma vector, rôle vector_app) ; MX-A01 Jetons par outil (MATRIX_TOKENS) ; MX-A02 Liens préparés : clavis.pub_acces pour Modulus et Vector, pub_editer d’Arche et de Crucible.
 
-### Mise en service sur le serveur commun (2 restants, 1 faits)
+### Mise en service sur le serveur commun (3 restants, 1 faits)
 
 - **MX-S01 · Mise en service : appliquer les demandes à traiter de l’écran Publications** — *Bloquant production · non commencé*  
   Lignes 6.1 à 6.13 de la fiche de mise en service (liens d’écriture et publications de Vigie D12 / D13, Crucible M-21, M-19 de Vigie et Codex, Codex CX-01, Cursus lot 16), puis le contrôle final (§ 7) et le passage à FAITE des demandes (§ 8).
   *Attend : Session sur le serveur commun (Administrateur de Matrix) · Sources : docs/mise-en-service.md § 6 à § 8*
+- **MX-S03 · À activer sur le serveur : jetons par outil, liens et matrix.pub_taches (M-33)** — *Prochaine étape · attend le responsable produit · effort S*  
+  Poser MATRIX_TOKENS et donner son jeton à chaque outil ; appliquer les liens préparés (clavis.pub_acces → modulus_app, vector_app ; arche.pub_editer, crucible.pub_editer → matrix_app) et 97-matrix-taches.sql (fiche de mise en service 6.25 à 6.27).
+  *Avancement : Rien n’est appliqué sur le serveur en service (1er déc. 2026). · Attend : Accord du propriétaire pour toucher au serveur commun · Sources : Matrix#119, docs/mise-en-service.md 3.8, 5.5, 6.25 à 6.27*
 - **MX-N11 · Renommer le serveur commun pour la suite Atrium** — *À décider · attend le responsable produit · effort M* · **en cours (Matrix#107, #108)**  
   Opération séparée, annoncée aux outils : base → atrium, hôte → atrium-postgres, dossier de configuration → /etc/atrium/, rôle de sauvegarde → atrium_sauvegarde (noms cibles de registre/outils.json, serveur_commun) ; fichiers .env des outils, sauvegardes et documentation d'installation mis à jour dans la même fenêtre ; schémas et rôles <outil>_app inchangés. Rien n'est supposé fait avant l'annonce de Matrix.
   *Avancement : Fiche d’opération prête et répétée sur des clusters jetables (docs/renommage-atrium.md : base, hôte, volumes, rôle des sauvegardes, filiale) ; noms stockés d’Arche ajoutés (Matrix#108). Rien n’est joué sur le serveur : attend la date de la fenêtre (R-1), la copie des volumes par l’hôte (R-6) et le « validé ». · Attend : Fenêtre de l'opération (question matrix:REN-1 du suivi) · Sources : norma/registre/outils.json (serveur_commun), norma/REGLES.md § 9, norma/decisions/matrix.json (REN-1)*
@@ -1321,9 +1333,9 @@ Faits : MX-S02 Redéploiement d’atrium-postgres limité au socle, et rejeu du 
 
 ### Demandes des autres outils (15 restants, 3 faits)
 
-- **MX-N09 · Réunion matrix.pub_taches et matrix.pub_taches_sources (Norma 2.4)** — *Prochaine étape · non commencé · effort M*  
+- **MX-N09 · Réunion matrix.pub_taches et matrix.pub_taches_sources (Norma 2.4)** — *Prochaine étape · partiel · effort M* · **en cours (Matrix#119)**  
   Construire matrix.pub_taches, réunion (UNION ALL) des <outil>.pub_taches lisibles et conformes au contrat taches v1, sur le modèle de journal_unifie (vue absente ou hors contrat laissée de côté, réunion reconstruite, rejouable), et matrix.pub_taches_sources (outil, etat ok \| absente \| hors_contrat \| illisible, verifie_le, message) ; un seul lien lecture matrix.pub_taches par outil ; appliquer chaque <outil>.pub_taches demandée. Décision TA-1 (27 nov. 2026).
-  *Avancement : Norma 2.4.0 (27 nov. 2026). · Sources : norma/charte/COQUE.md § 2 bis, norma/contrats/taches-v1.md, norma/propositions/DEPLOIEMENT-TRONC-COMMUN.md*
+  *Avancement : Préparée le 1er déc. 2026 (M-33, Matrix#119) : infra/postgres/partage/97-matrix-taches.sql (matrix.pub_taches, réunion des <outil>.pub_taches conformes au contrat taches v1, vide et typée sans source ; matrix.pub_taches_sources ; liens de lecture des dix outils). Non appliquée sur le serveur ; aucun outil ne publie encore sa pub_taches. · Sources : norma/charte/COQUE.md § 2 bis, norma/contrats/taches-v1.md, norma/propositions/DEPLOIEMENT-TRONC-COMMUN.md*
 - **MX-R01 · M-14 · Rôle de lecture bi_reader pour Power BI (AR-042)** — *Prochaine étape · partiel* · **en cours**  
   Demande de Arche → Matrix du 2026-10-31, statut ACCEPTÉE (02/11/2026, à la demande du propriétaire dans la session de Matrix. Fait : rôle `bi_reader` dans le socle (`init/01` à `03` : connexion si `BI_READER_PASSWORD` est fourni, transactions en lecture seule, requête bornée à 2 minutes, aucun héritage) ; lecteur admis par le registre des liens, `90-droits.sql` et `droits.verifier()` (rien d'autre que `SELECT` sur les vues `pub_` accordées, `USAGE` seulement là où il lit) ; liens vers `arche.pub_capex`, `pub_besoins_machines`, `pub_rampup`, `pub_rex_v2` et `pub_journal` préparés dans `data/publications-depot.json` et décidés dans l'écran « Publications » (pas `arche.pub_rex`). Reste : exposer le serveur à Power BI en TLS (question P-06, configuration du serveur) et ranger `BI_READER_PASSWORD` dans le coffre de la DSI ; la demande passera à FAITE une fois les liens autorisés sur le serveur en service)
   *Avancement : ACCEPTÉE (02/11/2026, à la demande du propriétaire dans la session de Matrix. Fait : rôle `bi_reader` dans le socle (`init/01` à `03` : connexion si `BI_READER_PASSWORD` est fourni, transactions en lecture seule, requête bornée à 2 minutes, aucun héritage) ; lecteur admis par le registre des liens, `90-droits.sql` et `droits.verifier()` (rien d'autre que `SELECT` sur les vues `pub_` accordées, `USAGE` seulement là où il lit) ; liens vers `arche.pub_capex`, `pub_besoins_machines`, `pub_rampup`, `pub_rex_v2` et `pub_journal` préparés dans `data/publications-depot.json` et décidés dans l'écran « … · Attend : Application sur le serveur commun (docs/mise-en-service.md § 6) · Sources : REQUESTS.md, entrée du 2026-10-31 (Arche → Matrix)*
@@ -1432,7 +1444,7 @@ Faits : MO-C1 Registre des clients : Modulus est le CRM du groupe (D-16) ; MO-C2
 
 ## Vector
 
-10 faits, 0 en cours, 7 à faire. Source : Yhumiii27/vector, `docs/PLAN.md` ; reprise : une livraison du plan = un item. Effort : non estimé.
+13 faits, 0 en cours, 8 à faire. Source : Yhumiii27/vector, `docs/PLAN.md` ; reprise : une livraison du plan = un item. Effort : non estimé.
 
 ### Livraisons du plan (5 restants, 2 faits)
 
@@ -1462,19 +1474,22 @@ Faits : VE-L0 Livraison 0 — Cadrage ; VE-L1 Livraison 1 — Socle et interface
 
 Faits : VE-N01 Coque commune Norma 2.0 (langue et affichage à la même place) ; VE-N03 Suite Atrium et cookie atrium-theme (Norma 3.0).
 
-### Bêta : décisions appliquées et données (1 restants, 6 faits)
+### Bêta : décisions appliquées et données (2 restants, 9 faits)
 
 - **VE-D5 · Recharger le jeu de démonstration sur le serveur de Vector** — *Prochaine étape · attend le responsable produit · effort S*  
   Le serveur de démonstration tient encore l’ancien jeu ; le remplacer par celui d’Orvane Industries (suppression des données de démonstration puis nouveau chargement).
   *Attend : « validé » du propriétaire (suppression de données, REGLES § 10) · Sources : docs/DELIVERY-1.md § 5*
+- **VE-S1 · À activer sur le serveur : VECTOR_KEYSTONE_CHRONO=views** — *Prochaine étape · attend le responsable produit · effort S*  
+  Poser VECTOR_KEYSTONE_CHRONO=views sur le serveur de Vector (lecture de keystone.pub_numeros_projets, appliquée par Matrix, M-31) ; sans elle, seule la forme du numéro est contrôlée.
+  *Avancement : En attente de l’accord du propriétaire (1er déc. 2026). · Attend : Accord du propriétaire pour modifier la configuration du serveur · Sources : Vector#10, docs/spec/05-echanges.md § 2 bis*
 
-Faits : VE-D1 Pièces de rechange par Modulus et numéro du chrono des projets (D-3) ; VE-D2 Réponses par défaut construites : D-2, D-9, T-4, U-3 ; VE-D3 Bêta sur données fictives : entreprise Orvane Industries (DA-1 à DA-8) ; VE-D4 Demandes DK-3 (Keystone), DMO-1 (Modulus) et DM-3 mise à jour (Matrix) ; VE-D6 API des demandes d’expédition pour les autres outils (DV-1 de Modulus) ; VE-D7 Réserver le numéro du chrono par l’API de Keystone (DK-3).
+Faits : VE-D1 Pièces de rechange par Modulus et numéro du chrono des projets (D-3) ; VE-D2 Réponses par défaut construites : D-2, D-9, T-4, U-3 ; VE-D3 Bêta sur données fictives : entreprise Orvane Industries (DA-1 à DA-8) ; VE-D4 Demandes DK-3 (Keystone), DMO-1 (Modulus) et DM-3 mise à jour (Matrix) ; VE-D6 API des demandes d’expédition pour les autres outils (DV-1 de Modulus) ; VE-D7 Réserver le numéro du chrono par l’API de Keystone (DK-3) ; VE-A1 Transition de livraison en une seule transaction, avec audit ; VE-A2 Criblage sanctions valable six mois (D-9) ; VE-A3 Numéro du chrono vérifié dans keystone.pub_numeros_projets (DK-3).
 
 <a id="ingenium"></a>
 
 ## Ingenium
 
-12 faits, 7 en cours, 3 à faire. Source : Yhumiii27/ingenium, `docs/PLAN.md` ; reprise : une livraison du plan = un point ; points ouverts de Keystone qui suivraient l'ingénierie (ING-03), gardés aussi dans keystone.json tant qu'ING-03 n'est pas décidée. Effort : S ≤ 2 jours de session, M 3 à 5, L 6 à 10, XL > 10.
+14 faits, 7 en cours, 4 à faire. Source : Yhumiii27/ingenium, `docs/PLAN.md` ; reprise : une livraison du plan = un point ; points ouverts de Keystone qui suivraient l'ingénierie (ING-03), gardés aussi dans keystone.json tant qu'ING-03 n'est pas décidée. Effort : S ≤ 2 jours de session, M 3 à 5, L 6 à 10, XL > 10.
 
 ### Livraisons du plan (2 restants, 4 faits)
 
@@ -1487,7 +1502,7 @@ Faits : VE-D1 Pièces de rechange par Modulus et numéro du chrono des projets (
 
 Faits : IN-L0 Livraison 0 — Cadrage ; IN-L1 Livraison 1 — Plateforme ; IN-L3 Livraison 3 — Référentiel technique et nomenclature d'ingénierie ; IN-L4 Livraison 4 — Pack ingénierie, interfaces, dossier CE, revues.
 
-### Mise en service (4 restants, 4 faits)
+### Mise en service (5 restants, 4 faits)
 
 - **IN-S01 · Mise en service : application Coolify et adresse** — *Prochaine étape · attend le responsable produit · effort S* · **en cours**  
   Application Coolify (Dockerfile, conteneur unique comme Modulus) sur ingenium.projectdirection.fr, derrière l'authentification HTTP de Coolify pendant la bêta.
@@ -1501,6 +1516,9 @@ Faits : IN-L0 Livraison 0 — Cadrage ; IN-L1 Livraison 1 — Plateforme ; IN-L3
 - **IN-S10 · Demande DI-K7 à Keystone : une démonstration qui parle d’ingénierie** — *Prochaine étape · attend le responsable produit · effort S*  
   Brouillon de demande au jeu de démonstration de Keystone (aucune vue ni colonne nouvelle) : tâches d’ingénierie nommées par discipline sur HLT-026, NDC-031 et EWA-051, affectées à des personnes avec une adresse publiée ; un moyen de distinguer le référent d’ingénierie d’un projet ; Antoine Girard dans l’équipe de NDC-031 ; un équipement pour FTU-052 et pour EWA-051.
   *Avancement : Brouillon écrit le 1er déc. 2026, non envoyé. · Attend : « Validé » du propriétaire pour envoyer la demande à Keystone · Sources : docs/DEMANDES.md d’Ingenium, DI-K7, IN-S07*
+- **IN-S11 · Demande DI-X2 à Codex : propriétaire d’un dépôt par son e-mail professionnel (ownerEmail)** — *Prochaine étape · attend le responsable produit · effort S*  
+  Brouillon : que POST /api/documents accepte ownerEmail quand l’outil déposant ne connaît pas le matricule de la personne.
+  *Avancement : Brouillon écrit le 1er déc. 2026, non envoyé. · Attend : « Validé » du propriétaire pour envoyer la demande à Codex · Sources : docs/DEMANDES.md d’Ingenium, DI-X2, Ingenium#16*
 
 Faits : IN-S03 Mise en service : application ingenium dans Clavis ; IN-S04 Recharger le jeu de démonstration d’Ingenium sur le serveur ; IN-S08 Poser les adresses de Keystone, Codex et Vigie sur le serveur d’Ingenium ; IN-S09 Compléter une base de démonstration existante (db:demo-topup).
 
@@ -1521,9 +1539,9 @@ Faits : IN-S03 Mise en service : application ingenium dans Clavis ; IN-S04 Recha
 
 Faits : IN-R101 Trancher qui est maître du référentiel articles ; IN-S05 Vues de reprise de Keystone et équipements des projets (DI-K2, DI-K3, DI-M2).
 
-### Bêta : décisions appliquées et données (0 restants, 2 faits)
+### Bêta : décisions appliquées et données (0 restants, 4 faits)
 
-Faits : IN-D1 Bêta sur données fictives : entreprise Orvane Industries (P-10) ; IN-D2 Le directeur de portefeuille de Keystone voit les projets confidentiels (ING-29 ter).
+Faits : IN-D1 Bêta sur données fictives : entreprise Orvane Industries (P-10) ; IN-D2 Le directeur de portefeuille de Keystone voit les projets confidentiels (ING-29 ter) ; IN-A1 Dépôt Codex : propriétaire par le matricule lu dans Clavis ; IN-A2 Article périmé ou obsolète : ECO vérifié dans vigie.pub_ordres_modification.
 
 <a id="norma"></a>
 
@@ -1538,7 +1556,7 @@ Faits : IN-D1 Bêta sur données fictives : entreprise Orvane Industries (P-10) 
   *Avancement : Logos livrés en 2.3.0 (charte/logos, composant ToolLogo, favicon). Fusionnés le 25 nov. 2026 : Arche#65, Clavis#18, Codex#36, Crucible#51, Matrix#103, Modulus#7, Vector#3, Vigie#45. Restent ouvertes : Keystone#85, Cursus#47. · Sources : Norma 2.3.0 (PR Norma#12), CHANGELOG.md*
 - **NO-009 · Tronc commun des menus, tâches et approbations dans toute la suite** — *Prochaine étape · partiel · effort XL* · **en cours (Norma 2.4.0)**  
   Même bloc d'entrées de base que Keystone dans tous les outils ; « Mes tâches », « Mes approbations » et cloche de toute la suite (pub_taches réunies par Matrix) ; fiche et décision depuis chaque outil par l'API de l'outil propriétaire avec un jeton de la personne émis par Clavis ; documents par l'aperçu de Codex ; un seul résumé e-mail.
-  *Avancement : 27 nov. 2026 : TA-11, TA-15, TA-16 décidées par le propriétaire, les autres réponses proposées confirmées. Norma 2.4.0 livre la phase 1 dans le socle (tronc commun, composants, contrat pub_taches v1) ; adoption par outil : R-N05, CX-N09, AR-N05, VG-N09, CR-N07, CU-N07, CL-N08, MX-N08, MO-N02, VE-N02 ; MX-N09 (réunion) et CL-N09 (jeton, phase 2). · Sources : propositions/TACHES-ET-APPROBATIONS.md, propositions/questionnaire-taches/questions.json, propositions/DEPLOIEMENT-TRONC-COMMUN.md, contrats/taches-v1.md, charte/COQUE.md § 2 bis*
+  *Avancement : 27 nov. 2026 : TA-11, TA-15, TA-16 décidées par le propriétaire, les autres réponses proposées confirmées. Norma 2.4.0 livre la phase 1 dans le socle (tronc commun, composants, contrat pub_taches v1) ; adoption par outil : R-N05, CX-N09, AR-N05, VG-N09, CR-N07, CU-N07, CL-N08, MX-N08, MO-N02, VE-N02 ; MX-N09 (réunion) et CL-N09 (jeton, phase 2). 1er déc. 2026 : matrix.pub_taches préparée par Matrix (M-33, Matrix#119, MX-N09), non appliquée ; aucun outil ne publie encore sa <outil>.pub_taches (points d’adoption par outil ci-dessus). · Sources : propositions/TACHES-ET-APPROBATIONS.md, propositions/questionnaire-taches/questions.json, propositions/DEPLOIEMENT-TRONC-COMMUN.md, contrats/taches-v1.md, charte/COQUE.md § 2 bis*
 - **NO-012 · Choisir avec la DSI le transport des e-mails de la suite (Graph ou SMTP)** — *Prochaine étape · attend un système externe · effort M*  
   Clavis (mots de passe provisoires), Arche, Crucible, Vigie, Cursus, Keystone et le résumé quotidien commun n’ont que les transports « aucun » et « fichier » ; le choix entre Microsoft Graph (Mail.Send) et le SMTP interne se fait avec la DSI (MAIL-1).
   *Avancement : Rappel ouvert au 1er déc. 2026. · Attend : Choix de la DSI, à rappeler au propriétaire · Sources : decisions/norma.json, MAIL-1, reste-a-faire/clavis.json, CL-S04*
@@ -1562,21 +1580,28 @@ Faits : NO-005 Arche, Crucible et Modulus passent au questionnaire commun ; NO-0
 - 2026-12-01 — **Keystone** : R-217 (K-4, clients lus dans Modulus) et R-218 (DK-3, numéros du chrono réservés) faits (Keystone#94, #95, #96) et activés sur le serveur (MODULUS_SOURCE=server, PROJECT_NUMBERS_KEYS, KEYSTONE_JOBS=inprocess) ; R-219 en cours (DI-K2, DI-K3 d’Ingenium, Keystone#97 en brouillon) ; R-220 ajouté : sauvegardes propres de Keystone éteintes sur le serveur (KEYSTONE_BACKUP_DIR non posée).
 - 2026-12-01 — **Keystone** : R-220 fait (sauvegardes propres rallumées sur le serveur : KEYSTONE_BACKUP_DIR=/data/backups sur le volume persistant, premier instantané le 1er déc. à 12:54) ; R-221 ajouté (copie hors de l’hôte) ; R-219 fait (DI-K2, DI-K3 : Keystone#97 fusionnée, vues appliquées par Matrix, M-32).
 - 2026-12-01 — **Keystone** : R-221 précisé : la copie hors de l’hôte demande une destination extérieure (stockage S3 ou autre serveur) choisie par le propriétaire, copie chiffrée (REGLES § 9).
+- 2026-12-01 — **Keystone** : Audit du 1er déc. 2026 (Keystone#98) : R-222 et R-223 faits (connecteur Codex aligné sur POST /api/documents et les vues de Codex, confidentialite en fin des publications de projet) ; R-224 (brouillons CK-1 à CK-4) et R-225 (activation après accord) ajoutés ; R-033 et R-216 complétés.
 - 2026-12-01 — **Codex** : Migrations 0007 à 0010 appliquées sur le serveur (CX-134, CX-020, CX-R07) ; CODEX_MIGRATION_BACKUP retirée (CX-048) ; DPE-2 décidée, chiffrement au repos à construire (CX-135).
+- 2026-12-01 — **Codex** : Audit du 1er déc. 2026 (Codex#48) : CX-136 à CX-139 faits (domaines des états, gel en base, un jeton par outil, cross-spawn) ; CX-140 ajouté (jetons et migration 0011 à activer après accord).
 - 2026-12-01 — **Cursus** : CU-192 : la reprise des pièces OPCO est refusée tant que le stockage n’est pas « Codex » ; question CU-192-Q1 ajoutée.
 - 2026-12-01 — **Arche** : AR-055 fait : M-20 traitée par Matrix (M-30, Matrix#114) et appliquée sur le serveur.
+- 2026-12-01 — **Arche** : Audit du 1er déc. 2026 : AR-056 fait (Arche#71) — versions de dossier figées gelées en base par déclencheur.
 - 2026-12-01 — **Matrix** : MX-R15 (M-30 : M-3, M-20, DM-3) et MX-R16 (M-31 : M-4, DK-3) faits et appliqués sur le serveur ; référentiels zones, filiales et sites remis en cohérence (site smc réactivé) ; MX-R17 (DI-M2 d’Ingenium, Matrix#117) en cours.
 - 2026-12-01 — **Matrix** : MX-R17 fait (DI-M2 d’Ingenium, décision M-32, Matrix#118) : vues keystone.pub_reprise_* et pub_equipements_projet appliquées sur le serveur, lisibles par ingenium_app.
+- 2026-12-01 — **Matrix** : Audit du 1er déc. 2026 (M-33, Matrix#119) : MX-A01 et MX-A02 faits (jetons par outil, liens préparés), MX-N09 en cours (matrix.pub_taches préparée, aucune source publiée) ; MX-S03 ajouté (activation sur le serveur après accord).
 - 2026-12-01 — **Modulus** : MO-C7 fait (Modulus#12, #13, #14 : pièces de rechange DMO-1, M-4 et DV-1 envoyées ; branché sur le serveur, commande de test AF-2026-0052 → SR-2026-0075 chez Vector) ; MO-C8 fait (Modulus#15, db:demo-topup) ; MO-C2 en cours (K-4 fait et activé dans Keystone, M-3 publiée ; reste la reprise des clients de Keystone) ; DMO-1-a à DMO-1-d ajoutées.
 - 2026-12-01 — **Modulus** : MO-C9 fait (DK-3 côté Modulus, Modulus#16 : numéro du chrono réservé dans Keystone à la commande de pièces, activé sur le serveur, MODULUS_KEYSTONE_NUMBERS=api) ; MO-C2 fait (Modulus#17 : reprise des clients de Keystone, exécutée sur le serveur, 14 créés, 16 déjà connus) ; DMO-1-a mise à jour et DMO-1-e ajoutée.
 - 2026-12-01 — **Modulus** : DMO-1-e décidée par le propriétaire (choix par défaut : commande de pièces refusée sans code court) ; codes courts des 15 clients de démonstration posés (Modulus#18, npm run db:demo-topup exécuté sur le serveur) : plus aucun client sans code dans Modulus ni dans Keystone.
 - 2026-12-01 — **Vector** : VE-D4 fait (DK-3, DMO-1 et DM-3 envoyées et traitées par Keystone, Modulus et Matrix) ; VE-D6 fait (Vector#8, #9 : API des demandes DV-1, branchée sur le serveur, SR-2026-0075) ; VE-D7 ajouté (appel de DK-3 non construit) ; DV-1-a à DV-1-c ajoutées.
 - 2026-12-01 — **Vector** : VE-D7 clos côté Vector : le numéro du chrono est réservé par Modulus à la commande (Modulus#16) et recopié par Vector, qui ne réserve pas.
+- 2026-12-01 — **Vector** : Audit du 1er déc. 2026 (Vector#10) : VE-A1 à VE-A3 faits (transition en une transaction, criblage valable six mois, chrono vérifié dans Keystone) ; VE-S1 ajouté (VECTOR_KEYSTONE_CHRONO à activer après accord).
 - 2026-12-01 — **Ingenium** : IN-L3 fait (Ingenium#10 : référentiel technique et nomenclature d’ingénierie) ; IN-L4 fait (Ingenium#11 : pack ingénierie, interfaces, dossier CE, revues de conception) ; IN-R101 tranché (ING-06), IN-R214 en cours (fichier fictif) ; IN-S04 (recharge de la démonstration, validé, en cours), IN-S05 (DI-K2, DI-K3, DI-M2 envoyées : Ingenium#12, Keystone#97, Matrix#117) et IN-S06 (DI-O1, DI-V1, DI-M3, DI-A1, DI-K4 en brouillon) ajoutés ; ING-48 à ING-53 et ING-60 à ING-69 ajoutées.
 - 2026-12-01 — **Ingenium** : Ingenium#13 (lecture des vues de reprise de Keystone telles que publiées, ING-70, ING-71) et Ingenium#14 (page 404 en français, traduction, jeu de démonstration NDC-031 / RDP-072 enrichi) fusionnées ; IN-S04 fait (démonstration rechargée, la dernière fois à 14:09) ; IN-S05 fait (DI-K2, DI-K3 par Keystone#97, DI-M2 par Matrix, M-32) ; mode INGENIUM_KEYSTONE=views essayé puis remis à simulation : IN-S07 ajouté (aligner les démonstrations d’Ingenium et de Keystone), IN-S08 (adresses des autres outils sur le serveur, en attente d’accord) et IN-S09 (db:demo-topup) ajoutés.
 - 2026-12-01 — **Ingenium** : Ingenium#15 : démonstration alignée sur celle de Keystone (18 projets, personas = personnes de Keystone, FTU-052 confidentiel à la place de RDP-072, simulation = instantané des vues de Keystone) et npm run db:demo-topup ; IN-S07 fait côté code (rechargement et mode views sur le serveur en attente du « validé »), IN-S09 fait ; IN-S08 fait (NEXT_PUBLIC_KEYSTONE_URL, _CODEX_URL, _VIGIE_URL, _MATRIX_URL posées, Ingenium reconstruit) ; IN-S10 ajouté (brouillon DI-K7 à Keystone, non envoyé).
+- 2026-12-01 — **Ingenium** : Audit du 1er déc. 2026 (Ingenium#16) : IN-A1 et IN-A2 faits (matricule du propriétaire lu dans Clavis pour le dépôt Codex, ECO vérifié dans Vigie) ; IN-S11 ajouté (brouillon DI-X2 à Codex, non envoyé).
 - 2026-12-01 — **Norma (socle)** : Suivi mis à jour après les travaux du 1er décembre 2026 (Ingenium, Modulus, Vector, Keystone, Matrix, Codex, Cursus, Arche) ; questions ajoutées : ingenium:ING-48 à ING-53 et ING-60 à ING-69, modulus:DMO-1-a à DMO-1-d, vector:DV-1-a à DV-1-c, cursus:CU-192-Q1 ; NO-012 (transport des e-mails, rappel).
 - 2026-12-01 — **Norma (socle)** : Démonstration commune : référentiel demo/orvane.json et demo/README.md proposés (NO-013) ; questions norma:DEMO-1 à DEMO-9.
+- 2026-12-01 — **Norma (socle)** : Audit du 1er déc. 2026 : NO-009 complété — matrix.pub_taches préparée (Matrix#119), publications <outil>.pub_taches encore à faire dans chaque outil.
 - 2026-11-30 — **Keystone** : R-216 : CF-1 appliquée (Keystone#93, le directeur de portefeuille voit les projets confidentiels).
 - 2026-11-30 — **Codex** : CX-020 fait (Codex#45, O-12 / D-34) ; CX-113 en cours (Codex#45, DPE-1 / D-35, 9 types à confirmer par le juriste) ; CX-134 : directeur de portefeuille (Codex#46) ; CX-R07 : catégorie opco sans personne (Codex#47, D-36) ; CX-135 ajouté (DPE-2, décidé, non construit).
 - 2026-11-30 — **Vigie** : VG-N11 fait (Vigie#56, traduction de l’interface, partie 4).
@@ -1612,10 +1637,3 @@ Faits : NO-005 Arche, Crucible et Modulus passent au questionnaire commun ; NO-0
 - 2026-11-27 — **Crucible** : Norma 3.0.0 : suite renommée Atrium, cookie atrium-theme (ancien nom lu à défaut) ; point d'adoption CR-N08.
 - 2026-11-27 — **Crucible** : CR-N08 fait (Crucible#52, suite Atrium, « Filiale partenaire »).
 - 2026-11-27 — **Clavis** : Norma 2.4.0 : CL-N08 (tronc commun des menus) et CL-N09 (échange de jeton RFC 8693, prérequis de la phase 2) ajoutés.
-- 2026-11-27 — **Clavis** : Norma 3.0.0 : suite renommée Atrium, cookie atrium-theme (ancien nom lu à défaut) ; point d'adoption CL-N10.
-- 2026-11-27 — **Clavis** : CL-N10 fait (Clavis#20, suite Atrium) ; CL-S08 fait (Clavis#19 : Modulus, Vector, Ingenium, client OIDC ingenium inscrit sur le serveur) ; clé de rôle PMO d’Arche renommée engineering_pmo (Clavis#21).
-- 2026-11-27 — **Clavis** : CL-S09 ajouté : DM-1 à DM-3 envoyées à Matrix et acceptées (Clavis#22, Matrix#110), en attente d’application sur le serveur.
-- 2026-11-27 — **Matrix** : Norma 2.4.0 : MX-N08 (tronc commun des menus) et MX-N09 (réunion matrix.pub_taches, pub_taches_sources) ajoutés.
-- 2026-11-27 — **Matrix** : Norma 3.0.0 : suite renommée Atrium, cookie atrium-theme (ancien nom lu à défaut) ; point d'adoption MX-N10. MX-N11 : renommage du serveur commun, opération séparée.
-- 2026-11-27 — **Matrix** : MX-N10 fait (Matrix#107 : dépôt Atrium, contrats v2 des messages, « Filiale partenaire ») ; MX-N11 en cours (fiche d’opération prête, serveur non renommé) ; noms stockés d’Arche dans la fiche (Matrix#108) ; catalogue sans l’ancien nom (Matrix#109).
-- 2026-11-27 — **Matrix** : MX-R12 ajouté (Matrix#110 : Ingenium dans le socle ; sur le serveur, rôle ingenium_app, schéma ingenium et mot de passe posés, 03-droits.sql rejoué sans écart, 16 liens restent) ; MX-R13 ajouté (DM-1 à DM-3 de Clavis, à appliquer) ; MX-R14 ajouté (publications de confidentialité et d’équipe de Keystone, Matrix#111, #112, à appliquer après 0086) ; question REN-1 close (doublon de R-1).
