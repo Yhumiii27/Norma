@@ -1,7 +1,7 @@
 {
   "outil": "codex",
   "generated": "2026-10-09",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/Codex",
@@ -90,6 +90,10 @@
     {
       "date": "2026-11-30",
       "text": "CX-020 fait (Codex#45, O-12 / D-34) ; CX-113 en cours (Codex#45, DPE-1 / D-35, 9 types à confirmer par le juriste) ; CX-134 : directeur de portefeuille (Codex#46) ; CX-R07 : catégorie opco sans personne (Codex#47, D-36) ; CX-135 ajouté (DPE-2, décidé, non construit)."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Migrations 0007 à 0010 appliquées sur le serveur (CX-134, CX-020, CX-R07) ; CODEX_MIGRATION_BACKUP retirée (CX-048) ; DPE-2 décidée, chiffrement au repos à construire (CX-135)."
     }
   ],
   "items": [
@@ -1299,7 +1303,7 @@
       "progress": {
         "state": "en_cours",
         "delivery": null,
-        "note": "Avancé le 2 novembre 2026 (D-28, bibliothèque sur notre serveur) : avec la base sur un serveur PostgreSQL, la base est sauvegardée par le `pg_dump` du serveur commun (dépôt Matrix) et Codex sauvegarde les fichiers (`src/lib/files-backup-core.mjs`, appelé par `backUpNow`, `src/lib/backup.ts`) : chaque fichier référencé copié une fois dans `CODEX_BACKUP_DIR/fichiers/objets/`, vérifié par l'empreinte enregistrée (un fichier altéré n'est pas copié et est signalé), un état JSON par sauvegarde, rotation des états comme les archives puis suppression des copies qu'aucun état ne cite ; « Remettre les …"
+        "note": "Avancé le 2 novembre 2026 (D-28, bibliothèque sur notre serveur) : avec la base sur un serveur PostgreSQL, la base est sauvegardée par le `pg_dump` du serveur commun (dépôt Matrix) et Codex sauvegarde les fichiers (`src/lib/files-backup-core.mjs`, appelé par `backUpNow`, `src/lib/backup.ts`) : chaque fichier référencé copié une fois dans `CODEX_BACKUP_DIR/fichiers/objets/`, vérifié par l'empreinte enregistrée (un fichier altéré n'est pas copié et est signalé), un état JSON par sauvegarde, rotation des états comme les archives puis suppression des copies qu'aucun état ne cite ; « Remettre les … 1er déc. 2026 : CODEX_MIGRATION_BACKUP retirée sur le serveur (la sauvegarde automatique avant migration reprend)."
       },
       "aliases": [
         "point 48"
@@ -3537,7 +3541,7 @@
       "progress": {
         "state": "en_cours",
         "delivery": "Codex#38, #47",
-        "note": "Traitée le 26 nov. 2026 (Codex#38, décision D-32 à confirmer) : type `DPE`, 11 catégories, dépôt sans circuit par le jeton de Cursus, relecture avec empreinte, destruction avec trace (`destroyed_documents`), Très confidentiel réservé aux lecteurs RH. Reste : durées à confirmer par le DPO, chiffrement au repos (disque du serveur), côté Cursus CU-037, filtre des vues `pub_` demandé à Matrix (MX, demande du 26 nov. 2026, Matrix#105). 30 nov. 2026 (Codex#47, D-36) : catégorie opco déposée par Cursus sans personne (CU-037-Q1). Le chiffrement au repos est décidé (DPE-2, CX-135)."
+        "note": "Traitée le 26 nov. 2026 (Codex#38, décision D-32 à confirmer) : type `DPE`, 11 catégories, dépôt sans circuit par le jeton de Cursus, relecture avec empreinte, destruction avec trace (`destroyed_documents`), Très confidentiel réservé aux lecteurs RH. Reste : durées à confirmer par le DPO, chiffrement au repos (disque du serveur), côté Cursus CU-037, filtre des vues `pub_` demandé à Matrix (MX, demande du 26 nov. 2026, Matrix#105). 30 nov. 2026 (Codex#47, D-36) : catégorie opco déposée par Cursus sans personne (CU-037-Q1). Le chiffrement au repos est décidé (DPE-2, CX-135). 1er déc. 2026 : migration 0010 appliquée sur le serveur."
       }
     },
     {
@@ -3771,7 +3775,7 @@
       "progress": {
         "state": "en_cours",
         "delivery": "Codex#44, #46",
-        "note": "Construit et fusionné le 27 nov. 2026 (Codex#44) ; sans effet tant que Matrix n’a pas publié les vues de Keystone. Deux choix par défaut à confirmer (D-33-a, D-33-b) ; resserrement des vues pub_ de Codex proposé à Matrix (brouillon). 30 nov. 2026 : D-33-a et D-33-b confirmées ; le directeur de portefeuille de Keystone passe la barrière (Codex#46, règle CF-1, migration 0009)."
+        "note": "Construit et fusionné le 27 nov. 2026 (Codex#44) ; sans effet tant que Matrix n’a pas publié les vues de Keystone. Deux choix par défaut à confirmer (D-33-a, D-33-b) ; resserrement des vues pub_ de Codex proposé à Matrix (brouillon). 30 nov. 2026 : D-33-a et D-33-b confirmées ; le directeur de portefeuille de Keystone passe la barrière (Codex#46, règle CF-1, migration 0009). 1er déc. 2026 : migrations 0007 et 0009 appliquées sur le serveur."
       }
     },
     {
@@ -3791,7 +3795,7 @@
       "progress": {
         "state": "a_faire",
         "delivery": null,
-        "note": "Décidé, non construit : lot à part."
+        "note": "Décidé (DPE-2, D-35), non construit : lot à part. Préalable du stockage « Codex » des pièces de Cursus en production (clé de chiffrement exigée par Cursus)."
       },
       "aliases": [
         "DPE-2"

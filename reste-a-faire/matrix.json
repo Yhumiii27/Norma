@@ -1,7 +1,7 @@
 {
   "outil": "matrix",
   "generated": "2026-10-26",
-  "updated": "2026-11-27",
+  "updated": "2026-12-01",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/Matrix",
@@ -69,6 +69,10 @@
     {
       "date": "2026-11-27",
       "text": "MX-R12 ajouté (Matrix#110 : Ingenium dans le socle ; sur le serveur, rôle ingenium_app, schéma ingenium et mot de passe posés, 03-droits.sql rejoué sans écart, 16 liens restent) ; MX-R13 ajouté (DM-1 à DM-3 de Clavis, à appliquer) ; MX-R14 ajouté (publications de confidentialité et d’équipe de Keystone, Matrix#111, #112, à appliquer après 0086) ; question REN-1 close (doublon de R-1)."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "MX-R15 (M-30 : M-3, M-20, DM-3) et MX-R16 (M-31 : M-4, DK-3) faits et appliqués sur le serveur ; référentiels zones, filiales et sites remis en cohérence (site smc réactivé) ; MX-R17 (DI-M2 d’Ingenium, Matrix#117) en cours."
     }
   ],
   "items": [
@@ -1117,6 +1121,74 @@
         "state": "en_cours",
         "delivery": "Matrix#111, #112",
         "note": "Définitions déposées (Matrix#111) et marquées à appliquer après la migration 0086 de Keystone (Matrix#112). Pas encore appliquées sur le serveur."
+      }
+    },
+    {
+      "evidence": [
+        "Matrix#113, #114"
+      ],
+      "id": "MX-R15",
+      "title": "M-30 : publication modulus.pub_clients (M-3), sites des filiales fictives (M-20 d’Arche), publications de Vector (DM-3)",
+      "description": "Requêtes de référence de Modulus et de Vector recopiées dans le dépôt des publications, lecteurs keystone_app et modulus_app ; zones AFN, AFO, filiales APM et SAI, sites kenitra, thies, kaolack au référentiel de démonstration.",
+      "category": "demandes_outils",
+      "kind": "demande_outil",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "REQUESTS.md, M-3, M-20, DM-3 (30 nov. 2026)",
+        "docs/decisions.md, M-30"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Matrix#113, #114",
+        "note": "Appliquées sur le serveur ; référentiels zones, filiales et sites remis en cohérence (site smc réactivé), 1er déc. 2026."
+      }
+    },
+    {
+      "evidence": [
+        "Matrix#115, #116"
+      ],
+      "id": "MX-R16",
+      "title": "M-31 : publications modulus.pub_commandes_pieces (M-4) et keystone.pub_numeros_projets (DK-3)",
+      "description": "Lecteur vector_app des commandes de pièces ; filtre « machines » de modulus.pub_configurations_vendues ; numéros du chrono réservés publiés par Keystone.",
+      "category": "demandes_outils",
+      "kind": "demande_outil",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "REQUESTS.md, M-4, DK-3 (1er déc. 2026)",
+        "docs/decisions.md, M-31"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Matrix#115, #116",
+        "note": "Appliquées sur le serveur le 1er déc. 2026."
+      }
+    },
+    {
+      "evidence": [
+        "Matrix#117"
+      ],
+      "id": "MX-R17",
+      "title": "DI-M2 d’Ingenium : vues de reprise keystone.pub_reprise_* et keystone.pub_equipements_projet",
+      "description": "Définir et appliquer les vues de reprise (DI-K2) et la vue durable des équipements (DI-K3) d’après les requêtes de référence de Keystone, avec les liens de lecture d’ingenium_app.",
+      "category": "demandes_outils",
+      "kind": "demande_outil",
+      "priority": "prochaine_etape",
+      "status": "partiel",
+      "waiting_on": "Requêtes de référence de Keystone (Keystone#97, brouillon)",
+      "effort": "M",
+      "sources": [
+        "REQUESTS.md, DI-M2 (1er déc. 2026)"
+      ],
+      "progress": {
+        "state": "en_cours",
+        "delivery": "Matrix#117",
+        "note": "Validée par le propriétaire le 1er déc. 2026, en traitement."
       }
     }
   ]

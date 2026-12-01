@@ -1,6 +1,6 @@
 {
   "outil": "vector",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "origine": {
     "depot": "Yhumiii27/vector",
     "fichier": "scripts/questionnaire/questions.json",
@@ -749,6 +749,55 @@
         "date": "2026-11-30",
         "source": "page Suivi Atrium"
       }
+    },
+    {
+      "id": "vector:DV-1-a",
+      "ref": "DV-1-a",
+      "outil": "vector",
+      "groupe": "integrations",
+      "nature": "question",
+      "titre": "D’où part une pièce de rechange commandée dans Modulus ?",
+      "contexte": "API des demandes pour Modulus (DV-1, 1er déc. 2026) : choix fait sans demander, appliqué tant qu’il n’y a pas d’autre réponse (docs/DECISIONS.md § 5).",
+      "proposition": "Du site VECTOR_SPARE_PARTS_SITE (le magasin de pièces), sinon du premier magasin actif ; l’équipe expédition le change au tri.",
+      "alternatives": [
+        "Modulus envoie le site de départ."
+      ],
+      "bloque": "VE-D6",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "vector:DV-1-b",
+      "ref": "DV-1-b",
+      "outil": "vector",
+      "groupe": "integrations",
+      "nature": "question",
+      "titre": "Date de besoin absente de la commande",
+      "contexte": "API des demandes pour Modulus (DV-1, 1er déc. 2026) : choix fait sans demander, appliqué tant qu’il n’y a pas d’autre réponse (docs/DECISIONS.md § 5).",
+      "proposition": "Date de mise à disposition + 30 jours.",
+      "alternatives": [
+        "Refuser la demande.",
+        "Demander la date à l’équipe."
+      ],
+      "bloque": "VE-D6",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "vector:DV-1-c",
+      "ref": "DV-1-c",
+      "outil": "vector",
+      "groupe": "integrations",
+      "nature": "question",
+      "titre": "État de la demande créée par Modulus",
+      "contexte": "API des demandes pour Modulus (DV-1, 1er déc. 2026) : choix fait sans demander, appliqué tant qu’il n’y a pas d’autre réponse (docs/DECISIONS.md § 5).",
+      "proposition": "Soumise : elle arrive dans « À trier ».",
+      "alternatives": [
+        "Brouillon, soumis par l’équipe expédition."
+      ],
+      "bloque": "VE-D6",
+      "statut": "ouverte",
+      "reponse": null
     }
   ]
 }

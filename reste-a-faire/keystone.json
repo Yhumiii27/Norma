@@ -1,7 +1,7 @@
 {
   "outil": "keystone",
   "generated": "2026-10-10",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "branch": "main-2a2fep",
   "origine": {
     "depot": "Yhumiii27/Keystone",
@@ -386,6 +386,10 @@
     {
       "date": "2026-11-30",
       "text": "R-216 : CF-1 appliquée (Keystone#93, le directeur de portefeuille voit les projets confidentiels)."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "R-217 (K-4, clients lus dans Modulus) et R-218 (DK-3, numéros du chrono réservés) faits (Keystone#94, #95, #96) et activés sur le serveur (MODULUS_SOURCE=server, PROJECT_NUMBERS_KEYS, KEYSTONE_JOBS=inprocess) ; R-219 en cours (DI-K2, DI-K3 d’Ingenium, Keystone#97 en brouillon) ; R-220 ajouté : sauvegardes propres de Keystone éteintes sur le serveur (KEYSTONE_BACKUP_DIR non posée)."
     }
   ],
   "items": [
@@ -6708,6 +6712,99 @@
         "state": "en_cours",
         "delivery": "Keystone#90, #93",
         "note": "Construit et fusionné le 27 nov. 2026 (Keystone#90) : niveau normal | confidentiel fixé par les responsables du projet, projet confidentiel absent pour les autres de toute liste, recherche, export et total ; choix par défaut CF-1 (un directeur non membre ne le voit pas), CF-2, CF-3 (limite connue : quelques compteurs globaux calculés sur toute l’entreprise). Reste : publications appliquées par Matrix. 30 nov. 2026 : CF-1 répondue (« oui ») et appliquée (Keystone#93) : le directeur de portefeuille voit tous les projets confidentiels ; même règle dans Ingenium (ING-29 ter) et Codex (D-33)."
+      }
+    },
+    {
+      "evidence": [
+        "src/server/integrations/modulus/clients.ts",
+        "src/domain/modulus-clients.ts"
+      ],
+      "id": "R-217",
+      "title": "Lire les clients dans Modulus (K-4)",
+      "description": "Avec MODULUS_SOURCE=server, la table des clients est un miroir de modulus.pub_clients écrit par le seul connecteur (job modulus-clients) ; un projet prend un client publié ; la carte « Client » renvoie vers Modulus.",
+      "category": "integrations",
+      "kind": "integration",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "M",
+      "sources": [
+        "REQUESTS.md, K-4 de Modulus",
+        "docs/delivery-9/notes-k4-dk3.md"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Keystone#94, #95",
+        "note": "Fusionné le 30 nov. 2026 ; activé sur le serveur (MODULUS_SOURCE=server, KEYSTONE_JOBS=inprocess)."
+      }
+    },
+    {
+      "evidence": [
+        "src/server/dal/project-numbers.ts"
+      ],
+      "id": "R-218",
+      "title": "Réserver un numéro du chrono sans créer de projet (DK-3)",
+      "description": "POST /api/v1/project-numbers (clé par outil PROJECT_NUMBERS_KEYS) réserve le numéro suivant du chrono ; toute attribution lit les projets et les réservations ; requête de référence pub_numeros_projets.",
+      "category": "integrations",
+      "kind": "integration",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "M",
+      "sources": [
+        "REQUESTS.md, DK-3 de Vector",
+        "docs/delivery-9/notes-k4-dk3.md"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Keystone#95, #96",
+        "note": "Fusionné les 30 nov. et 1er déc. 2026 ; activé sur le serveur (PROJECT_NUMBERS_KEYS posée) ; publication keystone.pub_numeros_projets appliquée par Matrix (M-31). Les appelants (Vector, Modulus) ne l’appellent pas encore."
+      }
+    },
+    {
+      "evidence": [
+        "Keystone#97"
+      ],
+      "id": "R-219",
+      "title": "Vues de reprise et équipements des projets pour Ingenium (DI-K2, DI-K3)",
+      "description": "Requêtes de référence des vues temporaires keystone.pub_reprise_* (registre, P&ID, articles, nomenclatures, plans, pack, interfaces, CE ; lecteur ingenium_app seul, retirées après chaque reprise) et de la vue durable pub_equipements_projet (R-185), appliquées par Matrix (DI-M2).",
+      "category": "ingenierie_plm",
+      "kind": "integration",
+      "priority": "prochaine_etape",
+      "status": "partiel",
+      "waiting_on": "Revue et fusion de Keystone#97, puis application par Matrix",
+      "effort": "M",
+      "sources": [
+        "REQUESTS.md, DI-K2 et DI-K3 d’Ingenium (1er déc. 2026)",
+        "docs/delivery-9/notes-di-k2-k3.md"
+      ],
+      "progress": {
+        "state": "en_cours",
+        "delivery": "Keystone#97",
+        "note": "PR en brouillon (1er déc. 2026)."
+      }
+    },
+    {
+      "evidence": [
+        ".env.example : KEYSTONE_BACKUP_DIR commentée"
+      ],
+      "id": "R-220",
+      "title": "Rallumer les sauvegardes propres de Keystone sur le serveur",
+      "description": "Sur le serveur, KEYSTONE_BACKUP_DIR n’est pas posée : la tâche backup de Keystone n’écrit aucun instantané (désactivée sans dossier, docs/EXPLOITATION.md § 13). Poser un dossier sur un volume sauvegardé, ou confirmer que la sauvegarde du serveur commun suffit.",
+      "category": "plateforme_production",
+      "kind": "exploitation",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "Dossier de sauvegarde sur le serveur (ou décision de s’en remettre à la sauvegarde du serveur commun)",
+      "effort": "S",
+      "sources": [
+        "docs/EXPLOITATION.md § 13",
+        "Constat de la session du 1er déc. 2026"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": null,
+        "note": "Constaté le 1er déc. 2026."
       }
     }
   ]

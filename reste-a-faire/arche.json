@@ -1,7 +1,7 @@
 {
   "outil": "arche",
   "generated": "2026-10-22",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "branch": "claude/brave-curie-chxbck",
   "origine": {
     "depot": "Yhumiii27/Arche",
@@ -260,6 +260,10 @@
     {
       "date": "2026-11-30",
       "text": "AR-002 et AR-003 faits (Arche#69 : bêta sur données fictives, groupe Orvane Industries, D-1 à D-8 appliquées ; `db:demo-topup` passé sur le serveur) ; AR-054 (données réelles au déploiement général) et AR-055 (demande M-20 à Matrix, brouillon) ajoutés."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "AR-055 fait : M-20 traitée par Matrix (M-30, Matrix#114) et appliquée sur le serveur."
     }
   ],
   "items": [
@@ -1620,16 +1624,16 @@
       "category": "cadrage_decisions",
       "kind": "demande_outil",
       "priority": "prochaine_etape",
-      "status": "bloque_attente_proprietaire",
-      "waiting_on": "« validé » du propriétaire pour porter M-20 dans le REQUESTS.md de Matrix",
+      "status": "non_commence",
+      "waiting_on": "",
       "effort": "S",
       "sources": [
         "docs/DEMANDES-MATRIX.md, M-20 (brouillon, 30 nov. 2026)"
       ],
       "progress": {
-        "state": "a_faire",
-        "delivery": null,
-        "note": "Brouillon rédigé avec Arche#69."
+        "state": "fait",
+        "delivery": "Arche#70, Matrix#114",
+        "note": "Envoyée le 30 nov. 2026 (Arche#70), traitée par Matrix (M-30) et appliquée sur le serveur ; référentiels remis en cohérence le 1er déc. 2026 (site smc réactivé)."
       }
     }
   ]

@@ -1,6 +1,6 @@
 {
   "outil": "modulus",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "origine": {
     "depot": "Yhumiii27/modulus",
     "fichier": "scripts/questionnaire/questions.json",
@@ -763,6 +763,71 @@
         "Non : chaque outil garde son jeu."
       ],
       "bloque": "MO-C5",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "modulus:DMO-1-a",
+      "ref": "DMO-1-a",
+      "outil": "modulus",
+      "groupe": "affaires",
+      "nature": "question",
+      "titre": "Qui donne le numéro de projet du chrono d’une commande de pièces ?",
+      "contexte": "Pièces de rechange (DMO-1 de Vector, 30 nov. 2026) : choix fait pour traiter la demande, appliqué tant qu’il n’y a pas d’autre réponse (docs/DECISIONS.md § 4 quater).",
+      "proposition": "Le commercial le saisit à la commande (forme ABC-123, jamais un projet Keystone) ; quand Keystone aura la réservation (DK-3), Modulus pourra la demander à la commande.",
+      "alternatives": [
+        "Modulus le réserve dans Keystone (DK-3).",
+        "Vector le réserve à la création de la demande."
+      ],
+      "bloque": "MO-C7",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "modulus:DMO-1-b",
+      "ref": "DMO-1-b",
+      "outil": "modulus",
+      "groupe": "affaires",
+      "nature": "question",
+      "titre": "La demande d’expédition porte-t-elle une valeur (douane, assurance) ?",
+      "contexte": "Pièces de rechange (DMO-1 de Vector, 30 nov. 2026) : choix fait pour traiter la demande, appliqué tant qu’il n’y a pas d’autre réponse (docs/DECISIONS.md § 4 quater).",
+      "proposition": "Non : aucun prix ne sort de Modulus vers Vector ; la valeur déclarée reste à Vector (facture).",
+      "alternatives": [
+        "La valeur de vente de la commande, réservée aux rôles de Vector qui voient les valeurs."
+      ],
+      "bloque": "MO-C7",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "modulus:DMO-1-c",
+      "ref": "DMO-1-c",
+      "outil": "modulus",
+      "groupe": "affaires",
+      "nature": "question",
+      "titre": "Une affaire de pièces de rechange : quels cas de vente, et un avenant ?",
+      "contexte": "Pièces de rechange (DMO-1 de Vector, 30 nov. 2026) : choix fait pour traiter la demande, appliqué tant qu’il n’y a pas d’autre réponse (docs/DECISIONS.md § 4 quater).",
+      "proposition": "Cas 2 ou 3 (jamais le cas 1, réservé au besoin machine d’un CAPEX) ; pas d’avenant : une autre commande est une nouvelle affaire.",
+      "alternatives": [
+        "Avenant comme une configuration vendue."
+      ],
+      "bloque": "MO-C7",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "modulus:DMO-1-d",
+      "ref": "DMO-1-d",
+      "outil": "modulus",
+      "groupe": "cotation",
+      "nature": "question",
+      "titre": "Le budget d’une pièce de rechange",
+      "contexte": "Pièces de rechange (DMO-1 de Vector, 30 nov. 2026) : choix fait pour traiter la demande, appliqué tant qu’il n’y a pas d’autre réponse (docs/DECISIONS.md § 4 quater).",
+      "proposition": "Calculé du dernier prix d’achat de l’article (simulé jusqu’à K-1), jamais saisi ; le prix de vente est saisi par ligne.",
+      "alternatives": [
+        "Une grille de prix des pièces."
+      ],
+      "bloque": "MO-C7",
       "statut": "ouverte",
       "reponse": null
     }
