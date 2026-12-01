@@ -774,12 +774,12 @@
       "nature": "question",
       "titre": "Qui donne le numéro de projet du chrono d’une commande de pièces ?",
       "contexte": "Pièces de rechange (DMO-1 de Vector, 30 nov. 2026) : choix fait pour traiter la demande, appliqué tant qu’il n’y a pas d’autre réponse (docs/DECISIONS.md § 4 quater).",
-      "proposition": "Le commercial le saisit à la commande (forme ABC-123, jamais un projet Keystone) ; quand Keystone aura la réservation (DK-3), Modulus pourra la demander à la commande.",
+      "proposition": "Modulus le réserve dans Keystone à la commande (DK-3, POST /api/v1/project-numbers, construit le 1er déc. 2026) dès que MODULUS_KEYSTONE_NUMBERS=api ; tant que la variable reste à off (défaut), le commercial le saisit (forme ABC-123, jamais un projet Keystone). Vector ne réserve pas : il reçoit le numéro de Modulus.",
       "alternatives": [
-        "Modulus le réserve dans Keystone (DK-3).",
-        "Vector le réserve à la création de la demande."
+        "Vector le réserve à la création de la demande.",
+        "Saisie seule."
       ],
-      "bloque": "MO-C7",
+      "bloque": "MO-C9",
       "statut": "ouverte",
       "reponse": null
     },
@@ -828,6 +828,23 @@
         "Une grille de prix des pièces."
       ],
       "bloque": "MO-C7",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "modulus:DMO-1-e",
+      "ref": "DMO-1-e",
+      "outil": "modulus",
+      "groupe": "affaires",
+      "nature": "question",
+      "titre": "Une commande de pièces dont le client n’a pas de code court (code3), quand la réservation est active",
+      "contexte": "Réservation du numéro du chrono dans Keystone (DK-3, Modulus#16, 1er déc. 2026) : Keystone tire le code du projet ABC-nnn du code court du client. Choix par défaut appliqué tant qu’il n’y a pas d’autre réponse (docs/DECISIONS.md § 4 quater).",
+      "proposition": "Refusée avec un message : le code court se donne dans le registre des clients.",
+      "alternatives": [
+        "Saisie du numéro permise en secours.",
+        "Code tiré du nom du client."
+      ],
+      "bloque": "MO-C9",
       "statut": "ouverte",
       "reponse": null
     }

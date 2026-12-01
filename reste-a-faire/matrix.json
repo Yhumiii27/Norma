@@ -73,6 +73,10 @@
     {
       "date": "2026-12-01",
       "text": "MX-R15 (M-30 : M-3, M-20, DM-3) et MX-R16 (M-31 : M-4, DK-3) faits et appliqués sur le serveur ; référentiels zones, filiales et sites remis en cohérence (site smc réactivé) ; MX-R17 (DI-M2 d’Ingenium, Matrix#117) en cours."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "MX-R17 fait (DI-M2 d’Ingenium, décision M-32, Matrix#118) : vues keystone.pub_reprise_* et pub_equipements_projet appliquées sur le serveur, lisibles par ingenium_app."
     }
   ],
   "items": [
@@ -1171,7 +1175,8 @@
     },
     {
       "evidence": [
-        "Matrix#117"
+        "Matrix#117",
+        "Matrix#118"
       ],
       "id": "MX-R17",
       "title": "DI-M2 d’Ingenium : vues de reprise keystone.pub_reprise_* et keystone.pub_equipements_projet",
@@ -1179,16 +1184,16 @@
       "category": "demandes_outils",
       "kind": "demande_outil",
       "priority": "prochaine_etape",
-      "status": "partiel",
-      "waiting_on": "Requêtes de référence de Keystone (Keystone#97, brouillon)",
+      "status": "non_commence",
+      "waiting_on": "",
       "effort": "M",
       "sources": [
         "REQUESTS.md, DI-M2 (1er déc. 2026)"
       ],
       "progress": {
-        "state": "en_cours",
-        "delivery": "Matrix#117",
-        "note": "Validée par le propriétaire le 1er déc. 2026, en traitement."
+        "state": "fait",
+        "delivery": "Matrix#118",
+        "note": "Décision M-32 (Matrix#118, fusionnée) : les vues keystone.pub_reprise_* et keystone.pub_equipements_projet appliquées sur le serveur, lisibles par ingenium_app."
       }
     }
   ]
