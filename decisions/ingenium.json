@@ -1365,6 +1365,39 @@
       "bloque": "DI-K3",
       "statut": "ouverte",
       "reponse": null
+    },
+    {
+      "id": "ingenium:ING-70",
+      "ref": "ING-70",
+      "outil": "ingenium",
+      "groupe": "transition",
+      "nature": "question",
+      "titre": "Listes de rechange par système",
+      "contexte": "Reprise des vues de Keystone (Ingenium#13, docs/DELIVERY-4.md § 7).",
+      "proposition": "Pas de liste dans Ingenium : chaque ligne « rechange » publiée par Keystone est relevée comme écart dans la reprise des articles ; une liste qui contredit l'indicateur usure / rechange de l'article est signalée ; l'article reste tel que Keystone le publie. Les commandes de rechange restent dans Keystone.",
+      "alternatives": [
+        "Une table des listes de rechange par système dans Ingenium, reprise à la bascule des articles et publiée à Keystone."
+      ],
+      "bloque": "phase 2 articles",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-71",
+      "ref": "ING-71",
+      "outil": "ingenium",
+      "groupe": "transition",
+      "nature": "question",
+      "titre": "Ligne publiée par Keystone sans équipement",
+      "contexte": "Reprise des vues de Keystone (Ingenium#13, docs/DELIVERY-4.md § 7).",
+      "proposition": "Rattachée à l'équipement unique du projet quand il n'en a qu'un (nomenclature : seulement si la quantité se répartit en unités entières, sans doublon) ; sinon gardée sans équipement et relevée « à rattacher » dans la reprise.",
+      "alternatives": [
+        "Jamais de rattachement automatique : tout est « à rattacher ».",
+        "Rattachement au premier équipement du projet (position 0)."
+      ],
+      "bloque": "R-185",
+      "statut": "ouverte",
+      "reponse": null
     }
   ]
 }
