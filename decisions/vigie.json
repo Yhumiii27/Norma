@@ -1,9 +1,10 @@
 {
   "outil": "vigie",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "groupes": {
     "session": "Questions des sessions",
-    "data": "Données à fournir"
+    "data": "Données à fournir",
+    "workflows": "Workflows de création (audit du 1er décembre 2026)"
   },
   "decide": [],
   "questions": [
@@ -20,6 +21,74 @@
         "B — Lot dédié : tables déclarées par pgSchema, PGlite repris dans le schéma ; les applications locales étant reportées (27 nov. 2026), la reprise se limite aux bases de démonstration et de développement."
       ],
       "bloque": "VG-N04",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "vigie:WF-01",
+      "ref": "WF-01",
+      "outil": "vigie",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Action QSE : celui qui la crée et la fait avancer peut-il en vérifier l'efficacité ?",
+      "contexte": "Action QSE jusqu'à la vérification d'efficacité. L'animateur QHSE qui crée et fait avancer l'action peut aussi la vérifier, sans marque. (src/server/plan-ui.ts:verifyAction) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "La vérification est faite par une personne autre que le responsable de l'action ; l'autovérification de l'animateur reste permise mais marquée « autovérifiée » et comptée à part.",
+      "alternatives": [
+        "Vérificateur toujours distinct du responsable et du créateur.",
+        "Garder le fonctionnement actuel : autovérification sans marque."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "vigie:WF-02",
+      "ref": "WF-02",
+      "outil": "vigie",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Permis de travail : le demandeur peut-il délivrer son propre permis ?",
+      "contexte": "Plan de prévention et permis. Tout encadrement délivre un permis, demandeur compris. (src/server/permits.ts:deliverPermit) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Le délivreur est une autre personne que le demandeur.",
+      "alternatives": [
+        "Délivreur distinct seulement pour les permis de feu et de consignation.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "vigie:WF-03",
+      "ref": "WF-03",
+      "outil": "vigie",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "DUERP : qui valide la version annuelle ?",
+      "contexte": "DUERP. « Validé par » est une personne choisie librement dans le formulaire, sans lien avec la personne connectée ni contrôle de son rôle ; la création de version est journalisée sans auteur. (src/server/risks.ts:readVersionFields, createDuerpVersion) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "La version est validée par la personne connectée, qui doit être la direction du site (ou l'animateur QHSE par délégation écrite) ; le journal porte son nom.",
+      "alternatives": [
+        "Choix libre gardé, mais limité aux personnes de la direction.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "vigie:WF-04",
+      "ref": "WF-04",
+      "outil": "vigie",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Ordre de modification (ECO) : une seule personne peut-elle donner les trois clés ?",
+      "contexte": "ECR → ECO → approbations → libération. L'animateur QHSE ou la direction peut décider les trois clés « pour le compte » des approbateurs : une seule personne peut libérer un ECO. (src/lib/rules/engineering.ts:canDecideApproval) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Chaque clé est décidée par son approbateur désigné ; la décision pour le compte n'est permise qu'en son absence enregistrée, avec motif, et jamais pour plus d'une clé par personne.",
+      "alternatives": [
+        "Décision pour le compte permise avec motif, sans limite.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
       "statut": "ouverte",
       "reponse": null
     }

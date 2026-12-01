@@ -1,9 +1,10 @@
 {
   "outil": "keystone",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "groupes": {
     "session": "Questions des sessions",
-    "data": "Données à fournir"
+    "data": "Données à fournir",
+    "workflows": "Workflows de création (audit du 1er décembre 2026)"
   },
   "decide": [],
   "questions": [
@@ -109,6 +110,177 @@
       "titre": "Compteurs globaux partagés (documents à valider, factures bloquées, stock, SAV)",
       "contexte": "Confidentialité des projets (décisions du propriétaire du 27 nov. 2026, Keystone#90) : un projet confidentiel n’est vu que de son équipe. Ces compteurs sont partagés entre lecteurs.",
       "proposition": "Ils restent calculés sur toute l’entreprise, sans détail de projet (limite connue, à reprendre si le propriétaire le demande)."
+    },
+    {
+      "id": "keystone:WF-01",
+      "ref": "WF-01",
+      "outil": "keystone",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Comment un projet naît-il d'une commande vendue dans Modulus ?",
+      "contexte": "Création d'un projet. L'assistant est une saisie libre : seule la voie Arche (besoin commandé) préremplit ; une commande de Modulus (configuration vendue, affaire) ne crée pas de projet, et un numéro réservé ne peut pas être converti en projet. (src/features/projects/draft.ts ; src/server/dal/projects-register.ts) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Un projet se crée depuis une commande de Modulus : client, configuration vendue, numéro réservé et budget repris ; une création libre reste permise au directeur avec motif.",
+      "alternatives": [
+        "Création libre, avec seulement le choix d'un numéro réservé à convertir.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "keystone:WF-02",
+      "ref": "WF-02",
+      "outil": "keystone",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Passage de phase (APS → APD → exécution…) : qui donne le go ?",
+      "contexte": "Cycle du projet par phases. Le CP coche lui-même les livrables et le projet avance automatiquement ; seul le passage forcé va au directeur, et il est appliqué avant sa décision. (src/features/projects/actions.ts:moveStageAction, setDeliverableAction) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Chaque passage de phase est un go / no-go du directeur de portefeuille ; le passage forcé n'est appliqué qu'après sa décision.",
+      "alternatives": [
+        "Go du directeur seulement pour l'entrée en exécution, passages automatiques ailleurs.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "keystone:WF-03",
+      "ref": "WF-03",
+      "outil": "keystone",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Besoin machine d'une filiale : d'où vient l'acceptation de l'offre ?",
+      "contexte": "Réponse aux besoins machines (Arche). L'acceptation de l'offre est saisie à la main par le directeur dans Keystone, sans lecture d'Arche : risque d'écart avec la décision G2. (src/domain/capex-needs.ts:answerTransitionBlocker) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "L'acceptation se lit dans Arche (décision G2 qui commande le besoin) ; la saisie manuelle n'est plus possible.",
+      "alternatives": [
+        "Saisie manuelle gardée, avec alerte si elle diffère d'Arche.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "keystone:WF-04",
+      "ref": "WF-04",
+      "outil": "keystone",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Demande de modification (CR) : le CP qui la crée peut-il l'approuver ?",
+      "contexte": "Demande de modification de projet. Le même CP crée la CR, approuve l'étape CP et saisit la décision du client. (src/features/changes/actions.ts) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Le demandeur ne peut pas approuver l'étape CP : un co-CP, le directeur ou un autre membre désigné approuve ; la décision du client exige sa preuve (document Codex).",
+      "alternatives": [
+        "Approbation par le CP permise, contre-visa du directeur au-delà d'un montant à fixer.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "keystone:WF-05",
+      "ref": "WF-05",
+      "outil": "keystone",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Livrable client : qui fait la revue interne avant envoi au client ?",
+      "contexte": "Livrable client jusqu'au PV. La revue interne n'a ni valideur désigné ni contrôle : tout éditeur, auteur compris, passe le livrable à « soumis au client » ; le lien au document Codex n'est exigé ni à la soumission ni à l'acceptation. (src/features/quality/actions.ts:moveDeliverableAction) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Revue interne par un valideur désigné du livrable, autre que l'auteur ; document Codex exigé à la soumission et PV client exigé à l'acceptation.",
+      "alternatives": [
+        "Valideur = CP du projet.",
+        "Document Codex exigé, revue sans valideur désigné.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "keystone:WF-06",
+      "ref": "WF-06",
+      "outil": "keystone",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Mise en service : comment enregistre-t-on le SAT, le transfert et la réception ?",
+      "contexte": "ITP et mise en service. Le cycle s'arrête à la planification du SAT : aucune action n'enregistre un SAT réalisé, un transfert ni un PV de réception provisoire ; les jalons SAT et réception publiés à Arche sont saisis à la main, sans lien avec l'ITP. (src/server/dal/commissioning.ts ; src/features/itpcom/actions.ts) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Ajouter « SAT réalisé » (résultat, réserves), « transfert » et « PV de réception provisoire » (document Codex signé du client) ; les jalons publiés à Arche en découlent.",
+      "alternatives": [
+        "Ajouter seulement le PV de réception ; SAT et transfert restent des jalons saisis.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "keystone:WF-07",
+      "ref": "WF-07",
+      "outil": "keystone",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Le SAT peut-il être planifié avec des points d'arrêt ITP ou des réserves bloquantes ouverts ?",
+      "contexte": "Planification du SAT. Aucun contrôle des points d'arrêt ITP du système ni des réserves bloquantes : elles ne sont qu'affichées. (src/server/dal/commissioning.ts:planSat) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Planifier est permis ; démarrer le SAT est refusé tant qu'un point d'arrêt n'est pas levé ou qu'une réserve bloquante est ouverte.",
+      "alternatives": [
+        "Planification elle-même refusée.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "keystone:WF-08",
+      "ref": "WF-08",
+      "outil": "keystone",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Qui clôt une réserve (punch item), et avec quelle preuve ?",
+      "contexte": "Punch list. Une réserve se clôt par n'importe quel éditeur, sans vérification ni preuve. (src/features/itpcom/actions.ts:advancePunchItemAction) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Clôture en deux temps : levée par le responsable de la réserve, avec photo ou document ; vérification par un autre membre (qualité ou CP), qui clôt.",
+      "alternatives": [
+        "Preuve exigée, sans vérification par un autre.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "keystone:WF-09",
+      "ref": "WF-09",
+      "outil": "keystone",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Qui approuve une commande d'achat et à partir de quel montant ?",
+      "contexte": "Achats. Aucun seuil ni délégation : le CP qui crée et soumet la commande peut l'approuver lui-même. (src/server/dal/purchasing.ts:canApprovePurchaseOrders) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Approbation par une autre personne que le demandeur : CP jusqu'à un seuil, directeur au-delà, finance au-delà d'un second seuil (seuils à fixer : 10 k€ et 100 k€ par défaut).",
+      "alternatives": [
+        "Approbation par une autre personne, sans seuil.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "Seuils de délégation des achats",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "keystone:WF-10",
+      "ref": "WF-10",
+      "outil": "keystone",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Qui valide une leçon apprise (REX) ?",
+      "contexte": "Retour d'expérience. Une leçon se valide sans valideur désigné : tout éditeur de l'écran. (src/features/rexclient/actions.ts:advanceLessonAction) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Validation par le responsable qualité (ou le directeur) avant publication dans la bibliothèque ; l'auteur ne valide pas sa leçon.",
+      "alternatives": [
+        "Validation par le CP du projet.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
     }
   ]
 }

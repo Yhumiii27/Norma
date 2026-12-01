@@ -14,7 +14,8 @@
     "cotation": "Cotation des options",
     "savoir": "Savoir-faire",
     "droits": "Utilisateurs et droits",
-    "data": "Données à fournir"
+    "data": "Données à fournir",
+    "workflows": "Workflows de création (audit du 1er décembre 2026)"
   },
   "decide": [
     "P-1 · La partie « machines standard et catalogue » sort de Keystone pour un outil à part : Modulus.",
@@ -852,6 +853,57 @@
         "date": "2026-12-01",
         "source": "page Suivi Atrium"
       }
+    },
+    {
+      "id": "modulus:WF-01",
+      "ref": "WF-01",
+      "outil": "modulus",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Quand une personne a plusieurs rôles, à quel niveau valide-t-elle (direction commerciale ou DG) ?",
+      "contexte": "Grille de prix et revue d'offre. Le niveau est déduit du droit « affaire » : quelqu'un qui cumule commercial et direction générale est traité en direction commerciale (publie seul une grille dont la remise exige la DG, et ne peut pas donner le go DG). (src/features/commerce/actions.ts:validatePriceListAction, reviewOfferAction) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Le niveau vient du rôle le plus élevé de la personne ; une même personne ne peut pas donner deux niveaux de la même revue ni valider ce qu'elle a proposé.",
+      "alternatives": [
+        "Le niveau est choisi explicitement par la personne au moment de valider.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "modulus:WF-02",
+      "ref": "WF-02",
+      "outil": "modulus",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Après le go de revue, l'offre peut-elle encore changer avant envoi ?",
+      "contexte": "Affaire → offre → revue → envoi figé. Le go n'est pas lié au contenu revu : après lui, le chargé d'affaires peut changer lignes, options ou remise et envoyer sans nouvelle revue, même sous la marge minimale ou avec une option « à éviter » ; le propriétaire de l'affaire peut revoir sa propre offre. (src/domain/review.ts:reviewCleared ; src/server/commerce/core.ts:sendOffer) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Le go porte sur le contenu revu : toute modification après le go l'annule et demande une nouvelle revue ; le propriétaire de l'affaire ne revoit pas sa propre offre.",
+      "alternatives": [
+        "Changements mineurs permis (texte, délai) ; prix, options et remise relancent la revue.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "modulus:WF-03",
+      "ref": "WF-03",
+      "outil": "modulus",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Un avenant à une commande doit-il repasser en revue ?",
+      "contexte": "Commande et avenants. Un avenant change prix et contenu avec le seul droit « affaire » et un motif : ni revue d'offre (marge, options à éviter) ni validation de la direction commerciale. (src/server/commerce/core.ts:amend) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Un avenant qui change le prix, les options ou la marge suit la même revue qu'une offre (seuils de marge et de remise compris).",
+      "alternatives": [
+        "Validation de la direction commerciale seule.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
     }
   ]
 }

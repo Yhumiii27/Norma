@@ -1,6 +1,6 @@
 {
   "outil": "arche",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "origine": {
     "depot": "Yhumiii27/Arche",
     "fichier": "scripts/questionnaire/questions.json",
@@ -15,7 +15,8 @@
     "arche": "Questions propres à Arche",
     "extra": "Ajouts au-delà du cahier des charges",
     "data": "Données à fournir",
-    "session": "Questions des sessions"
+    "session": "Questions des sessions",
+    "workflows": "Workflows de création (audit du 1er décembre 2026)"
   },
   "decide": [
     "AC-1 — le système s’appelle Arche (dépôt Yhumiii27/Arche).",
@@ -1537,6 +1538,76 @@
         "date": "2026-11-27",
         "source": "page Suivi Atrium"
       }
+    },
+    {
+      "id": "arche:WF-01",
+      "ref": "WF-01",
+      "outil": "arche",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Reprise d'un CAPEX en cours : qui confirme ce que le sponsor déclare déjà décidé ?",
+      "contexte": "Reprise d'un CAPEX en cours (N-20). Aujourd'hui le sponsor saisit seul les gates déjà passées (décideur en texte libre) et une version budgétaire « validée », sans circuit ni visa du DAF ou de la DIG ; seule trace : le journal. (src/server/capex/cycle-writes.ts:applyTakeover) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "La reprise reste saisie par le sponsor, mais le CAPEX repris n'est actif qu'après un contre-visa de la DIG groupe (gates reprises) et du DAF de la filiale (version budgétaire reprise) ; jusque-là il est « en reprise ».",
+      "alternatives": [
+        "Contre-visa de la DIG seule, le DAF n'intervient qu'à la prochaine version budgétaire.",
+        "Garder le fonctionnement actuel : le sponsor seul, tracé au journal."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "arche:WF-02",
+      "ref": "WF-02",
+      "outil": "arche",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Version budgétaire E50 / E30 : celui qui la soumet peut-il aussi la valider ?",
+      "contexte": "Versions budgétaires E50 → E30 → E10. Aujourd'hui le contrôleur peut soumettre une version puis la valider lui-même ; rien ne compare soumetteur et valideur. (src/features/capex/actions.ts:submitVersionAction, reviewVersionAction) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Séparation des tâches : la personne qui a soumis une version ne peut pas la valider ; refus côté serveur et contrôle en base (valideur ≠ soumetteur).",
+      "alternatives": [
+        "Autovalidation permise au-delà d'un délai sans autre valideur, avec motif et alerte au DAF groupe.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "arche:WF-03",
+      "ref": "WF-03",
+      "outil": "arche",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Qui décide chaque gate (G1, G2, K3, G3), et le concepteur de circuits peut-il le changer ?",
+      "contexte": "Dossier vivant → circuit d'avis → décision de gate. Le concepteur de circuits (admin ou DIG) peut confier l'étape décisionnaire à n'importe quel rôle (sponsor, chef de projet…) ; le CDC (G1 COPIL / DIG, G2 CEO) n'est pas garanti et la règle « décider une gate = DIG ou CEO » n'est appelée nulle part. (src/domain/designer.ts ; src/domain/capex.ts:canDo 'decide_gate') — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Le décideur de chaque gate est fixé par le CDC et contrôlé au serveur et à l'enregistrement d'un circuit : G1 et K3 = DIG groupe (au nom du COPIL), G2 = CEO, G3 = DIG groupe ; le concepteur ne règle que les avis et visas avant la décision.",
+      "alternatives": [
+        "Décideur réglable dans le concepteur, mais seulement parmi DIG groupe et CEO.",
+        "Décideur par seuil de montant (G2 au CEO au-delà d'un montant à fixer, sinon DIG groupe).",
+        "Garder le fonctionnement actuel : le concepteur choisit librement."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "arche:WF-04",
+      "ref": "WF-04",
+      "outil": "arche",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Critères de sécurité et de gouvernance d'une gate : le décideur peut-il les forcer seul ?",
+      "contexte": "Évaluation des critères de gate. Aujourd'hui le décideur peut forcer avec un motif les avis d'experts requis, HS2 HazID, HS3 HazOp / AMDEC, le permis ICPE et les offres fermes Keystone ; le forçage est journalisé, sans contre-visa. (src/domain/lifecycle.ts:CRITERIA, evaluateGate) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Les critères de sécurité (HS2, HS3, permis ICPE) ne se forcent qu'avec le contre-visa du HSE groupe ; les autres critères (avis d'experts, offres fermes) restent forçables par le décideur avec un motif.",
+      "alternatives": [
+        "Critères de sécurité jamais forçables (bloquants stricts).",
+        "Tout forçage demande un contre-visa de la DIG groupe.",
+        "Garder le fonctionnement actuel : forçage par le décideur seul, motivé."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
     }
   ]
 }

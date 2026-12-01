@@ -1,6 +1,6 @@
 {
   "outil": "crucible",
-  "updated": "2026-11-27",
+  "updated": "2026-12-01",
   "origine": {
     "depot": "Yhumiii27/Crucible",
     "fichier": "scripts/questionnaire/questions.json",
@@ -18,7 +18,8 @@
     "integrations": "Liens avec les autres outils",
     "technique": "Technique",
     "extra": "Ajouts au-delà de la demande",
-    "data": "Données à fournir"
+    "data": "Données à fournir",
+    "workflows": "Workflows de création (audit du 1er décembre 2026)"
   },
   "decide": [
     "L’application s’appelle Crucible (dépôt Yhumiii27/Crucible) et suit la démarche d’Arche : cadrage, socle repris de Keystone, livraisons fusionnées une fois la CI verte.",
@@ -2024,6 +2025,75 @@
         "Prolonger le pilote à 8 semaines avant tout bilan"
       ],
       "bloque": "Pilote",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "crucible:WF-01",
+      "ref": "WF-01",
+      "outil": "crucible",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "La check-list sécurité avant essai est-elle obligatoire pour toutes les installations ?",
+      "contexte": "Réservation → début d'essai. La check-list n'est exigée que si l'installation a un gabarit « avant essai » actif (aucun en démo) ; un démarrage par un appareil (banc, badge) en est dispensé. (src/features/resources/actions.ts:startBookingAction) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Chaque installation doit avoir une check-list sécurité active pour que ses essais démarrent ; un démarrage par appareil reste admis mais est signalé si la check-list n'a pas été remplie dans l'heure.",
+      "alternatives": [
+        "Obligatoire seulement pour les installations désignées par le responsable sécurité (pyrotechnie, matières dangereuses).",
+        "Garder le fonctionnement actuel : facultative, dispense des appareils."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "crucible:WF-02",
+      "ref": "WF-02",
+      "outil": "crucible",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Règle d'exclusion : celui qui la propose peut-il la valider ?",
+      "contexte": "Règles d'exclusion (sécurité). Le responsable sécurité peut proposer puis valider lui-même la même règle. (src/features/resources/actions.ts:proposeRuleAction, validateRuleAction) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Quatre yeux : une règle est validée par un responsable sécurité autre que celui qui l'a proposée.",
+      "alternatives": [
+        "Autovalidation permise s'il n'y a qu'un responsable sécurité, avec information du directeur R&D.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "crucible:WF-03",
+      "ref": "WF-03",
+      "outil": "crucible",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Substitution d'un moyen : qui valide, et qui juge qu'il y a une matière dangereuse ?",
+      "contexte": "Substitution d'un moyen pour un type d'essai. Le proposeur peut se valider lui-même comme responsable de l'installation hôte, et c'est lui qui coche « matière dangereuse » : décochée, l'avis du responsable sécurité n'est pas demandé. (src/features/planning/actions.ts:proposeSubstitutionAction, validateSubstitutionAction) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Le valideur de l'installation hôte est une autre personne que le proposeur ; la présence de matière dangereuse se déduit du type d'essai (catalogue) et ne se décoche pas ; l'avis sécurité est alors toujours requis.",
+      "alternatives": [
+        "Valideur distinct, mais la case « matière dangereuse » reste au proposeur.",
+        "Avis du responsable sécurité requis pour toute substitution.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "crucible:WF-04",
+      "ref": "WF-04",
+      "outil": "crucible",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Arbitrage d'un conflit : quel coordinateur peut décider ?",
+      "contexte": "Conflit → décision. Un coordinateur d'une installation peut arbitrer un conflit qui porte sur une autre installation (aucun contrôle de portée, contrairement aux scénarios de reprise). (src/domain/conflicts.ts:canDecide ; src/features/planning/actions.ts:decideConflictAction) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Seuls un coordinateur de l'installation concernée ou le directeur R&D décident un conflit ; un conflit entre deux installations demande l'un de leurs coordinateurs ou le directeur R&D.",
+      "alternatives": [
+        "Conflit entre installations : directeur R&D seulement.",
+        "Garder le fonctionnement actuel : tout coordinateur."
+      ],
+      "bloque": "",
       "statut": "ouverte",
       "reponse": null
     }

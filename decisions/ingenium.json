@@ -13,7 +13,8 @@
     "personnes": "Utilisateurs, rôles et pilote",
     "interface": "Menus et écrans",
     "transition": "Transition depuis Keystone",
-    "data": "Données à fournir"
+    "data": "Données à fournir",
+    "workflows": "Workflows de création (audit du 1er décembre 2026)"
   },
   "decide": [
     "27 novembre 2026 — l'outil s'appelle Ingenium (ING-01) ; dépôt Yhumiii27/ingenium créé par le propriétaire (ING-02) ; inscrit au registre de Norma 3.1.0.",
@@ -1396,6 +1397,143 @@
         "Rattachement au premier équipement du projet (position 0)."
       ],
       "bloque": "R-185",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:WF-01",
+      "ref": "WF-01",
+      "outil": "ingenium",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Un livrable peut-il être déclaré diffusé sans que Codex ait approuvé la révision ?",
+      "contexte": "Livrable de discipline : gel, proposition, diffusion. « Enregistrer la diffusion décidée dans Codex » ne lit pas Codex : un lead ou un gestionnaire documentaire peut déclarer diffusé un document jamais approuvé ; l'écart n'est qu'affiché. (src/features/register/actions.ts ; src/domain/codex.ts) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "La diffusion est refusée tant que la révision n'est pas en vigueur dans Codex (lu au moment de l'action).",
+      "alternatives": [
+        "Diffusion permise avec motif, écart signalé en tâche au responsable documentaire.",
+        "Garder le fonctionnement actuel : déclaration libre."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:WF-02",
+      "ref": "WF-02",
+      "outil": "ingenium",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Un contrôle de cohérence bloquant doit-il arrêter le livrable de la discipline ?",
+      "contexte": "Registre d'ingénierie. Un contrôle de cohérence bloquant ouvert dans la discipline ne bloque ni le gel, ni la proposition, ni la diffusion d'un livrable : il ne bloque que la génération des listes. (src/domain/register.ts:outputStateOf ; src/features/register/actions.ts:deliverableStepAction) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Un contrôle bloquant ouvert qui concerne le livrable empêche sa proposition et sa diffusion (le gel reste permis).",
+      "alternatives": [
+        "Bloque aussi le gel.",
+        "Diffusion permise avec motif du responsable ingénierie.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:WF-03",
+      "ref": "WF-03",
+      "outil": "ingenium",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Qui peut proposer et diffuser les livrables d'un projet ?",
+      "contexte": "Registre d'ingénierie. Le rôle « responsable ingénierie » est global (Clavis) : il propose et diffuse sur tout projet visible, sans être le responsable ingénierie de l'équipe du projet publiée par Keystone. (src/domain/register.ts:mayTake, isLeadActivity) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Proposer et diffuser sont réservés au responsable ingénierie nommé dans l'équipe du projet (et à son suppléant) ; les autres responsables ingénierie lisent.",
+      "alternatives": [
+        "Tout responsable ingénierie de la discipline du livrable.",
+        "Garder le fonctionnement actuel : tout responsable ingénierie."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:WF-04",
+      "ref": "WF-04",
+      "outil": "ingenium",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Une feuille de P&ID sans repère de notre périmètre peut-elle être diffusée pour construction ?",
+      "contexte": "Validation d'une feuille de P&ID. La couverture des repères n'est exigée que si la feuille en a au moins un dans notre périmètre ; sinon la feuille passe sans contrôle. (src/domain/pid.ts) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Une feuille sans repère de notre périmètre demande une confirmation motivée du responsable procédé (« hors périmètre ») avant sa diffusion.",
+      "alternatives": [
+        "Refus de diffuser une feuille sans repère.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:WF-05",
+      "ref": "WF-05",
+      "outil": "ingenium",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Quand Codex est indisponible, peut-on revoir et diffuser un P&ID ou un livrable ?",
+      "contexte": "Validation des P&ID (et diffusion des livrables). Codex éteint ou illisible : la révision du registre est prise à la place, l'écart avec Codex n'est plus vérifié et la revue comme la diffusion passent. (src/domain/pid.ts:latestSheetRevision ; src/server/integrations/codex/documents.ts) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Codex illisible = diffusion suspendue (« source indisponible ») ; la revue interne reste permise.",
+      "alternatives": [
+        "Diffusion permise, marquée « à vérifier » et contrôlée au retour de Codex.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:WF-06",
+      "ref": "WF-06",
+      "outil": "ingenium",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Comment l'ingénierie demande-t-elle la modification d'un article (ECR) à Vigie ?",
+      "contexte": "Article : demande de modification. Ingenium envoie l'ECR à la fonction de Vigie faite pour les documents de Codex, avec la référence d'article à la place du document ; Vigie n'admet pas Ingenium comme appelant et la différence article / document n'est pas tranchée. (Ingenium src/server/integrations/vigie/ecr.ts ; Vigie drizzle/0029_convergence_m02_ecr_eco.sql) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Vigie ouvre une fonction propre aux articles (ECR « article », appelant Ingenium) ; une demande de Vigie et un lien de Matrix sont rédigés après votre accord.",
+      "alternatives": [
+        "Même fonction que Codex, élargie à un type « article ».",
+        "ECR d'article saisi directement dans Vigie, Ingenium ne fait qu'un lien."
+      ],
+      "bloque": "DI-V1",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:WF-07",
+      "ref": "WF-07",
+      "outil": "ingenium",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Une nomenclature peut-elle être diffusée avec des articles non validés ?",
+      "contexte": "Nomenclature d'ingénierie par équipement. La diffusion ne vérifie que « non vide » ; seuls les articles obsolètes sont refusés à l'ajout. Une nomenclature diffusée vers Keystone (achats) peut contenir des articles non validés ou périmés. (src/features/bom/actions.ts:addBomLineAction, releaseBomAction) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Diffusion refusée tant qu'un article de la nomenclature n'est pas validé ou est périmé.",
+      "alternatives": [
+        "Diffusion permise, articles non validés marqués « ne pas commander » pour les achats.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:WF-08",
+      "ref": "WF-08",
+      "outil": "ingenium",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Peut-on signer la déclaration UE et marquer CE avec des exigences encore « à faire » ?",
+      "contexte": "Dossier technique CE par équipement. La déclaration UE et le marquage peuvent être enregistrés alors que des exigences de l'annexe III ou des rubriques de l'annexe IV sont « à faire » : l'état de préparation n'est qu'un indicateur. (src/features/ce/actions.ts ; src/domain/ce.ts:ceReadiness) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Déclaration UE et marquage refusés tant qu'une exigence applicable ou une rubrique du dossier n'est pas traitée (faite ou « sans objet » motivé).",
+      "alternatives": [
+        "Permis avec motif et visa du responsable HSE groupe.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
       "statut": "ouverte",
       "reponse": null
     }

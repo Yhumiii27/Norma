@@ -1,6 +1,6 @@
 {
   "outil": "clavis",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "origine": {
     "depot": "Yhumiii27/Clavis",
     "fichier": "docs/PROPOSITION-DROITS.md, docs/DEMANDES-MATRIX.md",
@@ -9,7 +9,8 @@
   },
   "groupes": {
     "droits": "Droits et comptes (PROPOSITION-DROITS.md)",
-    "matrix": "Demandes à Matrix"
+    "matrix": "Demandes à Matrix",
+    "workflows": "Workflows de création (audit du 1er décembre 2026)"
   },
   "decide": [],
   "questions": [
@@ -296,6 +297,23 @@
         "date": "2026-11-27",
         "source": "page Suivi Atrium"
       }
+    },
+    {
+      "id": "clavis:WF-01",
+      "ref": "WF-01",
+      "outil": "clavis",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Un changement ou une application de profil peut-il créer des rôles incompatibles ?",
+      "contexte": "Arrivée d'une personne et profils types. Le contrôle des rôles incompatibles (motif exigé) s'applique à l'ajout d'un droit, à la copie, aux changements en masse et aux demandes, mais pas au changement de profil d'une personne ni à l'application d'un profil à ses titulaires. (src/features/people/actions.ts:setProfileAction ; src/features/rights/actions.ts:applyProfileToPeopleAction) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Même règle partout : un changement ou une application de profil qui créerait une paire incompatible est refusé tant qu'un motif n'est pas donné, personne par personne ; et un profil qui contient lui-même une paire incompatible ne peut pas être enregistré.",
+      "alternatives": [
+        "Refus strict, sans motif possible, quand la paire vient d'un profil.",
+        "Profil appliqué, paires signalées dans « Écarts » pour revue par l'administrateur."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
     }
   ]
 }

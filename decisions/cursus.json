@@ -3,7 +3,8 @@
   "updated": "2026-12-01",
   "groupes": {
     "session": "Questions des sessions",
-    "data": "Données à fournir"
+    "data": "Données à fournir",
+    "workflows": "Workflows de création (audit du 1er décembre 2026)"
   },
   "decide": [],
   "questions": [
@@ -118,6 +119,40 @@
         "Garder le stockage local pendant la bêta ; reprise plus tard."
       ],
       "bloque": "CU-192, CU-037",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "cursus:WF-01",
+      "ref": "WF-01",
+      "outil": "cursus",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Habilitation : qui signe le titre, et ce signataire doit-il être une personne désignée ?",
+      "contexte": "Délivrance d'une habilitation. Le signataire du titre est un texte libre, comparé ni au signataire prévu par l'habilitation ni à l'annuaire ; seul l'auteur réel de la saisie est tracé. (server/src/actions/conformite.ts:delivrerHab) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Le signataire est choisi parmi les personnes de l'annuaire ; il doit être le signataire prévu pour cette habilitation (ou son suppléant désigné), sinon la délivrance est refusée.",
+      "alternatives": [
+        "Personne de l'annuaire, sans contrôle du signataire prévu.",
+        "Garder le fonctionnement actuel : texte libre."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "cursus:WF-02",
+      "ref": "WF-02",
+      "outil": "cursus",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Note de frais : le valideur manager peut-il aussi faire le contrôle comptable ?",
+      "contexte": "Note de frais : validation manager puis contrôle. Un membre du service RH qui a validé une note comme manager peut aussi la contrôler ; seul l'auteur de la note est exclu. (server/src/actions/frais.ts:noteAControler, noteControler) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Trois personnes distinctes : l'auteur, le manager valideur et le contrôleur ; le contrôle est refusé à celui qui a validé.",
+      "alternatives": [
+        "Cumul permis sous un montant à fixer.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
       "statut": "ouverte",
       "reponse": null
     }
