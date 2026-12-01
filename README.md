@@ -7,6 +7,7 @@ Modulus, Vector, Ingenium) vit ici, une seule fois :
 | --- | --- |
 | `REGLES.md` | règles communes (langues, dépôts, PostgreSQL commun, échanges entre outils, Clavis, charte, dépendances, exploitation, ce que Claude fait seul) |
 | `charte/` | charte graphique Nocturne : CSS, composants React de base, police Inter, **coque commune** (`COQUE.md`, `coque.css`), conventions d'écran |
+| `demo/` | démonstration commune de la suite (Orvane Industries, entièrement fictive) : référentiel unique `orvane.json` et `README.md` (principes, ordre de chargement par les flux) ; proposition du 1er décembre 2026, à valider (DEMO-1), distribué aux outils |
 | `contrats/` | contrats communs entre outils (`taches-v1.md` : tâches et approbations de toute la suite, Norma 2.4) |
 | `registre/outils.json` | outils, schémas, rôles PostgreSQL, ports, connexion par Clavis |
 | `dependances.json` | versions minimales, bibliothèques autorisées, interdites, dérogations |

@@ -1,6 +1,6 @@
 {
   "outil": "norma",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "nom": "Suite et socle (Norma)",
   "origine": {
     "depot": "Yhumiii27/Norma",
@@ -15,7 +15,8 @@
     "regles": "Règles et périmètre",
     "phases": "Phases et pilote",
     "suite": "Suite : déploiement et exploitation",
-    "socle": "Socle Norma"
+    "socle": "Socle Norma",
+    "demo": "Démonstration commune (Orvane Industries)"
   },
   "decide": [
     "27 novembre 2026 : toutes les questions sont décidées — TA-11, TA-15, TA-16 par le propriétaire (tronc commun Accueil · Mes tâches · Mes approbations, tâches de toute la suite partout), TA-1 à TA-10, TA-12 à TA-14 : réponse proposée confirmée. Construit dans Norma 2.4.0.",
@@ -486,6 +487,148 @@
         "date": "2026-11-27",
         "source": "décision du 27 nov. 2026"
       }
+    },
+    {
+      "id": "norma:DEMO-1",
+      "ref": "DEMO-1",
+      "outil": "norma",
+      "groupe": "demo",
+      "nature": "question",
+      "titre": "Valider le référentiel de démonstration commun",
+      "contexte": "Référentiel proposé dans demo/orvane.json et demo/README.md (décision du propriétaire du 1er déc. 2026 : démonstration fictive cohérente, taille moyenne, construite par les vrais flux). 45 personnes, 12 clients, 8 projets Keystone dont 1 confidentiel, 7 CAPEX à tous les stades, 11 affaires, 5 demandes d'expédition, 6 événements et 7 études de sécurité, essais au laboratoire 67 et au PDE.",
+      "proposition": "Valider tel quel ; chaque outil réécrit son jeu de démonstration d'après demo/orvane.json (une PR par dépôt).",
+      "alternatives": [
+        "Valider avec des changements (préciser en note)."
+      ],
+      "bloque": "NO-013 (démonstration commune)",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "norma:DEMO-2",
+      "ref": "DEMO-2",
+      "outil": "norma",
+      "groupe": "demo",
+      "nature": "question",
+      "titre": "Rôles d'Arche et de Crucible absents du catalogue de Clavis",
+      "contexte": "Le catalogue de Clavis (ROLE_CATALOGUE) ne contient pas ceo, dir_ig, group_cfo, group_hse, zone_director, sponsor, co_dig (Arche) ni partner (Crucible), et clavis.pub_acces ne publie qu'un rôle : avec ARCHE_ACCESS_FROM_CLAVIS=on, personne ne peut tenir ces rôles, dont les décideurs des gates.",
+      "proposition": "Compléter le catalogue de Clavis avec ces rôles et publier la liste des rôles (DM-1) avant la démonstration.",
+      "alternatives": [
+        "Démonstration avec les droits tenus dans Arche et Crucible (accès par Clavis éteint dans ces deux outils)."
+      ],
+      "bloque": "NO-013 (démonstration commune)",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "norma:DEMO-3",
+      "ref": "DEMO-3",
+      "outil": "norma",
+      "groupe": "demo",
+      "nature": "question",
+      "titre": "SMC : filiale du groupe, plus « Filiale partenaire »",
+      "contexte": "SMC est une filiale du groupe dans Arche (CAPEX, sponsor) et une entité partenaire extérieure dans Crucible. Le référentiel en fait le centre d'essais du groupe, « Sud Méditerranée Caractérisation », dans une zone EUR à créer dans Matrix ; le partenaire du laboratoire 67 devient une entreprise extérieure fictive (Néréis Composites).",
+      "proposition": "Comme proposé : SMC « Sud Méditerranée Caractérisation », zone EUR, partenaire Néréis Composites.",
+      "alternatives": [
+        "Garder le nom « Filiale partenaire » pour SMC (filiale du groupe), partenaire extérieur à part."
+      ],
+      "bloque": "NO-013 (démonstration commune)",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "norma:DEMO-4",
+      "ref": "DEMO-4",
+      "outil": "norma",
+      "groupe": "demo",
+      "nature": "question",
+      "titre": "Renommer la filiale SAI",
+      "contexte": "« Sahel Agro Industries » (activité agricole) ne cadre pas avec les unités de fabrication et de stockage qu'elle achète au groupe. Le code SAI ne change pas.",
+      "proposition": "« Sahel Applications Industrielles ».",
+      "alternatives": [
+        "Garder « Sahel Agro Industries »."
+      ],
+      "bloque": "NO-013 (démonstration commune)",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "norma:DEMO-5",
+      "ref": "DEMO-5",
+      "outil": "norma",
+      "groupe": "demo",
+      "nature": "question",
+      "titre": "Un seul catalogue de machines pour la démonstration",
+      "contexte": "Keystone (EMP-40T, MEMU-16, SPUR-2X : portique, unité de purification) et Modulus (EMP-200, EMP-400, MEMU-50, MEMU-80, SPUR-30) ont deux catalogues différents pour les mêmes types.",
+      "proposition": "Le catalogue de Modulus fait foi ; le catalogue de Keystone prend les mêmes codes dans la démonstration.",
+      "alternatives": [],
+      "bloque": "NO-013 (démonstration commune)",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "norma:DEMO-6",
+      "ref": "DEMO-6",
+      "outil": "norma",
+      "groupe": "demo",
+      "nature": "question",
+      "titre": "Ingenium démarre « basculé »",
+      "contexte": "Après la remise à zéro, Keystone n'a plus de données d'ingénierie à reprendre ; les vues de reprise (keystone.pub_reprise_*) ne servent pas à la démonstration.",
+      "proposition": "Ingenium crée lui-même registre, P&ID, articles, nomenclatures et plans ; aucune reprise depuis Keystone dans la démonstration.",
+      "alternatives": [
+        "Semer l'ingénierie dans Keystone puis montrer la bascule vers Ingenium."
+      ],
+      "bloque": "NO-013 (démonstration commune)",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "norma:DEMO-7",
+      "ref": "DEMO-7",
+      "outil": "norma",
+      "groupe": "demo",
+      "nature": "question",
+      "titre": "Organigramme et site de Marseille dans Matrix",
+      "contexte": "La décision ne réécrit que zones, filiales et sites ; le référentiel renseigne aussi les responsables des départements et ajoute trois unités (CHA-ATELIER, ACH-LOG, RDI-ESSAIS). Le site marseille n'a plus d'usage.",
+      "proposition": "Renseigner les responsables, ajouter les trois unités ; garder marseille inactif (un code publié ne se retire pas).",
+      "alternatives": [
+        "Ne pas toucher à l'organigramme ; personnes rattachées aux seuls départements."
+      ],
+      "bloque": "NO-013 (démonstration commune)",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "norma:DEMO-8",
+      "ref": "DEMO-8",
+      "outil": "norma",
+      "groupe": "demo",
+      "nature": "question",
+      "titre": "Nouveaux matricules de démonstration",
+      "contexte": "Les matricules de démonstration diffèrent d'un outil à l'autre (EMP-0025…EMP-0081 de Cursus, EMP-9001… de Vigie, EP0412… de Crucible).",
+      "proposition": "Nouveaux matricules EMP-1001 à EMP-1045, sans recouvrement avec les anciens : une donnée d'avant la remise à zéro se repère.",
+      "alternatives": [
+        "Reprendre les matricules du référentiel commun de Cursus pour les personnes déjà connues."
+      ],
+      "bloque": "NO-013 (démonstration commune)",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "norma:DEMO-9",
+      "ref": "DEMO-9",
+      "outil": "norma",
+      "groupe": "demo",
+      "nature": "question",
+      "titre": "Date des objets créés par un flux d'écriture",
+      "contexte": "Une API ou une fonction pub_ crée l'objet au jour du chargement (commande de pièces, réservation DK-3, demande d'expédition, dépôts Codex, ECR, avancement de NC).",
+      "proposition": "Accepter qu'ils soient datés du jour du chargement ; les objets du passé sont posés par le chargeur de leur outil avec leur date relative.",
+      "alternatives": [
+        "Ajouter aux API une date d'effet réservée à la démonstration."
+      ],
+      "bloque": "NO-013 (démonstration commune)",
+      "statut": "ouverte",
+      "reponse": null
     }
   ]
 }
