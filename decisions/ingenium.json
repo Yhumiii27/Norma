@@ -1,6 +1,6 @@
 {
   "outil": "ingenium",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "origine": {
     "depot": "Yhumiii27/ingenium",
     "fichier": "cadrage ingenierie/QUESTIONS.json",
@@ -1104,6 +1104,265 @@
         "Retiré de la publication pub_plans."
       ],
       "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-48",
+      "ref": "ING-48",
+      "outil": "ingenium",
+      "groupe": "transition",
+      "nature": "question",
+      "titre": "Démonstration : articles et nomenclatures basculés",
+      "contexte": "Comme ING-32, ING-41, ING-46. Livraison 3 (docs/DELIVERY-3.md § 5).",
+      "proposition": "Oui : le jeu de démonstration applique la reprise simulée des articles puis des nomenclatures (essai à blanc, puis appliquée) ; une base de production démarre tenue dans Keystone.",
+      "alternatives": [
+        "Non : l'administrateur bascule depuis « Activité et intégrations »."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-49",
+      "ref": "ING-49",
+      "outil": "ingenium",
+      "groupe": "perimetre",
+      "nature": "question",
+      "titre": "Révision publiée dans pub_nomenclatures",
+      "contexte": "Livraison 3 (docs/DELIVERY-3.md § 5).",
+      "proposition": "La révision en cours de chaque équipement (sinon la dernière diffusée), comme Keystone qui publie sa nomenclature vivante ; la colonne revision dit laquelle.",
+      "alternatives": [
+        "Seulement la dernière révision diffusée (les achats ne voient qu'une nomenclature figée)."
+      ],
+      "bloque": "DI-K4",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-50",
+      "ref": "ING-50",
+      "outil": "ingenium",
+      "groupe": "perimetre",
+      "nature": "question",
+      "titre": "Quantités de la nomenclature",
+      "contexte": "Livraison 3 (docs/DELIVERY-3.md § 5).",
+      "proposition": "Saisies par unité de l'équipement ; pub_nomenclatures publie la quantité pour le projet (× quantité de l'équipement publiée par Keystone), comme la quantity de Keystone.",
+      "alternatives": [
+        "Saisies pour le projet entier."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-51",
+      "ref": "ING-51",
+      "outil": "ingenium",
+      "groupe": "perimetre",
+      "nature": "question",
+      "titre": "Modifier un article validé",
+      "contexte": "Livraison 3 (docs/DELIVERY-3.md § 5).",
+      "proposition": "Par une nouvelle révision seulement : l'article repasse « non validé » jusqu'à la validation du responsable ingénierie ; sa structure aussi n'est modifiable qu'à l'état « non validé ».",
+      "alternatives": [
+        "Données techniques modifiables à tout moment, la validation restant acquise."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-52",
+      "ref": "ING-52",
+      "outil": "ingenium",
+      "groupe": "perimetre",
+      "nature": "question",
+      "titre": "Périmé / obsolète sans lecture de Vigie",
+      "contexte": "Livraison 3 (docs/DELIVERY-3.md § 5).",
+      "proposition": "Le responsable ingénierie saisit le numéro de l'ECO libéré dans Vigie (format contrôlé) tant que l'effectivité des ECO (vigie.pub_eco_effectivite) n'est pas lue ; ensuite l'état viendra de Vigie.",
+      "alternatives": [
+        "Attendre la lecture de Vigie : rien ne périme ni ne rend obsolète un article dans Ingenium."
+      ],
+      "bloque": "DI-V1",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-53",
+      "ref": "ING-53",
+      "outil": "ingenium",
+      "groupe": "perimetre",
+      "nature": "question",
+      "titre": "Lien d'une ligne de nomenclature vendue à un équipement",
+      "contexte": "Livraison 3 (docs/DELIVERY-3.md § 5).",
+      "proposition": "Par le code catalogue Modulus de l'équipement publié par Keystone (code_catalogue = machine de la ligne vendue) ; plusieurs équipements de la même machine prennent les lignes vendues dans leur ordre.",
+      "alternatives": [
+        "Rattachement manuel d'une ligne vendue à un équipement."
+      ],
+      "bloque": "DI-K3, DI-O1",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-60",
+      "ref": "ING-60",
+      "outil": "ingenium",
+      "groupe": "interface",
+      "nature": "question",
+      "titre": "Échéance d'une interface dans Mes tâches",
+      "contexte": "Livraison 4 (docs/DELIVERY-4.md § 5).",
+      "proposition": "Une interface non reçue devient une tâche de son responsable (à défaut des ingénieurs du côté, du responsable ingénierie pour le côté « site ») 14 jours avant sa date de besoin ; en retard = priorité haute.",
+      "alternatives": [
+        "7 jours.",
+        "30 jours.",
+        "Seulement en retard."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-61",
+      "ref": "ING-61",
+      "outil": "ingenium",
+      "groupe": "interface",
+      "nature": "question",
+      "titre": "Dossier CE pas prêt avant la mise sur le marché",
+      "contexte": "Livraison 4 (docs/DELIVERY-4.md § 5).",
+      "proposition": "Une approbation des responsables ingénierie de l'équipe 90 jours avant la mise sur le marché prévue de la machine, tant que le dossier n'est pas prêt.",
+      "alternatives": [
+        "60 jours.",
+        "Aucune tâche (lecture de l’écran seulement)."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-62",
+      "ref": "ING-62",
+      "outil": "ingenium",
+      "groupe": "transition",
+      "nature": "question",
+      "titre": "Date de bascule du dossier CE",
+      "contexte": "Lecture d’ING-11. Livraison 4 (docs/DELIVERY-4.md § 5).",
+      "proposition": "En production, « Basculer les dossiers CE » est refusé avant le 21 janvier 2027 (le dossier reste dans Keystone jusqu'à l'application du règlement Machines) ; l'essai à blanc reste possible.",
+      "alternatives": [
+        "Bascule permise dès que le dossier d'Ingenium est jugé prêt par le responsable ingénierie."
+      ],
+      "bloque": "phase 2 CE",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-63",
+      "ref": "ING-63",
+      "outil": "ingenium",
+      "groupe": "transition",
+      "nature": "question",
+      "titre": "Démonstration : pack, interfaces et dossiers CE basculés",
+      "contexte": "Comme ING-32, ING-41, ING-46. Livraison 4 (docs/DELIVERY-4.md § 5).",
+      "proposition": "Oui : le jeu de démonstration applique les trois reprises simulées ; une base de production démarre avec ces objets tenus dans Keystone.",
+      "alternatives": [
+        "Non : l'administrateur bascule depuis « Activité et intégrations »."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-64",
+      "ref": "ING-64",
+      "outil": "ingenium",
+      "groupe": "perimetre",
+      "nature": "question",
+      "titre": "Pièces du pack",
+      "contexte": "Livraison 4 (docs/DELIVERY-4.md § 5).",
+      "proposition": "Les livrables du registre d'ingénierie dont le type Codex (préfixe du numéro) relève d'une famille ; validée = diffusée dans le registre. Écart avec Keystone, qui comptait tout l'index Codex du projet.",
+      "alternatives": [
+        "Tout l'index Codex du projet (lecture de codex.pub_documents par type) ; validée = en vigueur dans Codex."
+      ],
+      "bloque": "DI-A1",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-65",
+      "ref": "ING-65",
+      "outil": "ingenium",
+      "groupe": "perimetre",
+      "nature": "question",
+      "titre": "Pack d'un projet confidentiel",
+      "contexte": "Livraison 4 (docs/DELIVERY-4.md § 5).",
+      "proposition": "Jamais publié dans ingenium.pub_pack_ingenierie (ING-29), comme toutes les publications d'Ingenium.",
+      "alternatives": [
+        "Publié pour Arche (le pack ne nomme rien de confidentiel)."
+      ],
+      "bloque": "DI-A1",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-66",
+      "ref": "ING-66",
+      "outil": "ingenium",
+      "groupe": "transition",
+      "nature": "question",
+      "titre": "Publication ingenium.pub_dossiers_ce",
+      "contexte": "Ajout : Keystone a besoin de l’état « dossier complet » pour la mise en service si le dossier CE sort. Livraison 4 (docs/DELIVERY-4.md § 5).",
+      "proposition": "Oui : une requête de référence (comptes par dossier, déclaration, marquage), demandée à Matrix avec DI-M3 ; Keystone la lit (DI-K4).",
+      "alternatives": [
+        "Pas de publication : le dossier CE reste dans Keystone (alternative 1 d'ING-11)."
+      ],
+      "bloque": "phase 2 CE",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-67",
+      "ref": "ING-67",
+      "outil": "ingenium",
+      "groupe": "personnes",
+      "nature": "question",
+      "titre": "Qui écrit une interface",
+      "contexte": "Livraison 4 (docs/DELIVERY-4.md § 5).",
+      "proposition": "Les ingénieurs de la discipline du côté (sur l'équipe du projet) et le responsable ingénierie ; côté « site » : le responsable ingénierie ; réouverture et annulation : le responsable ingénierie, avec motif ; le chef de projet lit.",
+      "alternatives": [
+        "Aussi le chef de projet (rôle lecteur) pour « Marquer reçue »."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-68",
+      "ref": "ING-68",
+      "outil": "ingenium",
+      "groupe": "personnes",
+      "nature": "question",
+      "titre": "Revues de conception : constats et clôture",
+      "contexte": "Livraison 4 (docs/DELIVERY-4.md § 5).",
+      "proposition": "Un constat est clos par son responsable ou le responsable ingénierie (annulé : le responsable ingénierie seul) ; une revue se clôt une fois tenue, avec une conclusion, sans constat majeur ouvert.",
+      "alternatives": [
+        "Clôture permise avec des constats majeurs ouverts (reportés en tâches)."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "ingenium:ING-69",
+      "ref": "ING-69",
+      "outil": "ingenium",
+      "groupe": "transition",
+      "nature": "question",
+      "titre": "Type de machine d'un équipement",
+      "contexte": "Livraison 4 (docs/DELIVERY-4.md § 5).",
+      "proposition": "Repris de Keystone puis tenu par le responsable ingénierie dans Ingenium (« Pack ingénierie ») tant que Keystone ne publie pas pub_equipements_projet (DI-K3) ; ensuite lu dans Keystone.",
+      "alternatives": [
+        "Lu dans la configuration vendue de Modulus (DI-O1)."
+      ],
+      "bloque": "DI-K3",
       "statut": "ouverte",
       "reponse": null
     }

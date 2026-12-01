@@ -1,7 +1,7 @@
 {
   "outil": "norma",
   "generated": "2026-11-24",
-  "updated": "2026-11-27",
+  "updated": "2026-12-01",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/Norma",
@@ -63,6 +63,10 @@
     {
       "date": "2026-11-27",
       "text": "Suivi mis à jour après les fusions de l’après-midi (Keystone, Matrix, Clavis, Ingenium, Codex, Cursus, Vigie) ; questions ajoutées : ingenium:ING-29 à ING-35 et ING-29-bis, keystone:CF-1 à CF-3, codex:D-33-a et D-33-b ; matrix:REN-1 close (doublon de R-1)."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Suivi mis à jour après les travaux du 1er décembre 2026 (Ingenium, Modulus, Vector, Keystone, Matrix, Codex, Cursus, Arche) ; questions ajoutées : ingenium:ING-48 à ING-53 et ING-60 à ING-69, modulus:DMO-1-a à DMO-1-d, vector:DV-1-a à DV-1-c, cursus:CU-192-Q1 ; NO-012 (transport des e-mails, rappel)."
     }
   ],
   "items": [
@@ -319,6 +323,27 @@
         "state": "fait",
         "delivery": "Norma 3.0.0",
         "note": "27 nov. 2026 : questions reprises des questionnaires d'Arche, Crucible, Modulus, Vector, de l'outil d'ingénierie et de Norma, réponses déjà données reprises ; questions ouvertes des sessions ajoutées."
+      }
+    },
+    {
+      "evidence": [],
+      "id": "NO-012",
+      "title": "Choisir avec la DSI le transport des e-mails de la suite (Graph ou SMTP)",
+      "description": "Clavis (mots de passe provisoires), Arche, Crucible, Vigie, Cursus, Keystone et le résumé quotidien commun n’ont que les transports « aucun » et « fichier » ; le choix entre Microsoft Graph (Mail.Send) et le SMTP interne se fait avec la DSI (MAIL-1).",
+      "category": "socle",
+      "kind": "decision_a_appliquer",
+      "priority": "prochaine_etape",
+      "status": "bloque_systeme_externe",
+      "waiting_on": "Choix de la DSI, à rappeler au propriétaire",
+      "effort": "M",
+      "sources": [
+        "decisions/norma.json, MAIL-1",
+        "reste-a-faire/clavis.json, CL-S04"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": null,
+        "note": "Rappel ouvert au 1er déc. 2026."
       }
     }
   ]

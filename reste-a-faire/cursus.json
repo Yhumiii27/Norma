@@ -1,7 +1,7 @@
 {
   "outil": "cursus",
   "generated": "2026-10-10",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/Cursus",
@@ -89,6 +89,10 @@
     {
       "date": "2026-11-30",
       "text": "CU-N01 fait (Cursus#62, partie 9 : interface entièrement en chaînes sources) ; CU-037 : pièces OPCO versées dans Codex sans personne (Cursus#63, CU-037-Q1) ; CU-192 ajouté (reprise des pièces OPCO locales, « validé » attendu)."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "CU-192 : la reprise des pièces OPCO est refusée tant que le stockage n’est pas « Codex » ; question CU-192-Q1 ajoutée."
     }
   ],
   "items": [
@@ -4661,7 +4665,7 @@
       "kind": "exploitation",
       "priority": "prochaine_etape",
       "status": "bloque_attente_proprietaire",
-      "waiting_on": "« validé » du propriétaire",
+      "waiting_on": "Choix du propriétaire : passer les pièces justificatives en stockage « Codex » (question CU-192-Q1), puis « validé » de la reprise",
       "effort": "S",
       "sources": [
         "PR Cursus#63",
@@ -4670,7 +4674,7 @@
       "progress": {
         "state": "a_faire",
         "delivery": null,
-        "note": ""
+        "note": "La reprise (`npm run pieces:reprise-opco -- --appliquer`) est refusée tant que le stockage des pièces n’est pas « Codex » (docs/ARCHITECTURE.md, lot 16)."
       }
     }
   ]

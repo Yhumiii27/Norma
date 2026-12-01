@@ -1,7 +1,7 @@
 {
   "outil": "modulus",
   "generated": "2026-11-24",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/Modulus",
@@ -47,6 +47,10 @@
     {
       "date": "2026-11-30",
       "text": "MO-C1 et MO-C3 faits (Modulus#9 : CRM D-16, données fictives DATA-0 à DATA-10, D-18 à D-23 ajoutées ; Modulus#10 : Orvane Industries, activité neutralisée) ; ajoutés : MO-C2 (reprise des clients, M-3 et K-4), MO-C4 (segment explosives, D-24), MO-C5 (filiales alignées sur Arche, D-25), MO-C6 (recharge du serveur, « validé » attendu)."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "MO-C7 fait (Modulus#12, #13, #14 : pièces de rechange DMO-1, M-4 et DV-1 envoyées ; branché sur le serveur, commande de test AF-2026-0052 → SR-2026-0075 chez Vector) ; MO-C8 fait (Modulus#15, db:demo-topup) ; MO-C2 en cours (K-4 fait et activé dans Keystone, M-3 publiée ; reste la reprise des clients de Keystone) ; DMO-1-a à DMO-1-d ajoutées."
     }
   ],
   "items": [
@@ -309,17 +313,17 @@
       "category": "beta",
       "kind": "integration",
       "priority": "prochaine_etape",
-      "status": "bloque_attente_proprietaire",
-      "waiting_on": "« validé » du propriétaire pour M-3 (Matrix) et K-4 (Keystone)",
+      "status": "partiel",
+      "waiting_on": "",
       "effort": "M",
       "sources": [
         "docs/DEMANDES.md, M-3 et K-4 (brouillons)",
         "docs/DELIVERY-1.md § 6"
       ],
       "progress": {
-        "state": "a_faire",
-        "delivery": null,
-        "note": ""
+        "state": "en_cours",
+        "delivery": "Modulus#11",
+        "note": "M-3 et K-4 envoyées le 30 nov. 2026 (Modulus#11). K-4 fait par Keystone (Keystone#94, #95) et activé sur le serveur (MODULUS_SOURCE=server) ; publication modulus.pub_clients appliquée par Matrix (M-30, Matrix#114). Reste côté Modulus : la reprise unique et journalisée des clients de Keystone dans le registre (D-22), non construite."
       }
     },
     {
@@ -404,6 +408,55 @@
         "state": "a_faire",
         "delivery": null,
         "note": ""
+      }
+    },
+    {
+      "evidence": [
+        "src/domain/spare-parts.ts",
+        "src/server/integrations/vector/outbox.ts",
+        "migration 0004_spare_parts_and_vector_outbox"
+      ],
+      "id": "MO-C7",
+      "title": "Pièces de rechange vendues par Modulus et demandes d’expédition à Vector (DMO-1)",
+      "description": "Affaire de pièces de rechange (deals.kind, deal_parts), offre figée, commande avec un numéro du chrono, publication modulus.pub_commandes_pieces (sans prix) et file d’envoi vers l’API des demandes de Vector (MODULUS_VECTOR off | simulation | api).",
+      "category": "beta",
+      "kind": "integration",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "M",
+      "sources": [
+        "REQUESTS.md, DMO-1 de Vector",
+        "docs/DELIVERY-1.md § 7",
+        "docs/DECISIONS.md § 4 quater"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Modulus#12, #13, #14",
+        "note": "Fusionné les 30 nov. et 1er déc. 2026 ; M-4 appliquée par Matrix (M-31), DV-1 faite par Vector (Vector#9) ; branché sur le serveur : la commande de test AF-2026-0052 a créé la demande SR-2026-0075 chez Vector. Choix par défaut DMO-1-a à DMO-1-d (question ouverte) ; la réservation du numéro par DK-3 n’est pas construite (le numéro est saisi, DMO-1-a)."
+      }
+    },
+    {
+      "evidence": [
+        "scripts/db-demo-topup.ts",
+        "src/server/db/seed/demo-topup.ts"
+      ],
+      "id": "MO-C8",
+      "title": "Compléter une base de démonstration existante (npm run db:demo-topup)",
+      "description": "Ajoute en une transaction ce que les lots suivants ont ajouté au jeu de démonstration (aujourd’hui l’affaire de pièces AF-2026-0052), sans rien supprimer ni changer ; refusé sur une base de production.",
+      "category": "beta",
+      "kind": "exploitation",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "CLAUDE.md, « Top-up of an existing demo database »"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Modulus#15",
+        "note": "Fusionné le 1er déc. 2026. La recharge complète du serveur (MO-C6) reste à valider."
       }
     }
   ]

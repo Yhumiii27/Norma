@@ -1,7 +1,7 @@
 {
   "outil": "vector",
   "generated": "2026-11-24",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/vector",
@@ -51,6 +51,10 @@
     {
       "date": "2026-11-30",
       "text": "VE-D1 à VE-D3 faits (Vector#5 : réponses du 30 nov. 2026, D-3 pièces de rechange par Modulus et chrono, D-2 / D-9 / T-4 / U-3 construits, DA-1 à DA-8 données fictives ; Vector#6 : Orvane Industries) ; VE-D4 (demandes DK-3, DMO-1, DM-3) et VE-D5 (recharge du serveur) attendent le « validé »."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "VE-D4 fait (DK-3, DMO-1 et DM-3 envoyées et traitées par Keystone, Modulus et Matrix) ; VE-D6 fait (Vector#8, #9 : API des demandes DV-1, branchée sur le serveur, SR-2026-0075) ; VE-D7 ajouté (appel de DK-3 non construit) ; DV-1-a à DV-1-c ajoutées."
     }
   ],
   "items": [
@@ -331,16 +335,16 @@
       "category": "beta",
       "kind": "demande_outil",
       "priority": "prochaine_etape",
-      "status": "bloque_attente_proprietaire",
-      "waiting_on": "« validé » du propriétaire pour porter les demandes dans les REQUESTS.md de Keystone, Modulus et Matrix",
+      "status": "non_commence",
+      "waiting_on": "",
       "effort": "S",
       "sources": [
         "docs/DEMANDES.md (brouillons, 30 nov. 2026)"
       ],
       "progress": {
-        "state": "a_faire",
-        "delivery": null,
-        "note": "Brouillons rédigés avec Vector#5."
+        "state": "fait",
+        "delivery": "Vector#7",
+        "note": "Envoyées le 30 nov. 2026 (Vector#7) et traitées : DK-3 par Keystone (Keystone#95, #96 ; publication pub_numeros_projets appliquée par Matrix, M-31), DMO-1 par Modulus (Modulus#12), DM-3 par Matrix (M-30, Matrix#114, appliquée)."
       }
     },
     {
@@ -361,6 +365,53 @@
         "state": "a_faire",
         "delivery": null,
         "note": ""
+      }
+    },
+    {
+      "evidence": [
+        "src/app/api/v1/shipment-requests/route.ts",
+        "src/domain/api.ts",
+        "src/server/api/shipment-requests.ts"
+      ],
+      "id": "VE-D6",
+      "title": "API des demandes d’expédition pour les autres outils (DV-1 de Modulus)",
+      "description": "POST /api/v1/shipment-requests : Modulus crée une demande de pièce de rechange soumise (numéro du chrono, affaire Modulus, jamais un prix), par jeton et / ou signature, rejouée sans doublon (Idempotency-Key, sourceRef).",
+      "category": "beta",
+      "kind": "integration",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "M",
+      "sources": [
+        "REQUESTS.md, DV-1 de Modulus",
+        "docs/API.md",
+        "docs/DECISIONS.md § 5"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Vector#8, #9",
+        "note": "Fusionné le 1er déc. 2026 ; branché sur le serveur (demande SR-2026-0075 créée par la commande de test AF-2026-0052 de Modulus). Choix par défaut DV-1-a à DV-1-c (question ouverte)."
+      }
+    },
+    {
+      "evidence": [],
+      "id": "VE-D7",
+      "title": "Réserver le numéro du chrono par l’API de Keystone (DK-3)",
+      "description": "Keystone réserve un numéro du chrono sans projet (POST /api/v1/project-numbers, clé par outil PROJECT_NUMBERS_KEYS) ; ni Vector ni Modulus ne l’appellent encore : le numéro d’une pièce de rechange est saisi et contrôlé par sa forme.",
+      "category": "beta",
+      "kind": "integration",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "Choisir l’outil qui réserve (DMO-1-a de Modulus : par défaut saisie par le commercial)",
+      "effort": "S",
+      "sources": [
+        "docs/DEMANDES.md, DK-3",
+        "Keystone docs/delivery-9/notes-k4-dk3.md"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": null,
+        "note": "Côté Keystone fait et activé (Keystone#95) ; côté appelants non construit."
       }
     }
   ]

@@ -1,6 +1,6 @@
 {
   "outil": "cursus",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "groupes": {
     "session": "Questions des sessions",
     "data": "Données à fournir"
@@ -102,6 +102,22 @@
       "contexte": "Pour valoriser les astreintes : taux d'astreinte, majoration du week-end et des jours fériés, codes de rubrique Sage.",
       "aide": "Type d’astreinte ; taux ; majoration week-end ; majoration férié ; code Sage",
       "bloque": "CU-051",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "cursus:CU-192-Q1",
+      "ref": "CU-192-Q1",
+      "outil": "cursus",
+      "groupe": "session",
+      "nature": "question",
+      "titre": "Passer les pièces justificatives de Cursus en stockage « Codex » sur le serveur ?",
+      "contexte": "La reprise des pièces OPCO gardées en local (CU-192) est refusée tant que le stockage n’est pas « Codex ». Le choix « Codex » (Paramètres → Pièces justificatives) est lui-même refusé sans raccordement à Codex, sans clé de chiffrement en production (DPE-2 de Codex) ou sans lecture de codex.pub_types_document.",
+      "proposition": "Oui, dès que Codex est prêt (raccordement, clé, lien de lecture) : passer en « Codex », puis aperçu de la reprise et reprise avec l’accord du propriétaire.",
+      "alternatives": [
+        "Garder le stockage local pendant la bêta ; reprise plus tard."
+      ],
+      "bloque": "CU-192, CU-037",
       "statut": "ouverte",
       "reponse": null
     }

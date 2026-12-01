@@ -1,7 +1,7 @@
 {
   "outil": "ingenium",
   "generated": "2026-11-27",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/ingenium",
@@ -32,6 +32,10 @@
     {
       "date": "2026-11-30",
       "text": "IN-L2 avancé (Ingenium#6 : lot 2b ; Ingenium#8 : lots 2b-bis et 2c sur données fictives) ; IN-R107 et IN-R035 en cours (exports fictifs, PDM simulé ; le réel attend la DSI) ; IN-D1 fait (P-10, Orvane Industries, Ingenium#8, #9) ; IN-D2 fait (ING-29 ter, Ingenium#7) ; ING-36 à ING-47 ajoutées."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "IN-L3 fait (Ingenium#10 : référentiel technique et nomenclature d’ingénierie) ; IN-L4 fait (Ingenium#11 : pack ingénierie, interfaces, dossier CE, revues de conception) ; IN-R101 tranché (ING-06), IN-R214 en cours (fichier fictif) ; IN-S04 (recharge de la démonstration, validé, en cours), IN-S05 (DI-K2, DI-K3, DI-M2 envoyées : Ingenium#12, Keystone#97, Matrix#117) et IN-S06 (DI-O1, DI-V1, DI-M3, DI-A1, DI-K4 en brouillon) ajoutés ; ING-48 à ING-53 et ING-60 à ING-69 ajoutées."
     }
   ],
   "items": [
@@ -102,17 +106,17 @@
       "category": "livraisons",
       "kind": "livraison",
       "priority": "plus_tard",
-      "status": "bloque_attente_proprietaire",
-      "waiting_on": "ING-06, ING-07, ING-08 ; A-1b, D9-18 et R-185 de Keystone",
+      "status": "non_commence",
+      "waiting_on": "",
       "effort": "XL",
       "sources": [
         "docs/PLAN.md, livraison 3"
       ],
       "evidence": [],
       "progress": {
-        "state": "a_faire",
-        "delivery": null,
-        "note": ""
+        "state": "fait",
+        "delivery": "Ingenium#10",
+        "note": "Fusionné le 1er déc. 2026 (docs/DELIVERY-3.md) sur les données fictives (P-10) : articles (validation, révisions, équivalents, structures, pièces d’usure et de rechange, fichier XML de numérotation fictif), nomenclature d’ingénierie par équipement (R-185) avec écart à la BOM vendue de Modulus, demandes de modification vers Vigie (file), charge par discipline ; publications pub_articles, pub_structures_articles, pub_nomenclatures (requêtes de référence). Réponses par défaut d’ING-06, ING-07, ING-08, ING-13, ING-17 appliquées (P-11) ; ING-48 à ING-53 ajoutées. Les connecteurs Modulus (DI-O1) et Vigie (DI-V1) restent simulés."
       }
     },
     {
@@ -122,17 +126,17 @@
       "category": "livraisons",
       "kind": "livraison",
       "priority": "plus_tard",
-      "status": "bloque_attente_proprietaire",
-      "waiting_on": "ING-10, ING-11, ING-12, ING-15 ; liste type réelle du pack (ING-D4)",
+      "status": "non_commence",
+      "waiting_on": "",
       "effort": "L",
       "sources": [
         "docs/PLAN.md, livraison 4"
       ],
       "evidence": [],
       "progress": {
-        "state": "a_faire",
-        "delivery": null,
-        "note": ""
+        "state": "fait",
+        "delivery": "Ingenium#11",
+        "note": "Fusionné le 1er déc. 2026 (docs/DELIVERY-4.md) : pack ingénierie (contrat K-08, publication pub_pack_ingenierie), registre des interfaces IF-nn, dossier technique CE par équipement (bascule refusée en production avant le 21 janv. 2027, ING-62), revues de conception, études de sécurité de Vigie lues. Réponses par défaut d’ING-10, ING-11, ING-12, ING-14, ING-15 appliquées (P-12) ; ING-60 à ING-69 ajoutées. Reste (§ 6) : liste type réelle du pack (ING-D4), exigences CE à valider par la QHSE, équipements lus dans Keystone (DI-K3) ou Modulus (DI-O1)."
       }
     },
     {
@@ -247,17 +251,17 @@
       "category": "reprise_keystone",
       "kind": "decision_a_appliquer",
       "priority": "a_decider",
-      "status": "bloque_attente_proprietaire",
-      "waiting_on": "ING-03, ING-06 ; A-1b",
+      "status": "non_commence",
+      "waiting_on": "",
       "effort": "M",
       "sources": [
         "reste-a-faire/keystone.json, R-101"
       ],
       "evidence": [],
       "progress": {
-        "state": "a_faire",
-        "delivery": null,
-        "note": ""
+        "state": "fait",
+        "delivery": "Ingenium#10",
+        "note": "Tranché par ING-06 (réponse par défaut, P-10) et appliqué par la livraison 3 : le référentiel technique des articles sort vers Ingenium (connecteur 3DX / PDM et fichier XML compris) ; Keystone garde ses données d’achat et le stock, rattachés par la référence ART-…."
       },
       "aliases": [
         "R-101"
@@ -294,16 +298,16 @@
       "kind": "integration",
       "priority": "a_decider",
       "status": "bloque_attente_proprietaire",
-      "waiting_on": "ING-03, ING-06 ; données ING-D5",
+      "waiting_on": "Fichier XML réel (ING-D5) à la sortie de la bêta ; échange avec 3DX après validation de la DSI",
       "effort": "M",
       "sources": [
         "reste-a-faire/keystone.json, R-214"
       ],
       "evidence": [],
       "progress": {
-        "state": "a_faire",
-        "delivery": null,
-        "note": ""
+        "state": "en_cours",
+        "delivery": "Ingenium#10",
+        "note": "Lecture du fichier XML de numérotation et prochain numéro libre d’une famille construits (livraison 3, INGENIUM_NUMBERING_FILE) sur le fichier fictif de la bêta."
       },
       "aliases": [
         "R-214"
@@ -353,6 +357,72 @@
         "state": "fait",
         "delivery": "Ingenium#7",
         "note": "Fusionné le 30 nov. 2026."
+      }
+    },
+    {
+      "evidence": [],
+      "id": "IN-S04",
+      "title": "Recharger le jeu de démonstration d’Ingenium sur le serveur",
+      "description": "Remplacer les données de démonstration du serveur d’Ingenium par le jeu actuel (Orvane Industries, livraisons 3 et 4).",
+      "category": "mise_en_service",
+      "kind": "exploitation",
+      "priority": "prochaine_etape",
+      "status": "partiel",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "Session du 1er déc. 2026 (« validé » du propriétaire)"
+      ],
+      "progress": {
+        "state": "en_cours",
+        "delivery": null,
+        "note": "Validé par le propriétaire le 1er déc. 2026 ; en cours."
+      }
+    },
+    {
+      "evidence": [
+        "Ingenium#12",
+        "Keystone#97",
+        "Matrix#117"
+      ],
+      "id": "IN-S05",
+      "title": "Vues de reprise de Keystone et équipements des projets (DI-K2, DI-K3, DI-M2)",
+      "description": "Keystone écrit les requêtes de référence des vues keystone.pub_reprise_* (registre, P&ID, articles, nomenclatures, plans, pack, interfaces, CE) et de la vue durable pub_equipements_projet ; Matrix les applique avec les liens de lecture d’ingenium_app. Sans elles, les reprises restent simulées.",
+      "category": "reprise_keystone",
+      "kind": "demande_outil",
+      "priority": "prochaine_etape",
+      "status": "bloque_systeme_externe",
+      "waiting_on": "Fusion de Keystone#97 (brouillon), puis application par Matrix (DI-M2)",
+      "effort": "M",
+      "sources": [
+        "docs/DEMANDES.md, DI-K2, DI-K3, DI-M2"
+      ],
+      "progress": {
+        "state": "en_cours",
+        "delivery": "Ingenium#12",
+        "note": "Validées par le propriétaire et envoyées le 1er déc. 2026 : Keystone#97 (requêtes de référence, brouillon) ; DI-M2 validée, en traitement chez Matrix (Matrix#117)."
+      }
+    },
+    {
+      "evidence": [],
+      "id": "IN-S06",
+      "title": "Demandes en brouillon : DI-O1, DI-V1, DI-M3, DI-A1, DI-K4",
+      "description": "DI-O1 (Modulus : BOM figée des configurations vendues), DI-V1 (Vigie : Ingenium appelant les fonctions de modification technique), DI-M3 (Matrix : publications d’Ingenium), DI-A1 (Arche : lecture du pack d’Ingenium), DI-K4 (Keystone : lecture d’Ingenium et écrans en lecture seule).",
+      "category": "reprise_keystone",
+      "kind": "demande_outil",
+      "priority": "prochaine_etape",
+      "status": "bloque_attente_proprietaire",
+      "waiting_on": "« validé » du propriétaire pour chaque demande",
+      "effort": "M",
+      "sources": [
+        "docs/DEMANDES.md (brouillons)",
+        "docs/DELIVERY-3.md § 3",
+        "docs/DELIVERY-4.md § 3"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": null,
+        "note": "Brouillons ; d’ici là, les connecteurs Modulus et Vigie restent simulés et les publications d’Ingenium ne sont pas appliquées."
       }
     }
   ]
