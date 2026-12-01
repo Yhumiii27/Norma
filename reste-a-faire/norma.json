@@ -71,6 +71,10 @@
     {
       "date": "2026-12-01",
       "text": "Démonstration commune : référentiel demo/orvane.json et demo/README.md proposés (NO-013) ; questions norma:DEMO-1 à DEMO-9."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Audit du 1er déc. 2026 : NO-009 complété — matrix.pub_taches préparée (Matrix#119), publications <outil>.pub_taches encore à faire dans chaque outil."
     }
   ],
   "items": [
@@ -275,7 +279,7 @@
       "progress": {
         "state": "en_cours",
         "delivery": "Norma 2.4.0",
-        "note": "27 nov. 2026 : TA-11, TA-15, TA-16 décidées par le propriétaire, les autres réponses proposées confirmées. Norma 2.4.0 livre la phase 1 dans le socle (tronc commun, composants, contrat pub_taches v1) ; adoption par outil : R-N05, CX-N09, AR-N05, VG-N09, CR-N07, CU-N07, CL-N08, MX-N08, MO-N02, VE-N02 ; MX-N09 (réunion) et CL-N09 (jeton, phase 2)."
+        "note": "27 nov. 2026 : TA-11, TA-15, TA-16 décidées par le propriétaire, les autres réponses proposées confirmées. Norma 2.4.0 livre la phase 1 dans le socle (tronc commun, composants, contrat pub_taches v1) ; adoption par outil : R-N05, CX-N09, AR-N05, VG-N09, CR-N07, CU-N07, CL-N08, MX-N08, MO-N02, VE-N02 ; MX-N09 (réunion) et CL-N09 (jeton, phase 2). 1er déc. 2026 : matrix.pub_taches préparée par Matrix (M-33, Matrix#119, MX-N09), non appliquée ; aucun outil ne publie encore sa <outil>.pub_taches (points d’adoption par outil ci-dessus)."
       }
     },
     {

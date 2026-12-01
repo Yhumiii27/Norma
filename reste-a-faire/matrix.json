@@ -77,6 +77,10 @@
     {
       "date": "2026-12-01",
       "text": "MX-R17 fait (DI-M2 d’Ingenium, décision M-32, Matrix#118) : vues keystone.pub_reprise_* et pub_equipements_projet appliquées sur le serveur, lisibles par ingenium_app."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Audit du 1er déc. 2026 (M-33, Matrix#119) : MX-A01 et MX-A02 faits (jetons par outil, liens préparés), MX-N09 en cours (matrix.pub_taches préparée, aucune source publiée) ; MX-S03 ajouté (activation sur le serveur après accord)."
     }
   ],
   "items": [
@@ -1002,7 +1006,7 @@
       "category": "demandes_outils",
       "kind": "fonction",
       "priority": "prochaine_etape",
-      "status": "non_commence",
+      "status": "partiel",
       "waiting_on": "",
       "effort": "M",
       "sources": [
@@ -1010,11 +1014,13 @@
         "norma/contrats/taches-v1.md",
         "norma/propositions/DEPLOIEMENT-TRONC-COMMUN.md"
       ],
-      "evidence": [],
+      "evidence": [
+        "Matrix#119"
+      ],
       "progress": {
-        "state": "a_faire",
-        "delivery": null,
-        "note": "Norma 2.4.0 (27 nov. 2026)."
+        "state": "en_cours",
+        "delivery": "Matrix#119",
+        "note": "Préparée le 1er déc. 2026 (M-33, Matrix#119) : infra/postgres/partage/97-matrix-taches.sql (matrix.pub_taches, réunion des <outil>.pub_taches conformes au contrat taches v1, vide et typée sans source ; matrix.pub_taches_sources ; liens de lecture des dix outils). Non appliquée sur le serveur ; aucun outil ne publie encore sa pub_taches."
       }
     },
     {
@@ -1194,6 +1200,77 @@
         "state": "fait",
         "delivery": "Matrix#118",
         "note": "Décision M-32 (Matrix#118, fusionnée) : les vues keystone.pub_reprise_* et keystone.pub_equipements_projet appliquées sur le serveur, lisibles par ingenium_app."
+      }
+    },
+    {
+      "id": "MX-A01",
+      "title": "Jetons par outil (MATRIX_TOKENS)",
+      "description": "MATRIX_TOKENS (paires outil=jeton, outils du registre de Norma) : l’appelant est identifié par son jeton ; /api/declarations et /api/demandes refusent un autre outil que le sien (403) ; un lien refusé par la DSI ne repasse plus en demande par l’API (409). L’ancien MATRIX_TOKEN reste accepté tant que MATRIX_TOKENS est vide.",
+      "category": "decisions",
+      "kind": "correctif_audit",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "Audit des workflows de la suite du 1er déc. 2026"
+      ],
+      "evidence": [
+        "Matrix#119"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Matrix#119",
+        "note": "Fusionné le 1er déc. 2026 (Matrix#119)."
+      },
+      "aliases": [
+        "M-33"
+      ]
+    },
+    {
+      "id": "MX-A02",
+      "title": "Liens préparés : clavis.pub_acces pour Modulus et Vector, pub_editer d’Arche et de Crucible",
+      "description": "data/publications-depot.json : lecture de clavis.pub_acces par modulus_app et vector_app ; exécution de arche.pub_editer et crucible.pub_editer par matrix_app (M-19).",
+      "category": "decisions",
+      "kind": "correctif_audit",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "Audit des workflows de la suite du 1er déc. 2026"
+      ],
+      "evidence": [
+        "Matrix#119"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Matrix#119",
+        "note": "Fusionné le 1er déc. 2026 (Matrix#119)."
+      },
+      "aliases": [
+        "M-33"
+      ]
+    },
+    {
+      "id": "MX-S03",
+      "title": "À activer sur le serveur : jetons par outil, liens et matrix.pub_taches (M-33)",
+      "description": "Poser MATRIX_TOKENS et donner son jeton à chaque outil ; appliquer les liens préparés (clavis.pub_acces → modulus_app, vector_app ; arche.pub_editer, crucible.pub_editer → matrix_app) et 97-matrix-taches.sql (fiche de mise en service 6.25 à 6.27).",
+      "category": "mise_en_service",
+      "kind": "mise_en_production",
+      "priority": "prochaine_etape",
+      "status": "bloque_attente_proprietaire",
+      "waiting_on": "Accord du propriétaire pour toucher au serveur commun",
+      "effort": "S",
+      "sources": [
+        "Matrix#119",
+        "docs/mise-en-service.md 3.8, 5.5, 6.25 à 6.27"
+      ],
+      "evidence": [],
+      "progress": {
+        "state": "a_faire",
+        "delivery": null,
+        "note": "Rien n’est appliqué sur le serveur en service (1er déc. 2026)."
       }
     }
   ]

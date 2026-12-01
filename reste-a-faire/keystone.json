@@ -398,6 +398,10 @@
     {
       "date": "2026-12-01",
       "text": "R-221 précisé : la copie hors de l’hôte demande une destination extérieure (stockage S3 ou autre serveur) choisie par le propriétaire, copie chiffrée (REGLES § 9)."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Audit du 1er déc. 2026 (Keystone#98) : R-222 et R-223 faits (connecteur Codex aligné sur POST /api/documents et les vues de Codex, confidentialite en fin des publications de projet) ; R-224 (brouillons CK-1 à CK-4) et R-225 (activation après accord) ajoutés ; R-033 et R-216 complétés."
     }
   ],
   "items": [
@@ -1371,12 +1375,13 @@
         "src/server/dal/documents.ts:2-5 « hands deposits over to Codex (simulated: the index record is created at once, D-1) » ; :413 depositInCodex crée l’enregistrement localement",
         "src/server/dal/documents.ts:543-569 approveDocumentStep signe et diffuse dans l’index local, rien n’est transmis à Codex (P-7b Bloquant production)",
         "src/server/dal/documents.ts:601-611 syncCodexIndex = comptage local ; src/server/db/codes.ts:408 CODEX_TODAY_ISO figé au 2026-09-29",
-        "src/features/docs/codex-buttons.tsx:33-39 OpenCodexButton = simple toast ; vault-table.tsx:63 « Download zip needs Codex » ; schema/documents.ts:85-87 codexId / codexUrl jamais alimentés (OPEN QUESTION D-1)"
+        "src/features/docs/codex-buttons.tsx:33-39 OpenCodexButton = simple toast ; vault-table.tsx:63 « Download zip needs Codex » ; schema/documents.ts:85-87 codexId / codexUrl jamais alimentés (OPEN QUESTION D-1)",
+        "Keystone#98 : dépôt par POST /api/documents, lecture de codex.pub_documents, pub_revisions_document, pub_validations, table codex_index_fingerprints (migration 0088)"
       ],
       "progress": {
         "state": "en_cours",
         "delivery": "Livraison 8",
-        "note": "Livraison 8 : côté Keystone du connecteur Codex (liens, état réel, lecture horaire de l’index ; les fiches en attente d’un projet ou d’un type sont relues seules) ; l’API Codex (D-1), le formulaire de dépôt (R-125) et les téléchargements restent à faire. Keystone#86, #87 (27 nov. 2026) : liens « Ouvrir dans Codex » sur le lien profond /documents/{id} du contrat de Codex (CX-08)."
+        "note": "Livraison 8 : côté Keystone du connecteur Codex (liens, état réel, lecture horaire de l’index ; les fiches en attente d’un projet ou d’un type sont relues seules) ; l’API Codex (D-1), le formulaire de dépôt (R-125) et les téléchargements restent à faire. Keystone#86, #87 (27 nov. 2026) : liens « Ouvrir dans Codex » sur le lien profond /documents/{id} du contrat de Codex (CX-08). 1er déc. 2026 (Keystone#98, R-222) : connecteur aligné sur ce que Codex propose ; décisions d’étape et lancements de circuit sans équivalent chez Codex (brouillons CK-1 à CK-4, R-224)."
       }
     },
     {
@@ -6719,7 +6724,7 @@
       "progress": {
         "state": "en_cours",
         "delivery": "Keystone#90, #93",
-        "note": "Construit et fusionné le 27 nov. 2026 (Keystone#90) : niveau normal | confidentiel fixé par les responsables du projet, projet confidentiel absent pour les autres de toute liste, recherche, export et total ; choix par défaut CF-1 (un directeur non membre ne le voit pas), CF-2, CF-3 (limite connue : quelques compteurs globaux calculés sur toute l’entreprise). Reste : publications appliquées par Matrix. 30 nov. 2026 : CF-1 répondue (« oui ») et appliquée (Keystone#93) : le directeur de portefeuille voit tous les projets confidentiels ; même règle dans Ingenium (ING-29 ter) et Codex (D-33)."
+        "note": "Construit et fusionné le 27 nov. 2026 (Keystone#90) : niveau normal | confidentiel fixé par les responsables du projet, projet confidentiel absent pour les autres de toute liste, recherche, export et total ; choix par défaut CF-1 (un directeur non membre ne le voit pas), CF-2, CF-3 (limite connue : quelques compteurs globaux calculés sur toute l’entreprise). Reste : publications appliquées par Matrix. 30 nov. 2026 : CF-1 répondue (« oui ») et appliquée (Keystone#93) : le directeur de portefeuille voit tous les projets confidentiels ; même règle dans Ingenium (ING-29 ter) et Codex (D-33). 1er déc. 2026 (Keystone#98, R-223) : confidentialite en fin des 17 requêtes de référence de projet et de pub_equipes_projets ; vues à réappliquer par Matrix (R-225)."
       }
     },
     {
@@ -6836,6 +6841,92 @@
         "state": "a_faire",
         "delivery": null,
         "note": "Ajouté le 1er déc. 2026 après R-220. Il faut une destination extérieure (stockage S3 ou autre serveur), que le propriétaire choisit ; la copie y est chiffrée (REGLES § 9 : aucune donnée ne sort du serveur interne sans l’accord de la DSI)."
+      }
+    },
+    {
+      "id": "R-222",
+      "title": "Connecteur Codex aligné sur POST /api/documents et les vues pub_ de Codex",
+      "description": "Le connecteur appelait des adresses que Codex n’a jamais construites. Dépôt des documents générés par POST /api/documents (identifiant Codex gardé), index et états lus dans codex.pub_documents, pub_revisions_document, pub_validations ; table codex_index_fingerprints (migration 0088) pour ne pas réappliquer un enregistrement inchangé.",
+      "category": "integrations",
+      "kind": "correctif_audit",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "Audit des workflows de la suite du 1er déc. 2026"
+      ],
+      "evidence": [
+        "Keystone#98"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Keystone#98",
+        "note": "Fusionné le 1er déc. 2026 (Keystone#98)."
+      }
+    },
+    {
+      "id": "R-223",
+      "title": "Colonne confidentialite en fin de toutes les publications de projet",
+      "description": "Requêtes de référence des 17 vues de projet et de pub_equipes_projets : confidentialite en fin (normal | confidentiel), rien de retiré ni filtré ; le test vérifie que chaque requête rend les lignes de la vue migrée.",
+      "category": "droits_acces",
+      "kind": "correctif_audit",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "Audit des workflows de la suite du 1er déc. 2026"
+      ],
+      "evidence": [
+        "Keystone#98"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Keystone#98",
+        "note": "Fusionné le 1er déc. 2026 (Keystone#98)."
+      }
+    },
+    {
+      "id": "R-224",
+      "title": "Demandes CK-1 à CK-4 à Codex (connecteur)",
+      "description": "Brouillons : ce dont Keystone aurait besoin de Codex pour les décisions d’étape, les lancements de circuit et la régénération d’un document déjà déposé (docs/delivery-9/notes-codex-connector.md).",
+      "category": "integrations",
+      "kind": "demande_outil",
+      "priority": "prochaine_etape",
+      "status": "bloque_attente_proprietaire",
+      "waiting_on": "« Validé » du propriétaire pour envoyer les demandes à Codex",
+      "effort": "S",
+      "sources": [
+        "docs/delivery-9/notes-codex-connector.md",
+        "Keystone#98"
+      ],
+      "evidence": [],
+      "progress": {
+        "state": "a_faire",
+        "delivery": null,
+        "note": "Brouillons écrits le 1er déc. 2026, non envoyés."
+      }
+    },
+    {
+      "id": "R-225",
+      "title": "À activer sur le serveur : migration 0088, jeton Codex et vues de projet avec confidentialité",
+      "description": "Déployer la migration 0088 ; poser CODEX_DOCUMENTS_TOKEN / _SECRET et CODEX_DEPARTMENT de Keystone (jeton donné par Codex, CX-140) ; envoyer à Matrix la note de réapplication des vues de projet avec confidentialite (brouillon docs/delivery-9/notes-confidentiality-share.md), puis application par Matrix (MX-R14).",
+      "category": "plateforme_production",
+      "kind": "mise_en_production",
+      "priority": "prochaine_etape",
+      "status": "bloque_attente_proprietaire",
+      "waiting_on": "Accord du propriétaire (configuration du serveur, « validé » de la note à Matrix)",
+      "effort": "S",
+      "sources": [
+        "Keystone#98",
+        "docs/delivery-9/notes-confidentiality-share.md"
+      ],
+      "evidence": [],
+      "progress": {
+        "state": "a_faire",
+        "delivery": null,
+        "note": "En attente de l’accord du propriétaire (1er déc. 2026)."
       }
     }
   ]

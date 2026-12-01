@@ -44,6 +44,10 @@
     {
       "date": "2026-12-01",
       "text": "Ingenium#15 : démonstration alignée sur celle de Keystone (18 projets, personas = personnes de Keystone, FTU-052 confidentiel à la place de RDP-072, simulation = instantané des vues de Keystone) et npm run db:demo-topup ; IN-S07 fait côté code (rechargement et mode views sur le serveur en attente du « validé »), IN-S09 fait ; IN-S08 fait (NEXT_PUBLIC_KEYSTONE_URL, _CODEX_URL, _VIGIE_URL, _MATRIX_URL posées, Ingenium reconstruit) ; IN-S10 ajouté (brouillon DI-K7 à Keystone, non envoyé)."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Audit du 1er déc. 2026 (Ingenium#16) : IN-A1 et IN-A2 faits (matricule du propriétaire lu dans Clavis pour le dépôt Codex, ECO vérifié dans Vigie) ; IN-S11 ajouté (brouillon DI-X2 à Codex, non envoyé)."
     }
   ],
   "items": [
@@ -516,6 +520,71 @@
         "docs/DEMANDES.md d’Ingenium, DI-K7",
         "IN-S07"
       ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": null,
+        "note": "Brouillon écrit le 1er déc. 2026, non envoyé."
+      }
+    },
+    {
+      "id": "IN-A1",
+      "title": "Dépôt Codex : propriétaire par le matricule lu dans Clavis",
+      "description": "POST /api/documents prend ownerMatricule, lu dans clavis.pub_personnes (par oid puis par e-mail), puis dans l’équipe publiée par Keystone ; à défaut, ownerEmail, que Codex n’accepte pas encore (brouillon DI-X2). Une vue illisible n’est jamais une erreur.",
+      "category": "beta",
+      "kind": "correctif_audit",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "Audit des workflows de la suite du 1er déc. 2026"
+      ],
+      "evidence": [
+        "Ingenium#16"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Ingenium#16",
+        "note": "Fusionné le 1er déc. 2026 (Ingenium#16)."
+      }
+    },
+    {
+      "id": "IN-A2",
+      "title": "Article périmé ou obsolète : ECO vérifié dans vigie.pub_ordres_modification",
+      "description": "Lecteur src/server/integrations/vigie/ecos.ts (INGENIUM_VIGIE off | simulation | views) ; règle ecoCheckRefusal : ECO inconnu, non libéré ou source indisponible → refus motivé.",
+      "category": "beta",
+      "kind": "correctif_audit",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "Audit des workflows de la suite du 1er déc. 2026"
+      ],
+      "evidence": [
+        "Ingenium#16"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Ingenium#16",
+        "note": "Fusionné le 1er déc. 2026 (Ingenium#16)."
+      }
+    },
+    {
+      "id": "IN-S11",
+      "title": "Demande DI-X2 à Codex : propriétaire d’un dépôt par son e-mail professionnel (ownerEmail)",
+      "description": "Brouillon : que POST /api/documents accepte ownerEmail quand l’outil déposant ne connaît pas le matricule de la personne.",
+      "category": "mise_en_service",
+      "kind": "demande",
+      "priority": "prochaine_etape",
+      "status": "bloque_attente_proprietaire",
+      "waiting_on": "« Validé » du propriétaire pour envoyer la demande à Codex",
+      "effort": "S",
+      "sources": [
+        "docs/DEMANDES.md d’Ingenium, DI-X2",
+        "Ingenium#16"
+      ],
+      "evidence": [],
       "progress": {
         "state": "a_faire",
         "delivery": null,
