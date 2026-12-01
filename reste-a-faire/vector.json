@@ -55,6 +55,10 @@
     {
       "date": "2026-12-01",
       "text": "VE-D4 fait (DK-3, DMO-1 et DM-3 envoyées et traitées par Keystone, Modulus et Matrix) ; VE-D6 fait (Vector#8, #9 : API des demandes DV-1, branchée sur le serveur, SR-2026-0075) ; VE-D7 ajouté (appel de DK-3 non construit) ; DV-1-a à DV-1-c ajoutées."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "VE-D7 clos côté Vector : le numéro du chrono est réservé par Modulus à la commande (Modulus#16) et recopié par Vector, qui ne réserve pas."
     }
   ],
   "items": [
@@ -394,7 +398,9 @@
       }
     },
     {
-      "evidence": [],
+      "evidence": [
+        "Modulus#16"
+      ],
       "id": "VE-D7",
       "title": "Réserver le numéro du chrono par l’API de Keystone (DK-3)",
       "description": "Keystone réserve un numéro du chrono sans projet (POST /api/v1/project-numbers, clé par outil PROJECT_NUMBERS_KEYS) ; ni Vector ni Modulus ne l’appellent encore : le numéro d’une pièce de rechange est saisi et contrôlé par sa forme.",
@@ -402,16 +408,16 @@
       "kind": "integration",
       "priority": "prochaine_etape",
       "status": "non_commence",
-      "waiting_on": "Choisir l’outil qui réserve (DMO-1-a de Modulus : par défaut saisie par le commercial)",
+      "waiting_on": "",
       "effort": "S",
       "sources": [
         "docs/DEMANDES.md, DK-3",
         "Keystone docs/delivery-9/notes-k4-dk3.md"
       ],
       "progress": {
-        "state": "a_faire",
+        "state": "fait",
         "delivery": null,
-        "note": "Côté Keystone fait et activé (Keystone#95) ; côté appelants non construit."
+        "note": "Clos sans développement le 1er déc. 2026 : Vector ne réserve pas, il recopie le numéro réservé par Modulus à la commande (Modulus#16, DMO-1-a) — sinon deux numéros pour une commande."
       }
     }
   ]

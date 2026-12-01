@@ -390,6 +390,10 @@
     {
       "date": "2026-12-01",
       "text": "R-217 (K-4, clients lus dans Modulus) et R-218 (DK-3, numéros du chrono réservés) faits (Keystone#94, #95, #96) et activés sur le serveur (MODULUS_SOURCE=server, PROJECT_NUMBERS_KEYS, KEYSTONE_JOBS=inprocess) ; R-219 en cours (DI-K2, DI-K3 d’Ingenium, Keystone#97 en brouillon) ; R-220 ajouté : sauvegardes propres de Keystone éteintes sur le serveur (KEYSTONE_BACKUP_DIR non posée)."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "R-220 fait (sauvegardes propres rallumées sur le serveur : KEYSTONE_BACKUP_DIR=/data/backups sur le volume persistant, premier instantané le 1er déc. à 12:54) ; R-221 ajouté (copie hors de l’hôte) ; R-219 fait (DI-K2, DI-K3 : Keystone#97 fusionnée, vues appliquées par Matrix, M-32)."
     }
   ],
   "items": [
@@ -6763,7 +6767,8 @@
     },
     {
       "evidence": [
-        "Keystone#97"
+        "Keystone#97",
+        "Matrix#118"
       ],
       "id": "R-219",
       "title": "Vues de reprise et équipements des projets pour Ingenium (DI-K2, DI-K3)",
@@ -6771,22 +6776,23 @@
       "category": "ingenierie_plm",
       "kind": "integration",
       "priority": "prochaine_etape",
-      "status": "partiel",
-      "waiting_on": "Revue et fusion de Keystone#97, puis application par Matrix",
+      "status": "non_commence",
+      "waiting_on": "",
       "effort": "M",
       "sources": [
         "REQUESTS.md, DI-K2 et DI-K3 d’Ingenium (1er déc. 2026)",
         "docs/delivery-9/notes-di-k2-k3.md"
       ],
       "progress": {
-        "state": "en_cours",
+        "state": "fait",
         "delivery": "Keystone#97",
-        "note": "PR en brouillon (1er déc. 2026)."
+        "note": "Fusionnée le 1er déc. 2026 ; vues appliquées sur le serveur par Matrix (M-32, Matrix#118), lisibles par ingenium_app."
       }
     },
     {
       "evidence": [
-        ".env.example : KEYSTONE_BACKUP_DIR commentée"
+        ".env.example : KEYSTONE_BACKUP_DIR commentée",
+        "Serveur : KEYSTONE_BACKUP_DIR=/data/backups, instantané du 1er déc. 2026 12:54"
       ],
       "id": "R-220",
       "title": "Rallumer les sauvegardes propres de Keystone sur le serveur",
@@ -6795,16 +6801,37 @@
       "kind": "exploitation",
       "priority": "prochaine_etape",
       "status": "non_commence",
-      "waiting_on": "Dossier de sauvegarde sur le serveur (ou décision de s’en remettre à la sauvegarde du serveur commun)",
+      "waiting_on": "",
       "effort": "S",
       "sources": [
         "docs/EXPLOITATION.md § 13",
         "Constat de la session du 1er déc. 2026"
       ],
       "progress": {
+        "state": "fait",
+        "delivery": "Serveur (1er déc. 2026)",
+        "note": "KEYSTONE_BACKUP_DIR=/data/backups posée sur le serveur (volume persistant /data) ; premier instantané le 1er déc. 2026 à 12:54. Reste la copie hors de l’hôte (R-221)."
+      }
+    },
+    {
+      "evidence": [],
+      "id": "R-221",
+      "title": "Copier les sauvegardes de Keystone hors de l’hôte",
+      "description": "Les instantanés de Keystone sont écrits dans /data/backups, sur le même hôte que l’application : une panne ou une perte de l’hôte les emporte. Les copier hors de l’hôte (sauvegarde du serveur commun, autre disque ou autre machine), selon le guide d’exploitation de la suite.",
+      "category": "plateforme_production",
+      "kind": "exploitation",
+      "priority": "prochaine_etape",
+      "status": "bloque_attente_proprietaire",
+      "waiting_on": "Destination de la copie hors de l’hôte (DSI, serveur commun)",
+      "effort": "S",
+      "sources": [
+        "docs/EXPLOITATION.md § 13",
+        "Session du 1er déc. 2026 (R-220)"
+      ],
+      "progress": {
         "state": "a_faire",
         "delivery": null,
-        "note": "Constaté le 1er déc. 2026."
+        "note": "Ajouté le 1er déc. 2026 après R-220."
       }
     }
   ]

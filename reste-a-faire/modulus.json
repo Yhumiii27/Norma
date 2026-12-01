@@ -51,6 +51,10 @@
     {
       "date": "2026-12-01",
       "text": "MO-C7 fait (Modulus#12, #13, #14 : pièces de rechange DMO-1, M-4 et DV-1 envoyées ; branché sur le serveur, commande de test AF-2026-0052 → SR-2026-0075 chez Vector) ; MO-C8 fait (Modulus#15, db:demo-topup) ; MO-C2 en cours (K-4 fait et activé dans Keystone, M-3 publiée ; reste la reprise des clients de Keystone) ; DMO-1-a à DMO-1-d ajoutées."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "MO-C9 fait (DK-3 côté Modulus, Modulus#16 : numéro du chrono réservé dans Keystone à la commande de pièces, activé sur le serveur, MODULUS_KEYSTONE_NUMBERS=api) ; MO-C2 fait (Modulus#17 : reprise des clients de Keystone, exécutée sur le serveur, 14 créés, 16 déjà connus) ; DMO-1-a mise à jour et DMO-1-e ajoutée."
     }
   ],
   "items": [
@@ -306,14 +310,16 @@
       }
     },
     {
-      "evidence": [],
+      "evidence": [
+        "Modulus#17"
+      ],
       "id": "MO-C2",
       "title": "Clients : reprise de Keystone et publication (demandes M-3, K-4)",
       "description": "Reprise unique et journalisée de keystone.pub_clients (D-22), lecture de matrix.pub_filiales pour contrôler le code de filiale, publication modulus.pub_clients par Matrix (M-3), Keystone qui lit ses clients dans Modulus (K-4).",
       "category": "beta",
       "kind": "integration",
       "priority": "prochaine_etape",
-      "status": "partiel",
+      "status": "non_commence",
       "waiting_on": "",
       "effort": "M",
       "sources": [
@@ -321,9 +327,9 @@
         "docs/DELIVERY-1.md § 6"
       ],
       "progress": {
-        "state": "en_cours",
-        "delivery": "Modulus#11",
-        "note": "M-3 et K-4 envoyées le 30 nov. 2026 (Modulus#11). K-4 fait par Keystone (Keystone#94, #95) et activé sur le serveur (MODULUS_SOURCE=server) ; publication modulus.pub_clients appliquée par Matrix (M-30, Matrix#114). Reste côté Modulus : la reprise unique et journalisée des clients de Keystone dans le registre (D-22), non construite."
+        "state": "fait",
+        "delivery": "Modulus#17",
+        "note": "Reprise unique des clients de Keystone (D-22, commande clients:import-keystone, Modulus#17) exécutée sur le serveur le 1er déc. 2026 : 14 créés, 16 déjà connus ; Keystone n’a plus aucun client « absent de Modulus ». M-3 et K-4 faites auparavant."
       }
     },
     {
@@ -457,6 +463,30 @@
         "state": "fait",
         "delivery": "Modulus#15",
         "note": "Fusionné le 1er déc. 2026. La recharge complète du serveur (MO-C6) reste à valider."
+      }
+    },
+    {
+      "evidence": [
+        "Modulus#16",
+        "Serveur : MODULUS_KEYSTONE_NUMBERS=api"
+      ],
+      "id": "MO-C9",
+      "title": "Réserver le numéro du chrono dans Keystone à la commande de pièces (DK-3)",
+      "description": "À la commande d’une affaire de pièces de rechange, Modulus réserve le numéro du chrono dans Keystone (POST /api/v1/project-numbers) au lieu de le faire saisir ; Vector recopie ce numéro.",
+      "category": "beta",
+      "kind": "integration",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "docs/DECISIONS.md, DMO-1-a et DMO-1-e",
+        "Keystone docs/delivery-9/notes-k4-dk3.md"
+      ],
+      "progress": {
+        "state": "fait",
+        "delivery": "Modulus#16",
+        "note": "Fusionnée et activée sur le serveur le 1er déc. 2026 (MODULUS_KEYSTONE_NUMBERS=api). Client sans code court : commande refusée (DMO-1-e, défaut)."
       }
     }
   ]

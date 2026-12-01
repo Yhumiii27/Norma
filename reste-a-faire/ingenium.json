@@ -36,6 +36,10 @@
     {
       "date": "2026-12-01",
       "text": "IN-L3 fait (Ingenium#10 : référentiel technique et nomenclature d’ingénierie) ; IN-L4 fait (Ingenium#11 : pack ingénierie, interfaces, dossier CE, revues de conception) ; IN-R101 tranché (ING-06), IN-R214 en cours (fichier fictif) ; IN-S04 (recharge de la démonstration, validé, en cours), IN-S05 (DI-K2, DI-K3, DI-M2 envoyées : Ingenium#12, Keystone#97, Matrix#117) et IN-S06 (DI-O1, DI-V1, DI-M3, DI-A1, DI-K4 en brouillon) ajoutés ; ING-48 à ING-53 et ING-60 à ING-69 ajoutées."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Ingenium#13 (lecture des vues de reprise de Keystone telles que publiées, ING-70, ING-71) et Ingenium#14 (page 404 en français, traduction, jeu de démonstration NDC-031 / RDP-072 enrichi) fusionnées ; IN-S04 fait (démonstration rechargée, la dernière fois à 14:09) ; IN-S05 fait (DI-K2, DI-K3 par Keystone#97, DI-M2 par Matrix, M-32) ; mode INGENIUM_KEYSTONE=views essayé puis remis à simulation : IN-S07 ajouté (aligner les démonstrations d’Ingenium et de Keystone), IN-S08 (adresses des autres outils sur le serveur, en attente d’accord) et IN-S09 (db:demo-topup) ajoutés."
     }
   ],
   "items": [
@@ -360,30 +364,34 @@
       }
     },
     {
-      "evidence": [],
+      "evidence": [
+        "Ingenium#14"
+      ],
       "id": "IN-S04",
       "title": "Recharger le jeu de démonstration d’Ingenium sur le serveur",
       "description": "Remplacer les données de démonstration du serveur d’Ingenium par le jeu actuel (Orvane Industries, livraisons 3 et 4).",
       "category": "mise_en_service",
       "kind": "exploitation",
       "priority": "prochaine_etape",
-      "status": "partiel",
+      "status": "non_commence",
       "waiting_on": "",
       "effort": "S",
       "sources": [
         "Session du 1er déc. 2026 (« validé » du propriétaire)"
       ],
       "progress": {
-        "state": "en_cours",
-        "delivery": null,
-        "note": "Validé par le propriétaire le 1er déc. 2026 ; en cours."
+        "state": "fait",
+        "delivery": "Serveur (1er déc. 2026)",
+        "note": "Jeu de démonstration rechargé deux fois sur le serveur, la dernière à 14:09 avec la démonstration complète (Ingenium#14 compris)."
       }
     },
     {
       "evidence": [
         "Ingenium#12",
         "Keystone#97",
-        "Matrix#117"
+        "Matrix#117",
+        "Ingenium#13",
+        "Matrix#118"
       ],
       "id": "IN-S05",
       "title": "Vues de reprise de Keystone et équipements des projets (DI-K2, DI-K3, DI-M2)",
@@ -391,16 +399,16 @@
       "category": "reprise_keystone",
       "kind": "demande_outil",
       "priority": "prochaine_etape",
-      "status": "bloque_systeme_externe",
-      "waiting_on": "Fusion de Keystone#97 (brouillon), puis application par Matrix (DI-M2)",
+      "status": "non_commence",
+      "waiting_on": "",
       "effort": "M",
       "sources": [
         "docs/DEMANDES.md, DI-K2, DI-K3, DI-M2"
       ],
       "progress": {
-        "state": "en_cours",
-        "delivery": "Ingenium#12",
-        "note": "Validées par le propriétaire et envoyées le 1er déc. 2026 : Keystone#97 (requêtes de référence, brouillon) ; DI-M2 validée, en traitement chez Matrix (Matrix#117)."
+        "state": "fait",
+        "delivery": "Ingenium#13",
+        "note": "DI-K2, DI-K3 faites par Keystone (Keystone#97) et DI-M2 par Matrix (M-32, Matrix#118) ; Ingenium lit les vues de reprise telles que publiées (Ingenium#13, ING-70, ING-71). Le mode INGENIUM_KEYSTONE=views a été essayé puis remis à simulation (IN-S07)."
       }
     },
     {
@@ -423,6 +431,69 @@
         "state": "a_faire",
         "delivery": null,
         "note": "Brouillons ; d’ici là, les connecteurs Modulus et Vigie restent simulés et les publications d’Ingenium ne sont pas appliquées."
+      }
+    },
+    {
+      "evidence": [
+        "Essai du 1er déc. 2026 : INGENIUM_KEYSTONE=views puis retour à simulation"
+      ],
+      "id": "IN-S07",
+      "title": "Aligner les jeux de démonstration d’Ingenium et de Keystone avant le mode views",
+      "description": "Avec INGENIUM_KEYSTONE=views, la lecture réelle de Keystone remplace les projets de démonstration d’Ingenium : RDP-072 disparaît et « Mes projets » se vide, faute des mêmes personnes, des mêmes équipes et d’un projet confidentiel publié par Keystone. Aligner les deux jeux (personnes, équipes, projet confidentiel) avant de repasser le serveur en mode views.",
+      "category": "mise_en_service",
+      "kind": "exploitation",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "Jeu de démonstration de Keystone (personnes, équipes, projet confidentiel) aligné sur celui d’Ingenium",
+      "effort": "M",
+      "sources": [
+        "Session du 1er déc. 2026 (essai du mode views sur le serveur)"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": null,
+        "note": "Serveur remis à INGENIUM_KEYSTONE=simulation le 1er déc. 2026."
+      }
+    },
+    {
+      "evidence": [],
+      "id": "IN-S08",
+      "title": "Poser les adresses de Keystone, Codex et Vigie sur le serveur d’Ingenium",
+      "description": "NEXT_PUBLIC_KEYSTONE_URL, NEXT_PUBLIC_CODEX_URL et NEXT_PUBLIC_VIGIE_URL ne sont pas posées sur le serveur : les liens vers les autres outils pointent vers localhost.",
+      "category": "mise_en_service",
+      "kind": "exploitation",
+      "priority": "prochaine_etape",
+      "status": "bloque_attente_proprietaire",
+      "waiting_on": "Accord du propriétaire pour poser les variables (nouvelle construction de l’image)",
+      "effort": "S",
+      "sources": [
+        "Session du 1er déc. 2026"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": null,
+        "note": "Constaté le 1er déc. 2026."
+      }
+    },
+    {
+      "evidence": [],
+      "id": "IN-S09",
+      "title": "Compléter une base de démonstration existante (db:demo-topup)",
+      "description": "Ingenium n’a pas de commande db:demo-topup (comme Arche et Modulus) : un ajout au jeu de démonstration ne se voit sur le serveur qu’après un rechargement complet. Ajouter la commande qui n’ajoute que ce qui manque, sans rien changer.",
+      "category": "mise_en_service",
+      "kind": "exploitation",
+      "priority": "plus_tard",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "sources": [
+        "Session du 1er déc. 2026 (IN-S04)",
+        "Modulus : npm run db:demo-topup (Modulus#15)"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": null,
+        "note": "Point possible, relevé le 1er déc. 2026."
       }
     }
   ]
