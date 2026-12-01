@@ -1,9 +1,10 @@
 {
   "outil": "codex",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "groupes": {
     "session": "Questions des sessions",
-    "data": "Données à fournir"
+    "data": "Données à fournir",
+    "workflows": "Workflows de création (audit du 1er décembre 2026)"
   },
   "decide": [],
   "questions": [
@@ -152,6 +153,23 @@
       "titre": "Sauvegarde, export complet et reprise d’un ensemble",
       "contexte": "D-33 (27 nov. 2026, Codex#44) : un document rattaché à un projet confidentiel de Keystone n’existe que pour l’équipe du projet. Choix de l’assistant à confirmer.",
       "proposition": "Ils incluent les documents des projets confidentiels, comme tout document (administration), ainsi que les comptes de la page Vocabulaires des gestionnaires."
+    },
+    {
+      "id": "codex:WF-01",
+      "ref": "WF-01",
+      "outil": "codex",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Le titre d'un document confidentiel peut-il être vu dans les autres outils ?",
+      "contexte": "Confidentialité des documents. La publication des documents donne titre et propriétaire des documents « confidentiel » et laisse chaque outil lecteur appliquer le niveau ; Ingenium affiche aujourd'hui le titre à tout lecteur du projet. (drizzle/0001_partage.sql) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Un document « confidentiel » ou « très confidentiel » n'apparaît dans un autre outil que par son identifiant et son état ; titre et propriétaire sont masqués dans la publication elle-même.",
+      "alternatives": [
+        "Titre visible, seul le contenu reste dans Codex.",
+        "Document confidentiel absent des publications."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
     }
   ]
 }

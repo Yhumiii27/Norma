@@ -15,7 +15,8 @@
     "couts": "Coûts et performance",
     "integrations": "Connecteurs et services extérieurs",
     "droits": "Utilisateurs et droits",
-    "data": "Données à fournir"
+    "data": "Données à fournir",
+    "workflows": "Workflows de création (audit du 1er décembre 2026)"
   },
   "decide": [
     "P-1 · Un nouvel outil de la suite pour le responsable des expéditions (nationales et internationales) du groupe.",
@@ -796,6 +797,40 @@
         "Brouillon, soumis par l’équipe expédition."
       ],
       "bloque": "VE-D6",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "vector:WF-01",
+      "ref": "WF-01",
+      "outil": "vector",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Le contrôle d'embargo doit-il porter sur les pays de transit, et pas seulement la destination ?",
+      "contexte": "Expédition : conformité. Le contrôle côté serveur ne regarde que le pays de destination ; les risques de transit ne sont qu'une proposition. (setComplianceAction ; src/domain/compliance.ts:proposedChecks) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Le départ est refusé tant qu'un pays de transit ou de transbordement sous embargo n'a pas été levé par le responsable conformité.",
+      "alternatives": [
+        "Transit signalé, levée non exigée.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "vector:WF-02",
+      "ref": "WF-02",
+      "outil": "vector",
+      "groupe": "workflows",
+      "nature": "question",
+      "titre": "Double usage : faut-il une licence enregistrée pour lever le contrôle ?",
+      "contexte": "Expédition : conformité. Le contrôle « double usage » peut être mis à « ok » par le rôle conformité sans vérifier de licence. (setComplianceAction) — Audit des workflows du 1er déc. 2026.",
+      "proposition": "Pour un article classé double usage, lever le contrôle exige le numéro et la date de validité de la licence (et sa référence Codex).",
+      "alternatives": [
+        "Motif suffit, licence facultative.",
+        "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
       "statut": "ouverte",
       "reponse": null
     }
