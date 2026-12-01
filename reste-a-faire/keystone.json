@@ -394,6 +394,10 @@
     {
       "date": "2026-12-01",
       "text": "R-220 fait (sauvegardes propres rallumées sur le serveur : KEYSTONE_BACKUP_DIR=/data/backups sur le volume persistant, premier instantané le 1er déc. à 12:54) ; R-221 ajouté (copie hors de l’hôte) ; R-219 fait (DI-K2, DI-K3 : Keystone#97 fusionnée, vues appliquées par Matrix, M-32)."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "R-221 précisé : la copie hors de l’hôte demande une destination extérieure (stockage S3 ou autre serveur) choisie par le propriétaire, copie chiffrée (REGLES § 9)."
     }
   ],
   "items": [
@@ -6822,7 +6826,7 @@
       "kind": "exploitation",
       "priority": "prochaine_etape",
       "status": "bloque_attente_proprietaire",
-      "waiting_on": "Destination de la copie hors de l’hôte (DSI, serveur commun)",
+      "waiting_on": "Choix par le propriétaire d’une destination extérieure à l’hôte (stockage S3 ou autre serveur)",
       "effort": "S",
       "sources": [
         "docs/EXPLOITATION.md § 13",
@@ -6831,7 +6835,7 @@
       "progress": {
         "state": "a_faire",
         "delivery": null,
-        "note": "Ajouté le 1er déc. 2026 après R-220."
+        "note": "Ajouté le 1er déc. 2026 après R-220. Il faut une destination extérieure (stockage S3 ou autre serveur), que le propriétaire choisit ; la copie y est chiffrée (REGLES § 9 : aucune donnée ne sort du serveur interne sans l’accord de la DSI)."
       }
     }
   ]

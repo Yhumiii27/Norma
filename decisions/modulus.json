@@ -845,8 +845,13 @@
         "Code tiré du nom du client."
       ],
       "bloque": "MO-C9",
-      "statut": "ouverte",
-      "reponse": null
+      "statut": "decidee",
+      "reponse": {
+        "choix": "default",
+        "note": "« Un site qui a besoin de pièce de rechange a forcément un identifiant dans le système puisque cela veut dire que nous avons fait un projet avec eux précédemment » — commande refusée sans code court. — Appliqué : Modulus#18 (docs/DECISIONS.md § 4 quater ; codes courts des 15 clients de démonstration).",
+        "date": "2026-12-01",
+        "source": "page Suivi Atrium"
+      }
     }
   ]
 }
