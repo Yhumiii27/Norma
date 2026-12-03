@@ -1,7 +1,7 @@
 {
   "outil": "codex",
   "generated": "2026-10-09",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/Codex",
@@ -98,6 +98,10 @@
     {
       "date": "2026-12-01",
       "text": "Audit du 1er déc. 2026 (Codex#48) : CX-136 à CX-139 faits (domaines des états, gel en base, un jeton par outil, cross-spawn) ; CX-140 ajouté (jetons et migration 0011 à activer après accord)."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "CX-N09 en cours : codex.pub_taches publiée par requête de référence (Codex#49)."
     }
   ],
   "items": [
@@ -3723,7 +3727,7 @@
       "category": "alignement_norma",
       "kind": "alignement_norma",
       "priority": "prochaine_etape",
-      "status": "non_commence",
+      "status": "partiel",
       "waiting_on": "",
       "effort": "M",
       "sources": [
@@ -3733,9 +3737,9 @@
       ],
       "evidence": [],
       "progress": {
-        "state": "a_faire",
-        "delivery": null,
-        "note": "Norma 2.4.0 (27 nov. 2026)."
+        "state": "en_cours",
+        "delivery": "Codex#49",
+        "note": "Publication des tâches et approbations faite (Codex#49, 3 déc. 2026) : projection published_tasks et requête de référence pub_taches (contrat taches-v1). Reste : vue appliquée par Matrix et liens (demande à valider), puis lecture de matrix.pub_taches pour Mes tâches / Mes approbations et tronc commun des menus."
       }
     },
     {

@@ -1,7 +1,7 @@
 {
   "outil": "keystone",
   "generated": "2026-10-10",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "branch": "main-2a2fep",
   "origine": {
     "depot": "Yhumiii27/Keystone",
@@ -402,6 +402,10 @@
     {
       "date": "2026-12-01",
       "text": "Audit du 1er déc. 2026 (Keystone#98) : R-222 et R-223 faits (connecteur Codex aligné sur POST /api/documents et les vues de Codex, confidentialite en fin des publications de projet) ; R-224 (brouillons CK-1 à CK-4) et R-225 (activation après accord) ajoutés ; R-033 et R-216 complétés."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "R-N05 en cours : keystone.pub_taches publiée par requête de référence (Keystone#99)."
     }
   ],
   "items": [
@@ -6647,7 +6651,7 @@
       "category": "alignement_norma",
       "kind": "alignement_norma",
       "priority": "prochaine_etape",
-      "status": "non_commence",
+      "status": "partiel",
       "waiting_on": "",
       "effort": "M",
       "sources": [
@@ -6657,9 +6661,9 @@
       ],
       "evidence": [],
       "progress": {
-        "state": "a_faire",
-        "delivery": null,
-        "note": "Norma 2.4.0 (27 nov. 2026)."
+        "state": "en_cours",
+        "delivery": "Keystone#99",
+        "note": "Publication des tâches et approbations faite (Keystone#99, 3 déc. 2026) : projection published_tasks et requête de référence pub_taches (contrat taches-v1). Reste : vue appliquée par Matrix et liens (demande à valider), puis lecture de matrix.pub_taches pour Mes tâches / Mes approbations et tronc commun des menus."
       }
     },
     {

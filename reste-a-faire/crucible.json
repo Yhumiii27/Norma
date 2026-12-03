@@ -1,7 +1,7 @@
 {
   "outil": "crucible",
   "generated": "2026-10-22",
-  "updated": "2026-11-27",
+  "updated": "2026-12-03",
   "branch": "claude/lucid-dirac-7bdq6x",
   "origine": {
     "depot": "Yhumiii27/Crucible",
@@ -214,6 +214,10 @@
     {
       "date": "2026-11-27",
       "text": "CR-N08 fait (Crucible#52, suite Atrium, « Filiale partenaire »)."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "CR-N07 en cours : crucible.pub_taches publiée par requête de référence (Crucible#53)."
     }
   ],
   "items": [
@@ -1052,7 +1056,7 @@
       "category": "alignement_norma",
       "kind": "alignement_norma",
       "priority": "prochaine_etape",
-      "status": "non_commence",
+      "status": "partiel",
       "waiting_on": "",
       "effort": "M",
       "sources": [
@@ -1062,9 +1066,9 @@
       ],
       "evidence": [],
       "progress": {
-        "state": "a_faire",
-        "delivery": null,
-        "note": "Norma 2.4.0 (27 nov. 2026)."
+        "state": "en_cours",
+        "delivery": "Crucible#53",
+        "note": "Publication des tâches et approbations faite (Crucible#53, 3 déc. 2026) : projection published_tasks et requête de référence pub_taches (contrat taches-v1). Reste : vue appliquée par Matrix et liens (demande à valider), puis lecture de matrix.pub_taches pour Mes tâches / Mes approbations et tronc commun des menus."
       }
     },
     {

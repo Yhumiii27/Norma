@@ -1,6 +1,6 @@
 {
   "outil": "clavis",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "origine": {
     "depot": "Yhumiii27/Clavis",
     "fichier": "docs/PROPOSITION-DROITS.md, docs/DEMANDES-MATRIX.md",
@@ -10,7 +10,8 @@
   "groupes": {
     "droits": "Droits et comptes (PROPOSITION-DROITS.md)",
     "matrix": "Demandes à Matrix",
-    "workflows": "Workflows de création (audit du 1er décembre 2026)"
+    "workflows": "Workflows de création (audit du 1er décembre 2026)",
+    "taches": "Tâches de la suite (Norma 2.4)"
   },
   "decide": [],
   "questions": [
@@ -310,6 +311,38 @@
       "alternatives": [
         "Refus strict, sans motif possible, quand la paire vient d'un profil.",
         "Profil appliqué, paires signalées dans « Écarts » pour revue par l'administrateur."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "clavis:TA-C1",
+      "ref": "TA-C1",
+      "outil": "clavis",
+      "groupe": "taches",
+      "nature": "question",
+      "titre": "Revue des accès : une tâche par réviseur ou par droit ?",
+      "contexte": "Dans clavis.pub_taches (Clavis#23), la revue des accès publie une tâche par réviseur, avec le nombre de droits à revoir. — Choix par défaut appliqué.",
+      "proposition": "Une tâche par réviseur.",
+      "alternatives": [
+        "Une tâche par droit à revoir."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "clavis:TA-C2",
+      "ref": "TA-C2",
+      "outil": "clavis",
+      "groupe": "taches",
+      "nature": "question",
+      "titre": "Comptes inactifs : à partir de quand une tâche ?",
+      "contexte": "Seul le seuil de 120 jours (fermeture proposée, DR-4) devient une tâche de la DSI ; l'alerte à 90 jours reste à l'écran. — Choix par défaut appliqué.",
+      "proposition": "À 120 jours seulement.",
+      "alternatives": [
+        "Dès 90 jours (alerte), puis 120 jours (fermeture)."
       ],
       "bloque": "",
       "statut": "ouverte",
