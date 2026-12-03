@@ -1,10 +1,11 @@
 {
   "outil": "vigie",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "groupes": {
     "session": "Questions des sessions",
     "data": "Données à fournir",
-    "workflows": "Workflows de création (audit du 1er décembre 2026)"
+    "workflows": "Workflows de création (audit du 1er décembre 2026)",
+    "taches": "Tâches de la suite (Norma 2.4)"
   },
   "decide": [],
   "questions": [
@@ -87,6 +88,38 @@
       "alternatives": [
         "Décision pour le compte permise avec motif, sans limite.",
         "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "vigie:TA-V1",
+      "ref": "TA-V1",
+      "outil": "vigie",
+      "groupe": "taches",
+      "nature": "question",
+      "titre": "Tâche publiée : une échéance disparue reste-t-elle 30 jours « faite » ?",
+      "contexte": "Dans vigie.pub_taches (Vigie#57), une échéance qui disparaît (traitée, levée) est retirée tout de suite : Vigie ne sait pas toujours si elle a été faite ou annulée. — Choix par défaut appliqué.",
+      "proposition": "Retirer la ligne dès que l'échéance disparaît.",
+      "alternatives": [
+        "Garder 30 jours une ligne « faite »."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "vigie:TA-V2",
+      "ref": "TA-V2",
+      "outil": "vigie",
+      "groupe": "taches",
+      "nature": "question",
+      "titre": "Validations documentaires : tâches ou approbations ?",
+      "contexte": "Les étapes de validation d'un document de Codex vues par Vigie sont publiées comme des tâches : la décision se prend dans Codex, qui publie lui-même l'approbation. — Choix par défaut appliqué.",
+      "proposition": "Tâches dans Vigie (l'approbation est celle de Codex).",
+      "alternatives": [
+        "Ne pas les publier dans Vigie (Codex les publie déjà)."
       ],
       "bloque": "",
       "statut": "ouverte",

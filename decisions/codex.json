@@ -1,10 +1,11 @@
 {
   "outil": "codex",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "groupes": {
     "session": "Questions des sessions",
     "data": "Données à fournir",
-    "workflows": "Workflows de création (audit du 1er décembre 2026)"
+    "workflows": "Workflows de création (audit du 1er décembre 2026)",
+    "taches": "Tâches de la suite (Norma 2.4)"
   },
   "decide": [],
   "questions": [
@@ -166,6 +167,22 @@
       "alternatives": [
         "Titre visible, seul le contenu reste dans Codex.",
         "Document confidentiel absent des publications."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "codex:TA-D1",
+      "ref": "TA-D1",
+      "outil": "codex",
+      "groupe": "taches",
+      "nature": "question",
+      "titre": "Tâches publiées mises à jour juste après l'écriture",
+      "contexte": "Le contrat taches-v1 demande de réécrire la liste dans la transaction de l'écriture. Codex (Codex#49) la réécrit juste après la validation, parce que « À traiter » se calcule hors transaction ; la tâche des 15 minutes rattrape un échec. — Choix par défaut appliqué.",
+      "proposition": "Accepter l'écart.",
+      "alternatives": [
+        "Exiger la réécriture dans la transaction."
       ],
       "bloque": "",
       "statut": "ouverte",

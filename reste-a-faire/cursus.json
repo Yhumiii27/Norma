@@ -1,7 +1,7 @@
 {
   "outil": "cursus",
   "generated": "2026-10-10",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/Cursus",
@@ -93,6 +93,10 @@
     {
       "date": "2026-12-01",
       "text": "CU-192 : la reprise des pièces OPCO est refusée tant que le stockage n’est pas « Codex » ; question CU-192-Q1 ajoutée."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "CU-N07 en cours : cursus.pub_taches publiée par requête de référence (Cursus#64)."
     }
   ],
   "items": [
@@ -4619,7 +4623,7 @@
       "category": "alignement_norma",
       "kind": "alignement_norma",
       "priority": "prochaine_etape",
-      "status": "non_commence",
+      "status": "partiel",
       "waiting_on": "",
       "effort": "L",
       "sources": [
@@ -4629,9 +4633,9 @@
       ],
       "evidence": [],
       "progress": {
-        "state": "a_faire",
-        "delivery": null,
-        "note": "Norma 2.4.0 (27 nov. 2026)."
+        "state": "en_cours",
+        "delivery": "Cursus#64",
+        "note": "Publication des tâches et approbations faite (Cursus#64, 3 déc. 2026) : projection published_tasks et requête de référence pub_taches (contrat taches-v1). Reste : vue appliquée par Matrix et liens (demande à valider), puis lecture de matrix.pub_taches pour Mes tâches / Mes approbations et tronc commun des menus."
       }
     },
     {

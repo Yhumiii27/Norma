@@ -1,6 +1,6 @@
 {
   "outil": "vector",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "origine": {
     "depot": "Yhumiii27/vector",
     "fichier": "scripts/questionnaire/questions.json",
@@ -16,7 +16,8 @@
     "integrations": "Connecteurs et services extérieurs",
     "droits": "Utilisateurs et droits",
     "data": "Données à fournir",
-    "workflows": "Workflows de création (audit du 1er décembre 2026)"
+    "workflows": "Workflows de création (audit du 1er décembre 2026)",
+    "taches": "Tâches de la suite (Norma 2.4)"
   },
   "decide": [
     "P-1 · Un nouvel outil de la suite pour le responsable des expéditions (nationales et internationales) du groupe.",
@@ -829,6 +830,22 @@
       "alternatives": [
         "Motif suffit, licence facultative.",
         "Garder le fonctionnement actuel."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "vector:TA-X1",
+      "ref": "TA-X1",
+      "outil": "vector",
+      "groupe": "taches",
+      "nature": "question",
+      "titre": "Tâche d'une expédition : à son coordinateur seul ?",
+      "contexte": "Dans vector.pub_taches (Vector#11), une tâche d'expédition va à son coordinateur quand il en a un, sinon à toutes les personnes qui ont le droit. — Choix par défaut appliqué.",
+      "proposition": "Au coordinateur seul quand il existe, sinon à tous ceux qui ont le droit.",
+      "alternatives": [
+        "À tous ceux qui ont le droit, coordinateur compris."
       ],
       "bloque": "",
       "statut": "ouverte",

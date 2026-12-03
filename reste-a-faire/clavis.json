@@ -1,7 +1,7 @@
 {
   "outil": "clavis",
   "generated": "2026-11-24",
-  "updated": "2026-11-27",
+  "updated": "2026-12-03",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/Clavis",
@@ -60,6 +60,10 @@
     {
       "date": "2026-11-27",
       "text": "CL-S09 ajouté : DM-1 à DM-3 envoyées à Matrix et acceptées (Clavis#22, Matrix#110), en attente d’application sur le serveur."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "CL-N08 en cours : clavis.pub_taches publiée par requête de référence (Clavis#23)."
     }
   ],
   "items": [
@@ -611,7 +615,7 @@
       "category": "alignement_norma",
       "kind": "alignement_norma",
       "priority": "prochaine_etape",
-      "status": "non_commence",
+      "status": "partiel",
       "waiting_on": "",
       "effort": "M",
       "sources": [
@@ -621,9 +625,9 @@
       ],
       "evidence": [],
       "progress": {
-        "state": "a_faire",
-        "delivery": null,
-        "note": "Norma 2.4.0 (27 nov. 2026)."
+        "state": "en_cours",
+        "delivery": "Clavis#23",
+        "note": "Publication des tâches et approbations faite (Clavis#23, 3 déc. 2026) : projection published_tasks et requête de référence pub_taches (contrat taches-v1). Reste : vue appliquée par Matrix et liens (demande à valider), puis lecture de matrix.pub_taches pour Mes tâches / Mes approbations et tronc commun des menus."
       }
     },
     {

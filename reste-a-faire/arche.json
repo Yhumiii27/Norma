@@ -1,7 +1,7 @@
 {
   "outil": "arche",
   "generated": "2026-10-22",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "branch": "claude/brave-curie-chxbck",
   "origine": {
     "depot": "Yhumiii27/Arche",
@@ -268,6 +268,10 @@
     {
       "date": "2026-12-01",
       "text": "Audit du 1er déc. 2026 : AR-056 fait (Arche#71) — versions de dossier figées gelées en base par déclencheur."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "AR-N05 en cours : arche.pub_taches publiée par requête de référence (Arche#72)."
     }
   ],
   "items": [
@@ -1541,7 +1545,7 @@
       "category": "alignement_norma",
       "kind": "alignement_norma",
       "priority": "prochaine_etape",
-      "status": "non_commence",
+      "status": "partiel",
       "waiting_on": "",
       "effort": "M",
       "sources": [
@@ -1551,9 +1555,9 @@
       ],
       "evidence": [],
       "progress": {
-        "state": "a_faire",
-        "delivery": null,
-        "note": "Norma 2.4.0 (27 nov. 2026)."
+        "state": "en_cours",
+        "delivery": "Arche#72",
+        "note": "Publication des tâches et approbations faite (Arche#72, 3 déc. 2026) : projection published_tasks et requête de référence pub_taches (contrat taches-v1). Reste : vue appliquée par Matrix et liens (demande à valider), puis lecture de matrix.pub_taches pour Mes tâches / Mes approbations et tronc commun des menus."
       }
     },
     {

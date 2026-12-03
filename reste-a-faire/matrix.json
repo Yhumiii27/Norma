@@ -1,7 +1,7 @@
 {
   "outil": "matrix",
   "generated": "2026-10-26",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/Matrix",
@@ -81,6 +81,10 @@
     {
       "date": "2026-12-01",
       "text": "Audit du 1er déc. 2026 (M-33, Matrix#119) : MX-A01 et MX-A02 faits (jetons par outil, liens préparés), MX-N09 en cours (matrix.pub_taches préparée, aucune source publiée) ; MX-S03 ajouté (activation sur le serveur après accord)."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "MX-N09 : les 9 requêtes de référence <outil>.pub_taches sont prêtes."
     }
   ],
   "items": [
@@ -1020,7 +1024,7 @@
       "progress": {
         "state": "en_cours",
         "delivery": "Matrix#119",
-        "note": "Préparée le 1er déc. 2026 (M-33, Matrix#119) : infra/postgres/partage/97-matrix-taches.sql (matrix.pub_taches, réunion des <outil>.pub_taches conformes au contrat taches v1, vide et typée sans source ; matrix.pub_taches_sources ; liens de lecture des dix outils). Non appliquée sur le serveur ; aucun outil ne publie encore sa pub_taches."
+        "note": "Les 9 outils métier ont leur requête de référence pub_taches (3 déc. 2026) ; demandes d'application des vues et des liens matrix_app à valider par le propriétaire (Clavis : migration 0011 d'abord)."
       }
     },
     {
