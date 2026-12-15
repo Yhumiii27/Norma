@@ -1,7 +1,7 @@
 {
   "outil": "matrix",
   "generated": "2026-10-26",
-  "updated": "2026-12-03",
+  "updated": "2026-12-15",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/Matrix",
@@ -85,6 +85,10 @@
     {
       "date": "2026-12-03",
       "text": "MX-N09 : les 9 requêtes de référence <outil>.pub_taches sont prêtes."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "MX-N09 fait : matrix.pub_taches remplie par Matrix (Matrix#120), appliquée sur le serveur commun."
     }
   ],
   "items": [
@@ -1019,12 +1023,13 @@
         "norma/propositions/DEPLOIEMENT-TRONC-COMMUN.md"
       ],
       "evidence": [
-        "Matrix#119"
+        "Matrix#119",
+        "Matrix#120"
       ],
       "progress": {
-        "state": "en_cours",
-        "delivery": "Matrix#119",
-        "note": "Les 9 outils métier ont leur requête de référence pub_taches (3 déc. 2026) ; demandes d'application des vues et des liens matrix_app à valider par le propriétaire (Clavis : migration 0011 d'abord)."
+        "state": "fait",
+        "delivery": "Matrix#120",
+        "note": "Option 2 retenue par le propriétaire : table matrix.taches_reunies et matrix.taches_sources recopiées par Matrix toutes les MATRIX_TACHES_MINUTES ; script 97 appliqué sur le serveur commun le 15 déc. 2026 (sauvegarde du jour), Matrix redéployé ; les 10 sources sont « ok », la pose des droits reste concordante."
       }
     },
     {

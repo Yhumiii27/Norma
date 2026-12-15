@@ -1,7 +1,7 @@
 {
   "outil": "crucible",
   "generated": "2026-10-22",
-  "updated": "2026-12-03",
+  "updated": "2026-12-15",
   "branch": "claude/lucid-dirac-7bdq6x",
   "origine": {
     "depot": "Yhumiii27/Crucible",
@@ -218,6 +218,10 @@
     {
       "date": "2026-12-03",
       "text": "CR-N07 en cours : crucible.pub_taches publiée par requête de référence (Crucible#53)."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "CR-N07 fait : tronc commun des menus, Mes tâches et Mes approbations de la suite (Crucible#54)."
     }
   ],
   "items": [
@@ -1064,11 +1068,13 @@
         "norma/contrats/taches-v1.md",
         "norma/propositions/DEPLOIEMENT-TRONC-COMMUN.md"
       ],
-      "evidence": [],
+      "evidence": [
+        "Crucible#54"
+      ],
       "progress": {
-        "state": "en_cours",
-        "delivery": "Crucible#53",
-        "note": "Publication des tâches et approbations faite (Crucible#53, 3 déc. 2026) : projection published_tasks et requête de référence pub_taches (contrat taches-v1). Reste : vue appliquée par Matrix et liens (demande à valider), puis lecture de matrix.pub_taches pour Mes tâches / Mes approbations et tronc commun des menus."
+        "state": "fait",
+        "delivery": "Crucible#54",
+        "note": "Tronc commun des menus (BaseNav), Mes tâches et Mes approbations lus dans matrix.pub_taches (CRUCIBLE_SUITE_TASKS), accueil typé ; « À trancher » et « Mon planning » rangés dans la section Planning ; fusionné le 15 déc. 2026."
       }
     },
     {

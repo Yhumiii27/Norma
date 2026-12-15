@@ -1,6 +1,6 @@
 {
   "outil": "norma",
-  "updated": "2026-12-01",
+  "updated": "2026-12-15",
   "nom": "Suite et socle (Norma)",
   "origine": {
     "depot": "Yhumiii27/Norma",
@@ -16,7 +16,8 @@
     "phases": "Phases et pilote",
     "suite": "Suite : déploiement et exploitation",
     "socle": "Socle Norma",
-    "demo": "Démonstration commune (Orvane Industries)"
+    "demo": "Démonstration commune (Orvane Industries)",
+    "barre": "Barre latérale « verre liquide » (Norma 3.3.0)"
   },
   "decide": [
     "27 novembre 2026 : toutes les questions sont décidées — TA-11, TA-15, TA-16 par le propriétaire (tronc commun Accueil · Mes tâches · Mes approbations, tâches de toute la suite partout), TA-1 à TA-10, TA-12 à TA-14 : réponse proposée confirmée. Construit dans Norma 2.4.0.",
@@ -627,6 +628,86 @@
         "Ajouter aux API une date d'effet réservée à la démonstration."
       ],
       "bloque": "NO-013 (démonstration commune)",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "norma:BV-1",
+      "ref": "BV-1",
+      "outil": "norma",
+      "groupe": "barre",
+      "nature": "question",
+      "titre": "Halo de fond pour le verre",
+      "contexte": "Le panneau de verre a besoin d'un fond qui varie pour que le flou se voie.",
+      "proposition": "Ajouter un second halo d'accent discret en bas à gauche du fond de la coque.",
+      "alternatives": [
+        "Garder le seul halo actuel en haut à droite."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "norma:BV-2",
+      "ref": "BV-2",
+      "outil": "norma",
+      "groupe": "barre",
+      "nature": "question",
+      "titre": "Menu de réglage ouvert en mode « Toujours réduit »",
+      "contexte": "Le menu de l'épingle (comportement, délai) s'ouvre depuis la barre.",
+      "proposition": "La barre reste déployée tant que ce menu est ouvert, même en « Toujours réduit » (sinon il serait coupé).",
+      "alternatives": [
+        "Ouvrir le menu par-dessus la page, la barre restant réduite."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "norma:BV-3",
+      "ref": "BV-3",
+      "outil": "norma",
+      "groupe": "barre",
+      "nature": "question",
+      "titre": "Focus clavier en mode « Toujours réduit »",
+      "contexte": "En mode automatique, le focus dans la barre la déploie.",
+      "proposition": "En « Toujours réduit », le focus ne la déploie pas ; les libellés restent lus par les lecteurs d'écran et montrés en infobulle.",
+      "alternatives": [
+        "Déployer aussi au focus en « Toujours réduit »."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "norma:BV-4",
+      "ref": "BV-4",
+      "outil": "norma",
+      "groupe": "barre",
+      "nature": "question",
+      "titre": "Délai hors mode automatique",
+      "contexte": "Le délai avant déploiement ne sert qu'en mode « Automatique au survol ».",
+      "proposition": "Le choix du délai est grisé tant que le mode n'est pas automatique.",
+      "alternatives": [
+        "Le laisser toujours modifiable."
+      ],
+      "bloque": "",
+      "statut": "ouverte",
+      "reponse": null
+    },
+    {
+      "id": "norma:BV-5",
+      "ref": "BV-5",
+      "outil": "norma",
+      "groupe": "barre",
+      "nature": "question",
+      "titre": "Lecture du réglage au premier rendu",
+      "contexte": "Le réglage est gardé dans le cookie commun atrium-nav.",
+      "proposition": "Chaque outil lit le cookie côté serveur et le passe à AppShell (prop nav), pour éviter un changement de largeur au chargement.",
+      "alternatives": [
+        "Lire le cookie côté navigateur seulement (saut possible au premier affichage)."
+      ],
+      "bloque": "",
       "statut": "ouverte",
       "reponse": null
     }

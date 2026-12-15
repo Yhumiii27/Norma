@@ -1,8 +1,8 @@
 # Reste à faire de la solution Atrium
 
-Liste commune à tous les outils, tenue dans Norma (`reste-a-faire/<outil>.json`, schéma `reste-a-faire/SCHEMA.md`), mise à jour le 3 décembre 2026. Produite par `npm run suivi` avec la page `.artifacts/suivi.html` (« Suivi Atrium ») ; ne pas la modifier à la main.
+Liste commune à tous les outils, tenue dans Norma (`reste-a-faire/<outil>.json`, schéma `reste-a-faire/SCHEMA.md`), mise à jour le 15 décembre 2026. Produite par `npm run suivi` avec la page `.artifacts/suivi.html` (« Suivi Atrium ») ; ne pas la modifier à la main.
 
-**Avancement** : 885 faits, 114 en cours, 218 à faire, sur 1217 points.
+**Avancement** : 888 faits, 111 en cours, 218 à faire, sur 1217 points.
 
 ## Sommaire
 
@@ -12,15 +12,15 @@ Liste commune à tous les outils, tenue dans Norma (`reste-a-faire/<outil>.json`
 | [Codex](#codex) | 70 | 16 | 66 | 152 | 0 | 54 | 2026-12-03 |
 | [Vigie](#vigie) | 301 | 14 | 54 | 369 | 6 | 29 | 2026-12-03 |
 | [Cursus](#cursus) | 181 | 3 | 16 | 200 | 1 | 0 | 2026-12-03 |
-| [Arche](#arche) | 52 | 10 | 1 | 63 | 3 | 1 | 2026-12-03 |
-| [Crucible](#crucible) | 33 | 5 | 2 | 40 | 1 | 1 | 2026-12-03 |
+| [Arche](#arche) | 53 | 9 | 1 | 63 | 3 | 1 | 2026-12-15 |
+| [Crucible](#crucible) | 34 | 4 | 2 | 40 | 1 | 1 | 2026-12-15 |
 | [Clavis](#clavis) | 22 | 3 | 5 | 30 | 0 | 0 | 2026-12-03 |
-| [Matrix](#matrix) | 31 | 16 | 5 | 52 | 1 | 3 | 2026-12-03 |
+| [Matrix](#matrix) | 32 | 15 | 5 | 52 | 1 | 3 | 2026-12-15 |
 | [Modulus](#modulus) | 10 | 6 | 4 | 20 | 0 | 0 | 2026-12-03 |
 | [Vector](#vector) | 13 | 1 | 7 | 21 | 0 | 0 | 2026-12-03 |
 | [Ingenium](#ingenium) | 14 | 7 | 4 | 25 | 0 | 3 | 2026-12-01 |
-| [Norma (socle)](#norma) | 9 | 3 | 1 | 13 | 0 | 0 | 2026-12-01 |
-| **Total** | **885** | **114** | **218** | **1217** | | | |
+| [Norma (socle)](#norma) | 9 | 3 | 1 | 13 | 0 | 0 | 2026-12-15 |
+| **Total** | **888** | **111** | **218** | **1217** | | | |
 
 Priorité, statut et effort suivent le schéma commun ; l’échelle d’effort et la règle de reprise de chaque outil sont rappelées dans sa section. Les points faits sont listés sans leur description.
 
@@ -1087,7 +1087,7 @@ Faits : CU-N01 Interface par chaînes sources et sélecteur FR / EN ; CU-N03 Jou
 
 ## Arche
 
-52 faits, 10 en cours, 1 à faire. Source : Yhumiii27/Arche, `docs/reste-a-developper.json` (commit `bc15602`) ; reprise : copie fidèle. Effort : S < 2 jours, M ≤ 1 semaine, L ≤ 3 semaines, XL > 3 semaines.
+53 faits, 9 en cours, 1 à faire. Source : Yhumiii27/Arche, `docs/reste-a-developper.json` (commit `bc15602`) ; reprise : copie fidèle. Effort : S < 2 jours, M ≤ 1 semaine, L ≤ 3 semaines, XL > 3 semaines.
 
 ### Plateforme et mise en production (3 restants, 8 faits)
 
@@ -1166,19 +1166,15 @@ Faits : AR-035 Ramp-up : saisie journalière, TRS, 30 jours continus, 6 mois ; v
 
 Faits : AR-001 Cadrage de la livraison 0 ; AR-002 Réponses du responsable produit aux questions de DECISIONS.md ; AR-003 Données de référence des filiales ; AR-055 Demande M-20 à Matrix : sites des filiales fictives dans le référentiel de démonstration.
 
-### Alignement sur Norma (audit du 24 novembre 2026) (1 restants, 6 faits)
+### Alignement sur Norma (audit du 24 novembre 2026) (0 restants, 7 faits)
 
-- **AR-N05 · Tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4)** — *Prochaine étape · partiel · effort M* · **en cours (Arche#72)**  
-  Reprendre Norma 2.4.0 : tronc commun de la barre latérale (BaseNav : Accueil typé selon l'outil, Mes tâches, Mes approbations, puis « Mes CAPEX » et « Portefeuille ») ; « Mes tâches » en liste, kanban et calendrier (MyTasks) et « Mes approbations » (MyApprovals) montrant toutes les tâches et approbations de la personne dans la suite (matrix.pub_taches), lien profond vers l'outil propriétaire ; projection taches_publiees, requête de référence pub_taches et demande de publication à Matrix ; accueil typé : Mes CAPEX (phase DIG-PRODI, prochain jalon, budget et réalisé), jalons G1 / G2 / G3 à venir, alertes du portefeuille.
-  *Avancement : Publication des tâches et approbations faite (Arche#72, 3 déc. 2026) : projection published_tasks et requête de référence pub_taches (contrat taches-v1). Reste : vue appliquée par Matrix et liens (demande à valider), puis lecture de matrix.pub_taches pour Mes tâches / Mes approbations et tronc commun des menus. · Sources : norma/charte/COQUE.md § 2 bis, norma/contrats/taches-v1.md, norma/propositions/DEPLOIEMENT-TRONC-COMMUN.md*
-
-Faits : AR-N01 Contraintes de format en base pour chaque colonne ; AR-N02 Installation directe sans Docker ; AR-N03 Composants et police pris dans norma/charte ; AR-N04 Coque commune Norma 2.0 (langue et affichage à la même place) ; AR-N06 Suite Atrium et cookie atrium-theme (Norma 3.0) ; AR-N07 Identifiants stockés renommés pour la suite Atrium.
+Faits : AR-N01 Contraintes de format en base pour chaque colonne ; AR-N02 Installation directe sans Docker ; AR-N03 Composants et police pris dans norma/charte ; AR-N04 Coque commune Norma 2.0 (langue et affichage à la même place) ; AR-N05 Tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4) ; AR-N06 Suite Atrium et cookie atrium-theme (Norma 3.0) ; AR-N07 Identifiants stockés renommés pour la suite Atrium.
 
 <a id="crucible"></a>
 
 ## Crucible
 
-33 faits, 5 en cours, 2 à faire. Source : Yhumiii27/Crucible, `docs/reste-a-developper.json` (commit `c8a1afa`) ; reprise : copie fidèle. Effort : S < 2 jours, M ≤ 1 semaine, L ≤ 3 semaines, XL > 3 semaines.
+34 faits, 4 en cours, 2 à faire. Source : Yhumiii27/Crucible, `docs/reste-a-developper.json` (commit `c8a1afa`) ; reprise : copie fidèle. Effort : S < 2 jours, M ≤ 1 semaine, L ≤ 3 semaines, XL > 3 semaines.
 
 ### Plateforme et mise en production (1 restants, 4 faits)
 
@@ -1239,13 +1235,9 @@ Faits : CR-081 Résultats d’essais et cahier de laboratoire (ELN) rattachés �
 
 Faits : CR-001 Cadrage (livraison 0).
 
-### Alignement sur Norma (audit du 24 novembre 2026) (1 restants, 7 faits)
+### Alignement sur Norma (audit du 24 novembre 2026) (0 restants, 8 faits)
 
-- **CR-N07 · Tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4)** — *Prochaine étape · partiel · effort M* · **en cours (Crucible#53)**  
-  Reprendre Norma 2.4.0 : tronc commun de la barre latérale (BaseNav : Accueil typé selon l'outil, Mes tâches, Mes approbations, puis « Planning des moyens » et « Mes besoins d’essais ») ; « Mes tâches » en liste, kanban et calendrier (MyTasks) et « Mes approbations » (MyApprovals) montrant toutes les tâches et approbations de la personne dans la suite (matrix.pub_taches), lien profond vers l'outil propriétaire ; projection taches_publiees, requête de référence pub_taches et demande de publication à Matrix ; accueil typé : Occupation des moyens d'essais de la semaine, mes réservations, conflits et incidents ouverts. Mes approbations = « À décider » (/my/decisions) ; arbitrages et scénarios non décidables à distance.
-  *Avancement : Publication des tâches et approbations faite (Crucible#53, 3 déc. 2026) : projection published_tasks et requête de référence pub_taches (contrat taches-v1). Reste : vue appliquée par Matrix et liens (demande à valider), puis lecture de matrix.pub_taches pour Mes tâches / Mes approbations et tronc commun des menus. · Sources : norma/charte/COQUE.md § 2 bis, norma/contrats/taches-v1.md, norma/propositions/DEPLOIEMENT-TRONC-COMMUN.md*
-
-Faits : CR-N01 Contraintes de format en base pour chaque colonne ; CR-N02 Un dossier par connecteur ; CR-N03 Rôles jamais pris dans le jeton ; CR-N04 Installation directe sans Docker ; CR-N05 Importer norma/charte/touch.css ; CR-N06 Coque commune Norma 2.0 (langue et affichage à la même place) ; CR-N08 Suite Atrium et cookie atrium-theme (Norma 3.0).
+Faits : CR-N01 Contraintes de format en base pour chaque colonne ; CR-N02 Un dossier par connecteur ; CR-N03 Rôles jamais pris dans le jeton ; CR-N04 Installation directe sans Docker ; CR-N05 Importer norma/charte/touch.css ; CR-N06 Coque commune Norma 2.0 (langue et affichage à la même place) ; CR-N07 Tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4) ; CR-N08 Suite Atrium et cookie atrium-theme (Norma 3.0).
 
 <a id="clavis"></a>
 
@@ -1300,7 +1292,7 @@ Faits : CL-N01 Sélecteur FR / EN et bouton d’affichage dans l’en-tête de p
 
 ## Matrix
 
-31 faits, 16 en cours, 5 à faire. Source : Yhumiii27/Matrix, `docs/proposition.md (§ 6 lot 6, § 7), docs/decisions.md, docs/mise-en-service.md, REQUESTS.md` (commit `4c6b688`) ; reprise : écarts E-01 à E-15 (« Fait le » / « Écarté le » → fait), questions ouvertes, demandes acceptées et non faites, mise en service ; les lots 1 à 5 de la feuille de route n’ont pas d’état écrit et ne sont pas repris. Effort : S quelques jours, M une à deux semaines, L plus (échelle de Matrix).
+32 faits, 15 en cours, 5 à faire. Source : Yhumiii27/Matrix, `docs/proposition.md (§ 6 lot 6, § 7), docs/decisions.md, docs/mise-en-service.md, REQUESTS.md` (commit `4c6b688`) ; reprise : écarts E-01 à E-15 (« Fait le » / « Écarté le » → fait), questions ouvertes, demandes acceptées et non faites, mise en service ; les lots 1 à 5 de la feuille de route n’ont pas d’état écrit et ne sont pas repris. Effort : S quelques jours, M une à deux semaines, L plus (échelle de Matrix).
 
 ### Écarts avec le marché (lot 6) (0 restants, 15 faits)
 
@@ -1331,11 +1323,8 @@ Faits : MX-M24 M-24 · Purge du journal de Cursus par le rôle dédié cursus_pu
 
 Faits : MX-S02 Redéploiement d’atrium-postgres limité au socle, et rejeu du socle.
 
-### Demandes des autres outils (15 restants, 3 faits)
+### Demandes des autres outils (14 restants, 4 faits)
 
-- **MX-N09 · Réunion matrix.pub_taches et matrix.pub_taches_sources (Norma 2.4)** — *Prochaine étape · partiel · effort M* · **en cours (Matrix#119)**  
-  Construire matrix.pub_taches, réunion (UNION ALL) des <outil>.pub_taches lisibles et conformes au contrat taches v1, sur le modèle de journal_unifie (vue absente ou hors contrat laissée de côté, réunion reconstruite, rejouable), et matrix.pub_taches_sources (outil, etat ok \| absente \| hors_contrat \| illisible, verifie_le, message) ; un seul lien lecture matrix.pub_taches par outil ; appliquer chaque <outil>.pub_taches demandée. Décision TA-1 (27 nov. 2026).
-  *Avancement : Les 9 outils métier ont leur requête de référence pub_taches (3 déc. 2026) ; demandes d'application des vues et des liens matrix_app à valider par le propriétaire (Clavis : migration 0011 d'abord). · Sources : norma/charte/COQUE.md § 2 bis, norma/contrats/taches-v1.md, norma/propositions/DEPLOIEMENT-TRONC-COMMUN.md*
 - **MX-R01 · M-14 · Rôle de lecture bi_reader pour Power BI (AR-042)** — *Prochaine étape · partiel* · **en cours**  
   Demande de Arche → Matrix du 2026-10-31, statut ACCEPTÉE (02/11/2026, à la demande du propriétaire dans la session de Matrix. Fait : rôle `bi_reader` dans le socle (`init/01` à `03` : connexion si `BI_READER_PASSWORD` est fourni, transactions en lecture seule, requête bornée à 2 minutes, aucun héritage) ; lecteur admis par le registre des liens, `90-droits.sql` et `droits.verifier()` (rien d'autre que `SELECT` sur les vues `pub_` accordées, `USAGE` seulement là où il lit) ; liens vers `arche.pub_capex`, `pub_besoins_machines`, `pub_rampup`, `pub_rex_v2` et `pub_journal` préparés dans `data/publications-depot.json` et décidés dans l'écran « Publications » (pas `arche.pub_rex`). Reste : exposer le serveur à Power BI en TLS (question P-06, configuration du serveur) et ranger `BI_READER_PASSWORD` dans le coffre de la DSI ; la demande passera à FAITE une fois les liens autorisés sur le serveur en service)
   *Avancement : ACCEPTÉE (02/11/2026, à la demande du propriétaire dans la session de Matrix. Fait : rôle `bi_reader` dans le socle (`init/01` à `03` : connexion si `BI_READER_PASSWORD` est fourni, transactions en lecture seule, requête bornée à 2 minutes, aucun héritage) ; lecteur admis par le registre des liens, `90-droits.sql` et `droits.verifier()` (rien d'autre que `SELECT` sur les vues `pub_` accordées, `USAGE` seulement là où il lit) ; liens vers `arche.pub_capex`, `pub_besoins_machines`, `pub_rampup`, `pub_rex_v2` et `pub_journal` préparés dans `data/publications-depot.json` et décidés dans l'écran « … · Attend : Application sur le serveur commun (docs/mise-en-service.md § 6) · Sources : REQUESTS.md, entrée du 2026-10-31 (Arche → Matrix)*
@@ -1379,7 +1368,7 @@ Faits : MX-S02 Redéploiement d’atrium-postgres limité au socle, et rejeu du 
   confidentialite en fin de keystone.pub_projets et nouvelle vue keystone.pub_equipes_projets (Keystone#90, décisions du propriétaire du 27 nov. 2026), lues par Ingenium, Codex et les autres outils.
   *Avancement : Définitions déposées (Matrix#111) et marquées à appliquer après la migration 0086 de Keystone (Matrix#112). Pas encore appliquées sur le serveur. · Attend : Déploiement de la migration 0086 de Keystone, puis « Appliquer » dans l’écran Publications · Sources : Keystone docs/delivery-9/notes-confidentiality.md § 3*
 
-Faits : MX-R15 M-30 : publication modulus.pub_clients (M-3), sites des filiales fictives (M-20 d’Arche), publications de Vector (DM-3) ; MX-R16 M-31 : publications modulus.pub_commandes_pieces (M-4) et keystone.pub_numeros_projets (DK-3) ; MX-R17 DI-M2 d’Ingenium : vues de reprise keystone.pub_reprise_* et keystone.pub_equipements_projet.
+Faits : MX-N09 Réunion matrix.pub_taches et matrix.pub_taches_sources (Norma 2.4) ; MX-R15 M-30 : publication modulus.pub_clients (M-3), sites des filiales fictives (M-20 d’Arche), publications de Vector (DM-3) ; MX-R16 M-31 : publications modulus.pub_commandes_pieces (M-4) et keystone.pub_numeros_projets (DK-3) ; MX-R17 DI-M2 d’Ingenium : vues de reprise keystone.pub_reprise_* et keystone.pub_equipements_projet.
 
 ### Alignement sur Norma (audit du 24 novembre 2026) (1 restants, 8 faits)
 
@@ -1577,6 +1566,10 @@ Faits : NO-005 Arche, Crucible et Modulus passent au questionnaire commun ; NO-0
 
 ## Mises à jour
 
+- 2026-12-15 — **Arche** : AR-N05 fait : tronc commun des menus, Mes tâches et Mes approbations de la suite (Arche#74).
+- 2026-12-15 — **Crucible** : CR-N07 fait : tronc commun des menus, Mes tâches et Mes approbations de la suite (Crucible#54).
+- 2026-12-15 — **Matrix** : MX-N09 fait : matrix.pub_taches remplie par Matrix (Matrix#120), appliquée sur le serveur commun.
+- 2026-12-15 — **Norma (socle)** : Norma 3.3.0 : barre latérale « verre liquide » (panneau flottant, rail d'icônes, déploiement au survol arrêté, repli à la sortie, réglage par personne dans le cookie atrium-nav), validée par le propriétaire le 15 déc. 2026 (Norma#34) ; reprise dans les outils à venir.
 - 2026-12-03 — **Keystone** : R-N05 en cours : keystone.pub_taches publiée par requête de référence (Keystone#99).
 - 2026-12-03 — **Codex** : CX-N09 en cours : codex.pub_taches publiée par requête de référence (Codex#49).
 - 2026-12-03 — **Vigie** : VG-N09 en cours : vigie.pub_taches publiée par requête de référence (Vigie#57).
@@ -1633,7 +1626,3 @@ Faits : NO-005 Arche, Crucible et Modulus passent au questionnaire commun ; NO-0
 - 2026-11-27 — **Vigie** : Norma 2.4.0 : VG-N09 ajouté (tronc commun des menus, Mes tâches / Mes approbations de toute la suite).
 - 2026-11-27 — **Vigie** : Applications locales (Mac, Windows, mobile native) reportées à plus tard : interface web uniquement pour le démarrage (propriétaire, 27 nov. 2026).
 - 2026-11-27 — **Vigie** : Norma 3.0.0 : suite renommée Atrium, cookie atrium-theme (ancien nom lu à défaut) ; point d'adoption VG-N10.
-- 2026-11-27 — **Vigie** : VG-N10 fait (Vigie#51, suite Atrium) ; VG-N04 évalué (Vigie#50) ; VG-N11 ajouté : reste des chaînes sources (fiches imprimables, CSV, PDF, libellés de src/lib), en cours.
-- 2026-11-27 — **Vigie** : VG-N11 avancé : Vigie#52 (français de Norma pour les composants communs), #53, #54, #55 (traduction de l’interface, parties 1 à 3) ; restent l’aide en ligne, les messages des règles et du serveur, quelques libellés composés et le nom du manifeste.
-- 2026-11-27 — **Cursus** : Norma 2.4.0 : CU-N07 ajouté (tronc commun des menus, Mes tâches / Mes approbations de toute la suite).
-- 2026-11-27 — **Cursus** : Applications locales (Mac, Windows, mobile native) reportées à plus tard : interface web uniquement pour le démarrage (propriétaire, 27 nov. 2026).
