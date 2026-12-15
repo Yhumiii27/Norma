@@ -91,6 +91,8 @@ test('composants : classes posées, cookie écrit par navPrefCookie, prop nav fa
   assert.match(side, /setTimeout\(\(\) => setPeek\(true\), navPref\.delay\)/);
   assert.match(side, /e\.key !== 'Escape'/);
   assert.match(side, /triggerLabel=\{t\('Menu behaviour'\)\}/);
+  // 3.3.3 : le titre de section réduit à un filet garde une cible de 24 px (WCAG 2.5.8, relevé par Vigie).
+  assert.match(coque, /\.coque-side\.is-narrow \.coque-sec-head \{[^}]*min-height: 24px/);
   // 3.3.2 : le tiroir ne prend `is-open` qu'une fois la barre hydratée (barre dans sa propre Suspense, relevé par Crucible).
   assert.match(side, /useSyncExternalStore\(noSubscribe, \(\) => true, \(\) => false\)/);
   assert.match(side, /open && 'is-open'/);
