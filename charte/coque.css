@@ -222,7 +222,7 @@
     position: absolute; top: 5px; right: 12px; width: 7px; height: 7px; padding: 0; border-radius: 50%;
     font-size: 0; background: var(--color-accent);
   }
-  .coque-side.is-narrow .coque-sec-head { justify-content: center; padding: 5px 6px; }
+  .coque-side.is-narrow .coque-sec-head { justify-content: center; padding: 5px 6px; min-height: 24px; }
   .coque-side.is-narrow .coque-sec-head::after { content: ''; flex: 1; height: 1px; background: var(--color-divider); }
   .coque-side.is-narrow .coque-pagesearch .input { padding: 0; color: transparent; cursor: pointer; }
   .coque-side.is-narrow .coque-pagesearch .input::placeholder { color: transparent; }

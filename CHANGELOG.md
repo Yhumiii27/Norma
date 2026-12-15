@@ -1,5 +1,11 @@
 # Norma — journal des versions
 
+## 3.3.3 — 15 décembre 2026
+
+- **Rail de la barre latérale** (`coque.css` § 2 ter) : le titre de section réduit à un filet (`.coque-side.is-narrow
+  .coque-sec-head`) garde une hauteur d'au moins 24 px ; il en faisait 11, sous le seuil d'axe-core (`target-size`, WCAG
+  2.5.8), relevé par les contrôles d'accessibilité de Vigie sur ~80 écrans.
+
 ## 3.3.2 — 15 décembre 2026
 
 - **Tiroir de la barre latérale** (`charte/ds/Sidebar.tsx`) : la classe `is-open` (et le fond `is-on`) ne suit l'état de
