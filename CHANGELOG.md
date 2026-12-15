@@ -1,5 +1,13 @@
 # Norma — journal des versions
 
+## 3.3.2 — 15 décembre 2026
+
+- **Tiroir de la barre latérale** (`charte/ds/Sidebar.tsx`) : la classe `is-open` (et le fond `is-on`) ne suit l'état de
+  la coque qu'une fois la barre hydratée. Rendue dans sa propre `Suspense`, la barre pouvait s'hydrater après la coque : un
+  appui sur « Menu » entre les deux ouvrait le tiroir pour React, mais le DOM gardait la classe du serveur (React ne corrige
+  pas une classe à l'hydratation) — tiroir caché, page derrière inerte. Relevé par le parcours téléphone de Crucible ; aucun
+  changement de code dans les outils.
+
 ## 3.3.1 — 15 décembre 2026
 
 - **Calendrier de « Mes tâches »** : chaque tâche d'une journée (`.coque-cal-item`) fait au moins 24 px de haut ; les

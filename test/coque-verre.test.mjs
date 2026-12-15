@@ -91,6 +91,10 @@ test('composants : classes posées, cookie écrit par navPrefCookie, prop nav fa
   assert.match(side, /setTimeout\(\(\) => setPeek\(true\), navPref\.delay\)/);
   assert.match(side, /e\.key !== 'Escape'/);
   assert.match(side, /triggerLabel=\{t\('Menu behaviour'\)\}/);
+  // 3.3.2 : le tiroir ne prend `is-open` qu'une fois la barre hydratée (barre dans sa propre Suspense, relevé par Crucible).
+  assert.match(side, /useSyncExternalStore\(noSubscribe, \(\) => true, \(\) => false\)/);
+  assert.match(side, /open && 'is-open'/);
+  assert.doesNotMatch(side, /navOpen && 'is-open'/);
   for (const c of ['is-rail', 'is-narrow', 'coque-pin', 'coque-pin-anchor']) assert.ok(coque.includes(`.${c}`), `.${c} absente de coque.css`);
 });
 
