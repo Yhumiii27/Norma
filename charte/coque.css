@@ -458,7 +458,7 @@ th[aria-sort='descending'] .coque-task-sort::after { content: ' ↓'; }
 .coque-cal-item {
   display: flex; align-items: center; gap: 4px; margin-top: 3px; padding: 2px 4px; border-radius: var(--radius-sm);
   background: var(--color-neutral-900); color: var(--color-text); font-size: var(--text-caption); text-decoration: none;
-  overflow: hidden;
+  overflow: hidden; min-height: 24px; /* WCAG 2.5.8 : cible d'au moins 24 px (axe-core target-size, Vigie). */
 }
 .coque-cal-item:hover { background: var(--color-accent-900); }
 .coque-cal-item .coque-task-src span { display: none; }

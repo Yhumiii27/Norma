@@ -1,5 +1,10 @@
 # Norma — journal des versions
 
+## 3.3.1 — 15 décembre 2026
+
+- **Calendrier de « Mes tâches »** : chaque tâche d'une journée (`.coque-cal-item`) fait au moins 24 px de haut ; les
+  tâches d'un même jour étaient trop serrées pour axe-core (`target-size`, WCAG 2.5.8), relevé par les parcours de Vigie.
+
 ## 3.3.0 — 15 décembre 2026
 
 Décision du propriétaire du même jour (maquette « Barre latérale verre liquide » validée) : « un survol rapide puis un clic
