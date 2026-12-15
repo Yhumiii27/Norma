@@ -1,7 +1,7 @@
 {
   "outil": "norma",
   "generated": "2026-11-24",
-  "updated": "2026-12-01",
+  "updated": "2026-12-15",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/Norma",
@@ -75,6 +75,10 @@
     {
       "date": "2026-12-01",
       "text": "Audit du 1er déc. 2026 : NO-009 complété — matrix.pub_taches préparée (Matrix#119), publications <outil>.pub_taches encore à faire dans chaque outil."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Norma 3.3.0 : barre latérale « verre liquide » (panneau flottant, rail d'icônes, déploiement au survol arrêté, repli à la sortie, réglage par personne dans le cookie atrium-nav), validée par le propriétaire le 15 déc. 2026 (Norma#34) ; reprise dans les outils à venir."
     }
   ],
   "items": [
