@@ -89,6 +89,10 @@
     {
       "date": "2026-12-15",
       "text": "MX-N09 fait : matrix.pub_taches remplie par Matrix (Matrix#120), appliquée sur le serveur commun."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "MX-N08 fait : tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4, Yhumiii27/Matrix#121)."
     }
   ],
   "items": [
@@ -1002,9 +1006,9 @@
       ],
       "evidence": [],
       "progress": {
-        "state": "a_faire",
-        "delivery": null,
-        "note": "Norma 2.4.0 (27 nov. 2026)."
+        "state": "fait",
+        "delivery": "Yhumiii27/Matrix#121",
+        "note": "Bloc BaseNav sous la recherche ⌘K, Mes tâches et Mes approbations lus dans matrix.pub_taches, fusionné le 15 décembre 2026."
       }
     },
     {
