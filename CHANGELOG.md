@@ -1,5 +1,32 @@
 # Norma — journal des versions
 
+## 3.3.0 — 15 décembre 2026
+
+Décision du propriétaire du même jour (maquette « Barre latérale verre liquide » validée) : « un survol rapide puis un clic
+directement sur un des logos ouvre la page liée, un survol avec un arrêt sur le logo pendant un temps court fait le
+déploiement automatique. Quand la souris quitte le menu sans cliquer le menu se replie. Globalement ce que je viens de
+décrire est le fonctionnement normal, il doit être personnalisable par l'utilisateur. »
+
+- **Barre latérale en verre** (`charte/COQUE.md` § 2 ter, `coque.css`, > 1024 px seulement ; le tiroir ≤ 1024 px ne
+  change pas) : panneau flottant (marge 12 px, rayon 22 px), fond translucide flouté, bord clair, reflet, ombre ; repli
+  opaque sans `backdrop-filter` ; entrée active en pastille de verre, icône en accent.
+- **Rail d'icônes** (72 px) déployé par-dessus la page sans la décaler : `.coque.is-rail` (posée par `AppShell`),
+  `.coque-side.is-narrow` (posée par `Sidebar`) ; libellés lus par les aides techniques et donnés en infobulle, compteurs en
+  point, titres de section en filet, recherche réduite à la loupe.
+- **Comportement** : survol arrêté pendant le délai → déploiement ; sortie → repli ; clic direct sur une icône → page
+  ouverte sans déploiement ; focus clavier → déploiement, Échap → repli ; tactile : un toucher ouvre la page.
+- **Réglage de la personne** : bouton épingle `.coque-pin` et son menu (Automatique au survol / Toujours déployé /
+  Toujours réduit ; délai Court 250 / Moyen 450 / Long 800 ms), gardé dans le cookie commun à la suite `atrium-nav`.
+  Règles pures `charte/ds/nav-mode.ts` (même modèle que `theme.ts`) ; `useCoque()` expose `navPref`, `setNavPref`, `peek`.
+- **Jetons** (`nocturne.css`, sombre et clair) : `--glass-bg`, `--glass-edge`, `--glass-low`, `--glass-sink`,
+  `--glass-pill`, `--glass-pill-shade`, `--glass-shade`, `--glass-blur`, `--radius-xl`, `--shell-rail-w`,
+  `--shell-float-gap`.
+- **Français** de la coque : `charte/ds/coque-fr.ts` (`COQUE_FR`, à reporter dans le dictionnaire de l'outil comme
+  `TACHES_FR`). Contrôles `test/coque-verre.test.mjs`.
+- **Version mineure** : aucun outil n'a à changer son code ; il reprend la copie. Facultatif : passer
+  `nav={navPrefFromCookies(…)}` à `AppShell` pour éviter un saut au premier rendu. Un outil qui recopie `nocturne.css`
+  (Vigie, Codex) reprend aussi les nouveaux jetons.
+
 ## 3.2.0 — 1er décembre 2026
 
 Décision du propriétaire du même jour : recréer une démonstration fictive cohérente pour toute la suite, de taille moyenne,
