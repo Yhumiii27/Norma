@@ -1,7 +1,7 @@
 {
   "outil": "vigie",
   "generated": "2026-10-10",
-  "updated": "2026-12-03",
+  "updated": "2026-12-15",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/Vigie",
@@ -97,6 +97,10 @@
     {
       "date": "2026-12-03",
       "text": "VG-N09 en cours : vigie.pub_taches publiée par requête de référence (Vigie#57)."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "VG-N09 fait : tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4, Yhumiii27/Vigie#58)."
     }
   ],
   "items": [
@@ -9989,9 +9993,9 @@
       ],
       "evidence": [],
       "progress": {
-        "state": "en_cours",
-        "delivery": "Vigie#57",
-        "note": "Publication des tâches et approbations faite (Vigie#57, 3 déc. 2026) : projection published_tasks et requête de référence pub_taches (contrat taches-v1). Reste : vue appliquée par Matrix et liens (demande à valider), puis lecture de matrix.pub_taches pour Mes tâches / Mes approbations et tronc commun des menus."
+        "state": "fait",
+        "delivery": "Yhumiii27/Vigie#58",
+        "note": "Bloc BaseNav sous la recherche ⌘K, Mes tâches et Mes approbations lus dans matrix.pub_taches, fusionné le 15 décembre 2026."
       }
     },
     {
