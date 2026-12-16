@@ -1,7 +1,7 @@
 {
   "outil": "arche",
   "generated": "2026-10-22",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "branch": "claude/brave-curie-chxbck",
   "origine": {
     "depot": "Yhumiii27/Arche",
@@ -276,6 +276,10 @@
     {
       "date": "2026-12-15",
       "text": "AR-N05 fait : tronc commun des menus, Mes tâches et Mes approbations de la suite (Arche#74)."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "AR-N08 ajouté : barre latérale à un niveau (Norma 3.4.0)."
     }
   ],
   "items": [
@@ -1670,6 +1674,27 @@
         "state": "fait",
         "delivery": "Arche#71",
         "note": "Fusionné le 1er déc. 2026 (Arche#71)."
+      }
+    },
+    {
+      "description": "Norma 3.4 (COQUE.md § 2 quater) : barre fixe, un seul niveau d’icônes (RailSections / RailSection), pages d’un objet en onglets (ObjectTabs), pied = la personne seule, 12 lignes au plus (railProblem dans un test). Répartition retenue : Groupe, Filiale (sélecteur de filiale dans le volet), CAPEX (17 pages en onglets, sélecteur de CAPEX dans l’en-tête), Administration ; 11 lignes.",
+      "kind": "alignement_norma",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "M",
+      "evidence": [],
+      "id": "AR-N08",
+      "title": "Barre latérale à un niveau (Norma 3.4)",
+      "category": "alignement_norma",
+      "sources": [
+        "Norma charte/COQUE.md § 2 quater",
+        "Décision du propriétaire du 16 déc. 2026 (réponses par défaut Q1 à Q5)"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": "",
+        "note": ""
       }
     }
   ]

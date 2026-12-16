@@ -1,7 +1,7 @@
 {
   "outil": "vigie",
   "generated": "2026-10-10",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/Vigie",
@@ -101,6 +101,10 @@
     {
       "date": "2026-12-15",
       "text": "VG-N09 fait : tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4, Yhumiii27/Vigie#58)."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "VG-N12 ajouté : barre latérale à un niveau (Norma 3.4.0)."
     }
   ],
   "items": [
@@ -10038,6 +10042,27 @@
         "state": "fait",
         "delivery": "Vigie#52, #53, #54, #55, #56",
         "note": "Fusionnés le 27 nov. 2026 : français de Norma pour les composants communs (#52) ; fiches imprimables, PDF, CSV, titres d’onglet et libellés des tables (#53) ; formulaire terrain, Mon espace, recherche, connexion, impressions des risques, libellés composés (#54) ; composants communs, échéances, tables de src/lib, prévention, coactivité (#55). Partie 4 fusionnée le 30 nov. 2026 (Vigie#56) : aide en ligne, messages du serveur et des règles (messageT), libellés composés restants. Restent en français par choix noté dans CLAUDE.md : messages composés qui citent une valeur, intitulés des notifications stockées, texte du journal, nom de l’application installée."
+      }
+    },
+    {
+      "description": "Norma 3.4 (COQUE.md § 2 quater) : barre fixe, un seul niveau d’icônes (RailSections / RailSection), pages d’un objet en onglets (ObjectTabs), pied = la personne seule, 12 lignes au plus (railProblem dans un test). Répartition retenue : Sélecteur de site, Prévention (Terrain fusionné), Système, Mon espace ; section Pilotage vide retirée, aperçu mobile dans le menu de la personne ; 10 lignes.",
+      "kind": "alignement_norma",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "M",
+      "evidence": [],
+      "id": "VG-N12",
+      "title": "Barre latérale à un niveau (Norma 3.4)",
+      "category": "alignement_norma",
+      "sources": [
+        "Norma charte/COQUE.md § 2 quater",
+        "Décision du propriétaire du 16 déc. 2026 (réponses par défaut Q1 à Q5)"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": "",
+        "note": ""
       }
     }
   ]

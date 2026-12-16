@@ -101,7 +101,7 @@ test('composants : classes posées, cookie écrit par navPrefCookie, prop nav fa
 });
 
 test('français de la coque : chaque chaîne source de AppShell et Sidebar a son entrée, différente sauf exceptions', () => {
-  const src = ['AppShell.tsx', 'Sidebar.tsx'].map((f) => lire(`charte/ds/${f}`)).join('\n');
+  const src = ['AppShell.tsx', 'Sidebar.tsx', 'RailNav.tsx'].map((f) => lire(`charte/ds/${f}`)).join('\n');
   const sources = new Set([
     ...[...src.matchAll(/\bt\('([^']+)'\)/g)].map((m) => m[1]),
     ...[...src.matchAll(/: Record<[A-Za-z]+, string> = \{([^}]+)\}/g)].flatMap((m) => [...m[1].matchAll(/: '([^']+)'/g)].map((x) => x[1])),

@@ -1,7 +1,7 @@
 {
   "outil": "codex",
   "generated": "2026-10-09",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/Codex",
@@ -106,6 +106,10 @@
     {
       "date": "2026-12-15",
       "text": "CX-N09 fait : tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4, Yhumiii27/Codex#51)."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "CX-N11 ajouté : barre latérale à un niveau (Norma 3.4.0)."
     }
   ],
   "items": [
@@ -3920,6 +3924,27 @@
         "state": "a_faire",
         "delivery": null,
         "note": "En attente de l’accord du propriétaire (1er déc. 2026)."
+      }
+    },
+    {
+      "description": "Norma 3.4 (COQUE.md § 2 quater) : barre fixe, un seul niveau d’icônes (RailSections / RailSection), pages d’un objet en onglets (ObjectTabs), pied = la personne seule, 12 lignes au plus (railProblem dans un test). Répartition retenue : Recherche, Départements, Archivage et rétention, Administration ; Aide et Notes de conception vers le bouton d’aide, lien Keystone vers le menu de la personne ; Mes approbations masquée pour l’auditeur ; 10 lignes.",
+      "kind": "alignement_norma",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "M",
+      "evidence": [],
+      "id": "CX-N11",
+      "title": "Barre latérale à un niveau (Norma 3.4)",
+      "category": "alignement_norma",
+      "sources": [
+        "Norma charte/COQUE.md § 2 quater",
+        "Décision du propriétaire du 16 déc. 2026 (réponses par défaut Q1 à Q5)"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": "",
+        "note": ""
       }
     }
   ]

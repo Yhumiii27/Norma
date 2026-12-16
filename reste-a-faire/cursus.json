@@ -1,7 +1,7 @@
 {
   "outil": "cursus",
   "generated": "2026-10-10",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/Cursus",
@@ -101,6 +101,10 @@
     {
       "date": "2026-12-15",
       "text": "CU-N07 fait : tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4, Yhumiii27/Cursus#66)."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "CU-N09 ajouté : barre latérale à un niveau (Norma 3.4.0)."
     }
   ],
   "items": [
@@ -4683,6 +4687,27 @@
         "state": "a_faire",
         "delivery": null,
         "note": "La reprise (`npm run pieces:reprise-opco -- --appliquer`) est refusée tant que le stockage des pièces n’est pas « Codex » (docs/ARCHITECTURE.md, lot 16)."
+      }
+    },
+    {
+      "description": "Norma 3.4 (COQUE.md § 2 quater) : barre fixe, un seul niveau d’icônes (RailSections / RailSection), pages d’un objet en onglets (ObjectTabs), pied = la personne seule, 12 lignes au plus (railProblem dans un test). Répartition retenue : Pilotage, Collaborateurs, Compétences et prévention, Projets et déplacements, Administration, puis l’espace ; Tableau de bord retiré (doublon de l’accueil), Pointages en onglet de Mes temps, Confidentialité, Aide et Installer dans le menu de la personne ; 12 lignes.",
+      "kind": "alignement_norma",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "M",
+      "evidence": [],
+      "id": "CU-N09",
+      "title": "Barre latérale à un niveau (Norma 3.4)",
+      "category": "alignement_norma",
+      "sources": [
+        "Norma charte/COQUE.md § 2 quater",
+        "Décision du propriétaire du 16 déc. 2026 (réponses par défaut Q1 à Q5)"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": "",
+        "note": ""
       }
     }
   ]

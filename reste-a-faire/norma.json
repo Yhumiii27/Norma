@@ -1,7 +1,7 @@
 {
   "outil": "norma",
   "generated": "2026-11-24",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/Norma",
@@ -83,6 +83,10 @@
     {
       "date": "2026-12-15",
       "text": "Charte 3.3.2 (tiroir de la barre ouvert après hydratation, relevé par Crucible) et 3.3.3 (titre de section du rail ≥ 24 px, relevé par Vigie). Barre en verre déployée dans Ingenium, Arche, Modulus, Clavis, Vector, Matrix, Crucible et Codex ; Vigie, Keystone et Cursus en cours."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Charte 3.4.0 : barre fixe dans les trois réglages, barre à un niveau (une icône par section, volet, accordéon), onglets d’un objet, règle des 12 lignes ; validé par le propriétaire (réponses par défaut Q1 à Q5)."
     }
   ],
   "items": [
