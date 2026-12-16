@@ -16,7 +16,7 @@ que 0,2 à 2,5 % de l'écran et il n'y avait aucun ton secondaire ; maquette « 
   `KpiTile lead` (`.coque-kpi.is-lead`) pour la tuile principale.
 - `charte/COQUE.md` § 1 bis : la règle, les zones, les contrastes. Test `test/couleurs.test.mjs`.
 - Côté outil : la reprise de la copie suffit pour la coque et les composants de la charte ; un outil qui colore lui-même
-  ces zones (bouton principal, onglets, en-têtes de tableau, tuiles propres) les aligne (élément `*-N13` du reste à faire).
+  ces zones (bouton principal, onglets, en-têtes de tableau, tuiles propres) les aligne (élément « Couleurs 60/30/10 » du reste à faire : AR-N09, CL-N12, CX-N12, CR-N10, CU-N10, IN-N02, R-N09, MX-N13, MO-N05, VE-N05, VG-N13).
 
 ## 3.4.1 — 16 décembre 2026
 
