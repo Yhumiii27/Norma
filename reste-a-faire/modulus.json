@@ -75,6 +75,10 @@
     {
       "date": "2026-12-16",
       "text": "MO-N04 fait : barre latérale à un niveau (Norma 3.4.1, Yhumiii27/Modulus#22)."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Ajout de MO-N05 : couleurs 60/30/10 (Norma 3.5)."
     }
   ],
   "items": [
@@ -528,6 +532,27 @@
         "state": "fait",
         "delivery": "Yhumiii27/Modulus#22",
         "note": "Fusionné le 16 déc. 2026 : barre fixe, une icône par section (volet / accordéon), pied = la personne, test railProblem (12 lignes au plus)."
+      }
+    },
+    {
+      "description": "Norma 3.5 (COQUE.md § 1 bis) : reprendre la copie (ton secondaire bleu nuit, accent plein) et aligner ce que l’outil colore lui-même : bouton principal plein, onglets et segments choisis pleins, en-têtes de tableau sur le ton secondaire, tuiles avec filet d’accent et une tuile principale (KpiTile lead) sur l’accueil ; aucune couleur en dur ; contrastes AA dans les deux affichages.",
+      "kind": "alignement_norma",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "S",
+      "evidence": [],
+      "id": "MO-N05",
+      "title": "Couleurs 60/30/10 (Norma 3.5)",
+      "category": "alignement_norma",
+      "sources": [
+        "Norma charte/COQUE.md § 1 bis",
+        "Décision du propriétaire du 16 déc. 2026 (« validé pour le bleu nuit »)"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": "",
+        "note": ""
       }
     }
   ]

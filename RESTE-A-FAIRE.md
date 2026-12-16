@@ -2,25 +2,25 @@
 
 Liste commune à tous les outils, tenue dans Norma (`reste-a-faire/<outil>.json`, schéma `reste-a-faire/SCHEMA.md`), mise à jour le 16 décembre 2026. Produite par `npm run suivi` avec la page `.artifacts/suivi.html` (« Suivi Atrium ») ; ne pas la modifier à la main.
 
-**Avancement** : 907 faits, 104 en cours, 217 à faire, sur 1228 points.
+**Avancement** : 907 faits, 104 en cours, 228 à faire, sur 1239 points.
 
 ## Sommaire
 
 | Outil | Fait | En cours | À faire | Total | Bloquant production (restants) | À décider (restants) | Mis à jour |
 |---|---:|---:|---:|---:|---:|---:|---|
-| [Keystone](#keystone) | 151 | 29 | 53 | 233 | 14 | 20 | 2026-12-16 |
-| [Codex](#codex) | 72 | 15 | 66 | 153 | 0 | 54 | 2026-12-16 |
-| [Vigie](#vigie) | 303 | 13 | 54 | 370 | 6 | 29 | 2026-12-16 |
-| [Cursus](#cursus) | 183 | 2 | 16 | 201 | 1 | 0 | 2026-12-16 |
-| [Arche](#arche) | 54 | 9 | 1 | 64 | 3 | 1 | 2026-12-16 |
-| [Crucible](#crucible) | 35 | 4 | 2 | 41 | 1 | 1 | 2026-12-16 |
-| [Clavis](#clavis) | 24 | 2 | 5 | 31 | 0 | 0 | 2026-12-16 |
-| [Matrix](#matrix) | 34 | 15 | 4 | 53 | 1 | 3 | 2026-12-16 |
-| [Modulus](#modulus) | 12 | 5 | 4 | 21 | 0 | 0 | 2026-12-16 |
-| [Vector](#vector) | 15 | 0 | 7 | 22 | 0 | 0 | 2026-12-16 |
-| [Ingenium](#ingenium) | 15 | 7 | 4 | 26 | 0 | 3 | 2026-12-16 |
+| [Keystone](#keystone) | 151 | 29 | 54 | 234 | 14 | 20 | 2026-12-16 |
+| [Codex](#codex) | 72 | 15 | 67 | 154 | 0 | 54 | 2026-12-16 |
+| [Vigie](#vigie) | 303 | 13 | 55 | 371 | 6 | 29 | 2026-12-16 |
+| [Cursus](#cursus) | 183 | 2 | 17 | 202 | 1 | 0 | 2026-12-16 |
+| [Arche](#arche) | 54 | 9 | 2 | 65 | 3 | 1 | 2026-12-16 |
+| [Crucible](#crucible) | 35 | 4 | 3 | 42 | 1 | 1 | 2026-12-16 |
+| [Clavis](#clavis) | 24 | 2 | 6 | 32 | 0 | 0 | 2026-12-16 |
+| [Matrix](#matrix) | 34 | 15 | 5 | 54 | 1 | 3 | 2026-12-16 |
+| [Modulus](#modulus) | 12 | 5 | 5 | 22 | 0 | 0 | 2026-12-16 |
+| [Vector](#vector) | 15 | 0 | 8 | 23 | 0 | 0 | 2026-12-16 |
+| [Ingenium](#ingenium) | 15 | 7 | 5 | 27 | 0 | 3 | 2026-12-16 |
 | [Norma (socle)](#norma) | 9 | 3 | 1 | 13 | 0 | 0 | 2026-12-16 |
-| **Total** | **907** | **104** | **217** | **1228** | | | |
+| **Total** | **907** | **104** | **228** | **1239** | | | |
 
 Priorité, statut et effort suivent le schéma commun ; l’échelle d’effort et la règle de reprise de chaque outil sont rappelées dans sa section. Les points faits sont listés sans leur description.
 
@@ -28,7 +28,7 @@ Priorité, statut et effort suivent le schéma commun ; l’échelle d’effort 
 
 ## Keystone
 
-151 faits, 29 en cours, 53 à faire. Source : Yhumiii27/Keystone, `docs/reste-a-developper.json` (commit `b24fd0d`) ; reprise : copie fidèle. Effort : S < 2 jours, M ≤ 1 semaine, L ≤ 3 semaines, XL > 3 semaines.
+151 faits, 29 en cours, 54 à faire. Source : Yhumiii27/Keystone, `docs/reste-a-developper.json` (commit `b24fd0d`) ; reprise : copie fidèle. Effort : S < 2 jours, M ≤ 1 semaine, L ≤ 3 semaines, XL > 3 semaines.
 
 ### Plateforme et mise en production (18 restants, 16 faits)
 
@@ -358,11 +358,14 @@ Faits : R-167 Corriger isoOfDayOffset pour les décalages négatifs ; R-169 Reti
 
 Faits : R-158 Cadrer puis construire le module Expédition & transport ; R-159 P1 · Relance fournisseurs et inspections usine (à valider) ; R-160 P2 · Conformité CE et dossier technique machine (à valider) ; R-162 P4 · Exposition de change par projet et alertes de couverture (à valider).
 
-### Alignement sur Norma (audit du 24 novembre 2026) (1 restants, 6 faits)
+### Alignement sur Norma (audit du 24 novembre 2026) (2 restants, 6 faits)
 
 - **R-N01 · Tables déclarées dans le schéma keystone (pgSchema(...).table(...))** — *Prochaine étape · non commencé*  
   Les tables sont déclarées avec pgTable et le migrateur réécrit "public". en "keystone". au lieu de pgSchema(...).table(...) (REGLES § 4).
   *Avancement : Évalué sans changement de code (docs/delivery-9/notes-r-n01.md) : options A (dérogation) et B (lot dédié). Question keystone:R-N01 « à discuter » avec le propriétaire (27 nov. 2026). · Sources : PR Keystone#81 (audit Norma 1.0, 24 nov. 2026), norma/REGLES.md*
+- **R-N09 · Couleurs 60/30/10 (Norma 3.5)** — *Prochaine étape · non commencé · effort S*  
+  Norma 3.5 (COQUE.md § 1 bis) : reprendre la copie (ton secondaire bleu nuit, accent plein) et aligner ce que l’outil colore lui-même : bouton principal plein, onglets et segments choisis pleins, en-têtes de tableau sur le ton secondaire, tuiles avec filet d’accent et une tuile principale (KpiTile lead) sur l’accueil ; aucune couleur en dur ; contrastes AA dans les deux affichages.
+  *Sources : Norma charte/COQUE.md § 1 bis, Décision du propriétaire du 16 déc. 2026 (« validé pour le bleu nuit »)*
 
 Faits : R-N02 Contraintes de format en base pour chaque colonne ; R-N03 Coque commune Norma 2.0 (langue et affichage à la même place) ; R-N05 Tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4) ; R-N06 Suite Atrium et cookie atrium-theme (Norma 3.0) ; R-N07 Terme du contrat : « clé en main » à la place du terme générique ; R-N08 Barre latérale à un niveau (Norma 3.4).
 
@@ -370,7 +373,7 @@ Faits : R-N02 Contraintes de format en base pour chaque colonne ; R-N03 Coque co
 
 ## Codex
 
-72 faits, 15 en cours, 66 à faire. Source : Yhumiii27/Codex, `docs/reste-a-faire.md (et docs/avancement-v2.md)` (commit `4296c52`) ; reprise : un item par point numéroté (#### n.) ; état d’après la ligne « Fait le » / « Fait en partie » ; bloc d’origine → priorité et statut. Effort : faible → S, moyen → M, important → L (échelle de Codex).
+72 faits, 15 en cours, 67 à faire. Source : Yhumiii27/Codex, `docs/reste-a-faire.md (et docs/avancement-v2.md)` (commit `4296c52`) ; reprise : un item par point numéroté (#### n.) ; état d’après la ligne « Fait le » / « Fait en partie » ; bloc d’origine → priorité et statut. Effort : faible → S, moyen → M, important → L (échelle de Codex).
 
 ### Fonctionnel (19 restants, 20 faits)
 
@@ -651,11 +654,14 @@ Faits : CX-063 Onglet Projet : remettre le stepper des phases de la maquette ; C
   Option 1 : signer avec une identité stable, choisie par une variable (`CODEX_SIGN_IDENTITY`). Ce peut être un certificat de signature de code auto-signé, créé une fois dans le Trousseau (Assistant de certification), ou un Developer ID si l'utilisateur en a un. Si l'identité est absente, le script revient à la signature ad hoc. Aucun certificat ni aucune clé ne doit entrer dans le dépôt : `.gitignore` exclut déjà `*.p12` et `*.cer`. Option 2, à envisager en complément : demander l'emplacement de téléchargement par `NSSavePanel`, dont le choix par l'utilisateur vaut autorisation, au lieu d'écrire en silence dans `~/Downloads`. Le certificat doit être créé par l'utilisateur sur son Mac.
   *Avancement : Reporté (propriétaire, 27 nov. 2026) : interface web uniquement pour le démarrage ; les applications locales (Mac, Windows, mobile native) viendront beaucoup plus tard. · Attend : Une session sur macOS (app Mac, T-02) · Sources : docs/reste-a-faire.md, point 129 (Demande une session sur macOS › App Mac)*
 
-### Alignement sur Norma (audit du 24 novembre 2026) (1 restants, 10 faits)
+### Alignement sur Norma (audit du 24 novembre 2026) (2 restants, 10 faits)
 
 - **CX-N08 · CLAUDE.md cite encore ThemeToggle.tsx supprimé (#35)** — *Prochaine étape · non commencé · effort S*  
   Depuis l'alignement sur la coque commune (Codex#35), src/components/shell/ThemeToggle.tsx n'existe plus (paire langue / affichage de la coque, PrefsStack) ; la section « Conventions » du CLAUDE.md de Codex le cite encore comme bouton d'affichage. Corriger le texte pour renvoyer à la coque (norma/charte/COQUE.md § 4).
   *Sources : Codex#35 (coque commune, 24 nov. 2026), CLAUDE.md de Codex, « Conventions », affichage sombre / clair*
+- **CX-N12 · Couleurs 60/30/10 (Norma 3.5)** — *Prochaine étape · non commencé · effort S*  
+  Norma 3.5 (COQUE.md § 1 bis) : reprendre la copie (ton secondaire bleu nuit, accent plein) et aligner ce que l’outil colore lui-même : bouton principal plein, onglets et segments choisis pleins, en-têtes de tableau sur le ton secondaire, tuiles avec filet d’accent et une tuile principale (KpiTile lead) sur l’accueil ; aucune couleur en dur ; contrastes AA dans les deux affichages.
+  *Sources : Norma charte/COQUE.md § 1 bis, Décision du propriétaire du 16 déc. 2026 (« validé pour le bleu nuit »)*
 
 Faits : CX-N01 Interface par chaînes sources en anglais ; CX-N02 Icônes Phosphor ; CX-N03 Recherche de pages ⌘K ; CX-N04 Formulaires en panneau latéral ; CX-N05 Un dossier par connecteur ; CX-N06 Retirer le correctif local des textes atténués ; CX-N07 Coque commune Norma 2.0 (langue et affichage à la même place) ; CX-N09 Tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4) ; CX-N10 Suite Atrium et cookie atrium-theme (Norma 3.0) ; CX-N11 Barre latérale à un niveau (Norma 3.4).
 
@@ -663,7 +669,7 @@ Faits : CX-N01 Interface par chaînes sources en anglais ; CX-N02 Icônes Phosph
 
 ## Vigie
 
-303 faits, 13 en cours, 54 à faire. Source : Yhumiii27/Vigie, `docs/RESTE-A-FAIRE.md` (commit `58217b0`) ; reprise : un item par ligne des tableaux des § 3 à § 18 (référence gardée en alias) ; ✅ → fait, ◐ → en cours, ↪ → fait (remplacé) ; P0 / P1 → bloquant production, P2 → prochaine étape, P3 → plus tard ; classe C2 → à décider, C3 → attend le responsable produit, C4 → attend un système externe. Effort : S < 1 j, M 1–3 j, L 3–10 j, XL > 10 j (échelle de Vigie).
+303 faits, 13 en cours, 55 à faire. Source : Yhumiii27/Vigie, `docs/RESTE-A-FAIRE.md` (commit `58217b0`) ; reprise : un item par ligne des tableaux des § 3 à § 18 (référence gardée en alias) ; ✅ → fait, ◐ → en cours, ↪ → fait (remplacé) ; P0 / P1 → bloquant production, P2 → prochaine étape, P3 → plus tard ; classe C2 → à décider, C3 → attend le responsable produit, C4 → attend un système externe. Effort : S < 1 j, M 1–3 j, L 3–10 j, XL > 10 j (échelle de Vigie).
 
 ### Tableau de bord, échéances et navigation (1 restants, 18 faits)
 
@@ -943,11 +949,14 @@ Faits : VG-UX-01 Navigation mobile ; VG-UX-02 Formulaire terrain : zoom iOS, cib
 
 Faits : VG-CNF-01 Registre des dangers graves et imminents ; VG-CNF-02 Instances CSE / CSSCT ; VG-CNF-03 Bilan annuel SSCT ; VG-CNF-05 Contexte et risques du système de management ; VG-CNF-08 Situations d'urgence ; VG-CNF-09 Communication et sensibilisation ; VG-CNF-11 Gestion des changements ; VG-CNF-12 Études HazID (jalon HS 2) ; VG-CNF-13 Études HazOp / AMDEC (jalon HS 3) et registre des recommandations ; VG-CNF-14 PSSR, RSPDI et ASPD : revue de sécurité avant démarrage et quitus (jalons HS 4+5 et HS 6).
 
-### Alignement sur Norma (audit du 24 novembre 2026) (1 restants, 11 faits)
+### Alignement sur Norma (audit du 24 novembre 2026) (2 restants, 11 faits)
 
 - **VG-N04 · Tables déclarées dans le schéma vigie** — *Prochaine étape · non commencé*  
   Tables en pgTable réécrites vers « vigie » par le migrateur au lieu de pgSchema(...).table(...) (REGLES § 4).
   *Avancement : Évalué sans changement de code (docs/specs/schema-vigie-vg-n04.md) : option A (dérogation inscrite dans Norma) recommandée à court terme, B (lot dédié) ; décision du propriétaire attendue. · Sources : PR Vigie#40 (audit Norma 1.0, 24 nov. 2026), norma/REGLES.md*
+- **VG-N13 · Couleurs 60/30/10 (Norma 3.5)** — *Prochaine étape · non commencé · effort S*  
+  Norma 3.5 (COQUE.md § 1 bis) : reprendre la copie (ton secondaire bleu nuit, accent plein) et aligner ce que l’outil colore lui-même : bouton principal plein, onglets et segments choisis pleins, en-têtes de tableau sur le ton secondaire, tuiles avec filet d’accent et une tuile principale (KpiTile lead) sur l’accueil ; aucune couleur en dur ; contrastes AA dans les deux affichages.
+  *Sources : Norma charte/COQUE.md § 1 bis, Décision du propriétaire du 16 déc. 2026 (« validé pour le bleu nuit »)*
 
 Faits : VG-N01 Interface par chaînes sources et sélecteur FR / EN ; VG-N02 Connexion par Clavis et droits lus dans clavis.pub_acces ; VG-N03 Journal d’audit en ajout seul par déclencheur ; VG-N05 Un dossier par connecteur ; VG-N06 Formulaires en panneau latéral ; VG-N07 Recherche de pages ⌘K ; VG-N08 Coque commune Norma 2.0 (langue et affichage à la même place) ; VG-N09 Tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4) ; VG-N10 Suite Atrium et cookie atrium-theme (Norma 3.0) ; VG-N11 Chaînes sources : fiches imprimables, export CSV, rapport PDF et libellés de src/lib ; VG-N12 Barre latérale à un niveau (Norma 3.4).
 
@@ -955,7 +964,7 @@ Faits : VG-N01 Interface par chaînes sources et sélecteur FR / EN ; VG-N02 Con
 
 ## Cursus
 
-183 faits, 2 en cours, 16 à faire. Source : Yhumiii27/Cursus, `docs/RESTE_A_FAIRE.md` (commit `e6203e5`) ; reprise : une tâche (case à cocher des sections thématiques) = un item, numérotée CU-nnn dans l’ordre du document ; [x] → fait ; 🔴 → bloquant production, 🟠 → prochaine étape, 🟢 → plus tard. Effort : S < 1 j, M 1–3 j, L > 3 j (échelle de Cursus).
+183 faits, 2 en cours, 17 à faire. Source : Yhumiii27/Cursus, `docs/RESTE_A_FAIRE.md` (commit `e6203e5`) ; reprise : une tâche (case à cocher des sections thématiques) = un item, numérotée CU-nnn dans l’ordre du document ; [x] → fait ; 🔴 → bloquant production, 🟠 → prochaine étape, 🟢 → plus tard. Effort : S < 1 j, M 1–3 j, L > 3 j (échelle de Cursus).
 
 ### Mise en production & sécurité (0 restants, 12 faits)
 
@@ -1060,7 +1069,7 @@ Faits : CU-168 Créer une CI GitHub Actions et figer la version de Node ; CU-169
 
 Faits : CU-178 Mettre en place sauvegarde, rotation et restauration testée ; CU-179 Protéger npm run reset-demo contre l'effacement d'une base réelle ; CU-180 Résoudre les chemins de l'interface et de la base depuis le code ; CU-181 Fournir un packaging serveur (Docker ou systemd) ; CU-182 Versionner les migrations de schéma ; CU-183 Charger les données par périmètre et ne renvoyer que ce qui change ; CU-184 Structurer les logs et répondre en JSON aux erreurs ; CU-185 Ajouter un point de santé /api/health ; CU-186 Activer la compression et un cache long sur les fichiers statiques ; CU-187 Gérer l'arrêt propre et le délai d'attente SQLite ; CU-188 Découper le bundle client par écran ; CU-189 Retirer du dépôt les deux archives zip de la maquette ; CU-191 Déclarer clés étrangères et contraintes dans le schéma.
 
-### Alignement sur Norma (audit du 24 novembre 2026) (2 restants, 6 faits)
+### Alignement sur Norma (audit du 24 novembre 2026) (3 restants, 6 faits)
 
 - **CU-N02 · PostgreSQL seul** — *Prochaine étape · partiel*  
   SQLite (node:sqlite) reste le moteur par défaut, PostgreSQL en option ; les tests tournent sur SQLite, PostgreSQL seulement dans le job postgres (REGLES § 4).
@@ -1068,6 +1077,9 @@ Faits : CU-178 Mettre en place sauvegarde, rotation et restauration testée ; CU
 - **CU-N04 · Formulaires en panneau latéral** — *Prochaine étape · non commencé* · **en cours**  
   Les formulaires s’ouvrent en dialogues centrés, pas en panneau latéral (REGLES § 7).
   *Avancement : Formulaires en panneau latéral : reprise commencée. · Sources : PR Cursus#42 (audit Norma 1.0, 24 nov. 2026), norma/REGLES.md*
+- **CU-N10 · Couleurs 60/30/10 (Norma 3.5)** — *Prochaine étape · non commencé · effort S*  
+  Norma 3.5 (COQUE.md § 1 bis) : reprendre la copie (ton secondaire bleu nuit, accent plein) et aligner ce que l’outil colore lui-même : bouton principal plein, onglets et segments choisis pleins, en-têtes de tableau sur le ton secondaire, tuiles avec filet d’accent et une tuile principale (KpiTile lead) sur l’accueil ; aucune couleur en dur ; contrastes AA dans les deux affichages.
+  *Sources : Norma charte/COQUE.md § 1 bis, Décision du propriétaire du 16 déc. 2026 (« validé pour le bleu nuit »)*
 
 Faits : CU-N01 Interface par chaînes sources et sélecteur FR / EN ; CU-N03 Journal d’audit en ajout seul ; CU-N05 Coque commune Norma 2.0 (langue et affichage à la même place) ; CU-N07 Tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4) ; CU-N08 Suite Atrium et cookie atrium-theme (Norma 3.0) ; CU-N09 Barre latérale à un niveau (Norma 3.4).
 
@@ -1075,7 +1087,7 @@ Faits : CU-N01 Interface par chaînes sources et sélecteur FR / EN ; CU-N03 Jou
 
 ## Arche
 
-54 faits, 9 en cours, 1 à faire. Source : Yhumiii27/Arche, `docs/reste-a-developper.json` (commit `bc15602`) ; reprise : copie fidèle. Effort : S < 2 jours, M ≤ 1 semaine, L ≤ 3 semaines, XL > 3 semaines.
+54 faits, 9 en cours, 2 à faire. Source : Yhumiii27/Arche, `docs/reste-a-developper.json` (commit `bc15602`) ; reprise : copie fidèle. Effort : S < 2 jours, M ≤ 1 semaine, L ≤ 3 semaines, XL > 3 semaines.
 
 ### Plateforme et mise en production (3 restants, 8 faits)
 
@@ -1154,7 +1166,11 @@ Faits : AR-035 Ramp-up : saisie journalière, TRS, 30 jours continus, 6 mois ; v
 
 Faits : AR-001 Cadrage de la livraison 0 ; AR-002 Réponses du responsable produit aux questions de DECISIONS.md ; AR-003 Données de référence des filiales ; AR-055 Demande M-20 à Matrix : sites des filiales fictives dans le référentiel de démonstration.
 
-### Alignement sur Norma (audit du 24 novembre 2026) (0 restants, 8 faits)
+### Alignement sur Norma (audit du 24 novembre 2026) (1 restants, 8 faits)
+
+- **AR-N09 · Couleurs 60/30/10 (Norma 3.5)** — *Prochaine étape · non commencé · effort S*  
+  Norma 3.5 (COQUE.md § 1 bis) : reprendre la copie (ton secondaire bleu nuit, accent plein) et aligner ce que l’outil colore lui-même : bouton principal plein, onglets et segments choisis pleins, en-têtes de tableau sur le ton secondaire, tuiles avec filet d’accent et une tuile principale (KpiTile lead) sur l’accueil ; aucune couleur en dur ; contrastes AA dans les deux affichages.
+  *Sources : Norma charte/COQUE.md § 1 bis, Décision du propriétaire du 16 déc. 2026 (« validé pour le bleu nuit »)*
 
 Faits : AR-N01 Contraintes de format en base pour chaque colonne ; AR-N02 Installation directe sans Docker ; AR-N03 Composants et police pris dans norma/charte ; AR-N04 Coque commune Norma 2.0 (langue et affichage à la même place) ; AR-N05 Tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4) ; AR-N06 Suite Atrium et cookie atrium-theme (Norma 3.0) ; AR-N07 Identifiants stockés renommés pour la suite Atrium ; AR-N08 Barre latérale à un niveau (Norma 3.4).
 
@@ -1162,7 +1178,7 @@ Faits : AR-N01 Contraintes de format en base pour chaque colonne ; AR-N02 Instal
 
 ## Crucible
 
-35 faits, 4 en cours, 2 à faire. Source : Yhumiii27/Crucible, `docs/reste-a-developper.json` (commit `c8a1afa`) ; reprise : copie fidèle. Effort : S < 2 jours, M ≤ 1 semaine, L ≤ 3 semaines, XL > 3 semaines.
+35 faits, 4 en cours, 3 à faire. Source : Yhumiii27/Crucible, `docs/reste-a-developper.json` (commit `c8a1afa`) ; reprise : copie fidèle. Effort : S < 2 jours, M ≤ 1 semaine, L ≤ 3 semaines, XL > 3 semaines.
 
 ### Plateforme et mise en production (1 restants, 4 faits)
 
@@ -1223,7 +1239,11 @@ Faits : CR-081 Résultats d’essais et cahier de laboratoire (ELN) rattachés �
 
 Faits : CR-001 Cadrage (livraison 0).
 
-### Alignement sur Norma (audit du 24 novembre 2026) (0 restants, 9 faits)
+### Alignement sur Norma (audit du 24 novembre 2026) (1 restants, 9 faits)
+
+- **CR-N10 · Couleurs 60/30/10 (Norma 3.5)** — *Prochaine étape · non commencé · effort S*  
+  Norma 3.5 (COQUE.md § 1 bis) : reprendre la copie (ton secondaire bleu nuit, accent plein) et aligner ce que l’outil colore lui-même : bouton principal plein, onglets et segments choisis pleins, en-têtes de tableau sur le ton secondaire, tuiles avec filet d’accent et une tuile principale (KpiTile lead) sur l’accueil ; aucune couleur en dur ; contrastes AA dans les deux affichages.
+  *Sources : Norma charte/COQUE.md § 1 bis, Décision du propriétaire du 16 déc. 2026 (« validé pour le bleu nuit »)*
 
 Faits : CR-N01 Contraintes de format en base pour chaque colonne ; CR-N02 Un dossier par connecteur ; CR-N03 Rôles jamais pris dans le jeton ; CR-N04 Installation directe sans Docker ; CR-N05 Importer norma/charte/touch.css ; CR-N06 Coque commune Norma 2.0 (langue et affichage à la même place) ; CR-N07 Tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4) ; CR-N08 Suite Atrium et cookie atrium-theme (Norma 3.0) ; CR-N09 Barre latérale à un niveau (Norma 3.4).
 
@@ -1231,7 +1251,7 @@ Faits : CR-N01 Contraintes de format en base pour chaque colonne ; CR-N02 Un dos
 
 ## Clavis
 
-24 faits, 2 en cours, 5 à faire. Source : Yhumiii27/Clavis, `docs/PROPOSITION-DROITS.md (lots A à E, DR-1 à DR-6) et CLAUDE.md (« Next »)` (commit `097b49d`) ; reprise : un item par lot, par décision et par point de la suite ; aucun n’est commencé. Effort : non estimé.
+24 faits, 2 en cours, 6 à faire. Source : Yhumiii27/Clavis, `docs/PROPOSITION-DROITS.md (lots A à E, DR-1 à DR-6) et CLAUDE.md (« Next »)` (commit `097b49d`) ; reprise : un item par lot, par décision et par point de la suite ; aucun n’est commencé. Effort : non estimé.
 
 ### Gestion des droits (proposition du 24 nov. 2026) (1 restants, 4 faits)
 
@@ -1268,7 +1288,11 @@ Faits : CL-DR1 Copier les droits d'un collègue : ajouter ou remplacer par défa
 
 Faits : CL-S02 Écran d’import CSV de l’annuaire ; CL-S04 Envoi des mots de passe provisoires ; CL-S07 Mise en service sur le serveur commun et en ligne ; CL-S08 Modulus, Vector et Ingenium inscrits dans Clavis.
 
-### Alignement sur Norma (audit du 24 novembre 2026) (0 restants, 10 faits)
+### Alignement sur Norma (audit du 24 novembre 2026) (1 restants, 10 faits)
+
+- **CL-N12 · Couleurs 60/30/10 (Norma 3.5)** — *Prochaine étape · non commencé · effort S*  
+  Norma 3.5 (COQUE.md § 1 bis) : reprendre la copie (ton secondaire bleu nuit, accent plein) et aligner ce que l’outil colore lui-même : bouton principal plein, onglets et segments choisis pleins, en-têtes de tableau sur le ton secondaire, tuiles avec filet d’accent et une tuile principale (KpiTile lead) sur l’accueil ; aucune couleur en dur ; contrastes AA dans les deux affichages.
+  *Sources : Norma charte/COQUE.md § 1 bis, Décision du propriétaire du 16 déc. 2026 (« validé pour le bleu nuit »)*
 
 Faits : CL-N01 Sélecteur FR / EN et bouton d’affichage dans l’en-tête de page ; CL-N02 Recherche de pages ⌘K ; CL-N03 Boîte aux lettres REQUESTS.md ; CL-N04 Police Inter de la charte ; CL-N05 Composants pris dans @norma/charte/ds ; CL-N06 Installation directe sans Docker ; CL-N07 Coque commune Norma 2.0 (langue et affichage à la même place) ; CL-N08 Tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4) ; CL-N10 Suite Atrium et cookie atrium-theme (Norma 3.0) ; CL-N11 Barre latérale à un niveau (Norma 3.4).
 
@@ -1276,7 +1300,7 @@ Faits : CL-N01 Sélecteur FR / EN et bouton d’affichage dans l’en-tête de p
 
 ## Matrix
 
-34 faits, 15 en cours, 4 à faire. Source : Yhumiii27/Matrix, `docs/proposition.md (§ 6 lot 6, § 7), docs/decisions.md, docs/mise-en-service.md, REQUESTS.md` (commit `4c6b688`) ; reprise : écarts E-01 à E-15 (« Fait le » / « Écarté le » → fait), questions ouvertes, demandes acceptées et non faites, mise en service ; les lots 1 à 5 de la feuille de route n’ont pas d’état écrit et ne sont pas repris. Effort : S quelques jours, M une à deux semaines, L plus (échelle de Matrix).
+34 faits, 15 en cours, 5 à faire. Source : Yhumiii27/Matrix, `docs/proposition.md (§ 6 lot 6, § 7), docs/decisions.md, docs/mise-en-service.md, REQUESTS.md` (commit `4c6b688`) ; reprise : écarts E-01 à E-15 (« Fait le » / « Écarté le » → fait), questions ouvertes, demandes acceptées et non faites, mise en service ; les lots 1 à 5 de la feuille de route n’ont pas d’état écrit et ne sont pas repris. Effort : S quelques jours, M une à deux semaines, L plus (échelle de Matrix).
 
 ### Écarts avec le marché (lot 6) (0 restants, 15 faits)
 
@@ -1354,7 +1378,11 @@ Faits : MX-S02 Redéploiement d’atrium-postgres limité au socle, et rejeu du 
 
 Faits : MX-N09 Réunion matrix.pub_taches et matrix.pub_taches_sources (Norma 2.4) ; MX-R15 M-30 : publication modulus.pub_clients (M-3), sites des filiales fictives (M-20 d’Arche), publications de Vector (DM-3) ; MX-R16 M-31 : publications modulus.pub_commandes_pieces (M-4) et keystone.pub_numeros_projets (DK-3) ; MX-R17 DI-M2 d’Ingenium : vues de reprise keystone.pub_reprise_* et keystone.pub_equipements_projet.
 
-### Alignement sur Norma (audit du 24 novembre 2026) (0 restants, 10 faits)
+### Alignement sur Norma (audit du 24 novembre 2026) (1 restants, 10 faits)
+
+- **MX-N13 · Couleurs 60/30/10 (Norma 3.5)** — *Prochaine étape · non commencé · effort S*  
+  Norma 3.5 (COQUE.md § 1 bis) : reprendre la copie (ton secondaire bleu nuit, accent plein) et aligner ce que l’outil colore lui-même : bouton principal plein, onglets et segments choisis pleins, en-têtes de tableau sur le ton secondaire, tuiles avec filet d’accent et une tuile principale (KpiTile lead) sur l’accueil ; aucune couleur en dur ; contrastes AA dans les deux affichages.
+  *Sources : Norma charte/COQUE.md § 1 bis, Décision du propriétaire du 16 déc. 2026 (« validé pour le bleu nuit »)*
 
 Faits : MX-N01 Interface par chaînes sources et sélecteur FR / EN ; MX-N02 Icônes Phosphor ; MX-N03 Formulaires en panneau latéral ; MX-N04 Variables d’environnement toutes validées au démarrage ; MX-N05 Modulus, Clavis et Matrix dans les listes d’outils ; MX-N06 Délégation de Claude conforme à REGLES § 10 ; MX-N07 Coque commune Norma 2.0 (langue et affichage à la même place) ; MX-N08 Tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4) ; MX-N10 Suite Atrium et cookie atrium-theme (Norma 3.0) ; MX-N12 Barre latérale à un niveau (Norma 3.4).
 
@@ -1362,7 +1390,7 @@ Faits : MX-N01 Interface par chaînes sources et sélecteur FR / EN ; MX-N02 Ic�
 
 ## Modulus
 
-12 faits, 5 en cours, 4 à faire. Source : Yhumiii27/Modulus, `docs/PLAN.md` (commit `44784fa`) ; reprise : une livraison du plan = un item. Effort : non estimé.
+12 faits, 5 en cours, 5 à faire. Source : Yhumiii27/Modulus, `docs/PLAN.md` (commit `44784fa`) ; reprise : une livraison du plan = un item. Effort : non estimé.
 
 ### Livraisons du plan (6 restants, 2 faits)
 
@@ -1387,7 +1415,11 @@ Faits : MX-N01 Interface par chaînes sources et sélecteur FR / EN ; MX-N02 Ic�
 
 Faits : MO-L0 Livraison 0 — Cadrage ; MO-L1 Livraison 1 — Plateforme.
 
-### Alignement Norma (0 restants, 4 faits)
+### Alignement Norma (1 restants, 4 faits)
+
+- **MO-N05 · Couleurs 60/30/10 (Norma 3.5)** — *Prochaine étape · non commencé · effort S*  
+  Norma 3.5 (COQUE.md § 1 bis) : reprendre la copie (ton secondaire bleu nuit, accent plein) et aligner ce que l’outil colore lui-même : bouton principal plein, onglets et segments choisis pleins, en-têtes de tableau sur le ton secondaire, tuiles avec filet d’accent et une tuile principale (KpiTile lead) sur l’accueil ; aucune couleur en dur ; contrastes AA dans les deux affichages.
+  *Sources : Norma charte/COQUE.md § 1 bis, Décision du propriétaire du 16 déc. 2026 (« validé pour le bleu nuit »)*
 
 Faits : MO-N01 Coque commune Norma 2.0 (langue et affichage à la même place) ; MO-N02 Tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4) ; MO-N03 Suite Atrium et cookie atrium-theme (Norma 3.0) ; MO-N04 Barre latérale à un niveau (Norma 3.4).
 
@@ -1409,7 +1441,7 @@ Faits : MO-C1 Registre des clients : Modulus est le CRM du groupe (D-16) ; MO-C2
 
 ## Vector
 
-15 faits, 0 en cours, 7 à faire. Source : Yhumiii27/vector, `docs/PLAN.md` ; reprise : une livraison du plan = un item. Effort : non estimé.
+15 faits, 0 en cours, 8 à faire. Source : Yhumiii27/vector, `docs/PLAN.md` ; reprise : une livraison du plan = un item. Effort : non estimé.
 
 ### Livraisons du plan (5 restants, 2 faits)
 
@@ -1431,7 +1463,11 @@ Faits : MO-C1 Registre des clients : Modulus est le CRM du groupe (D-16) ; MO-C2
 
 Faits : VE-L0 Livraison 0 — Cadrage ; VE-L1 Livraison 1 — Socle et interface.
 
-### Alignement Norma (0 restants, 4 faits)
+### Alignement Norma (1 restants, 4 faits)
+
+- **VE-N05 · Couleurs 60/30/10 (Norma 3.5)** — *Prochaine étape · non commencé · effort S*  
+  Norma 3.5 (COQUE.md § 1 bis) : reprendre la copie (ton secondaire bleu nuit, accent plein) et aligner ce que l’outil colore lui-même : bouton principal plein, onglets et segments choisis pleins, en-têtes de tableau sur le ton secondaire, tuiles avec filet d’accent et une tuile principale (KpiTile lead) sur l’accueil ; aucune couleur en dur ; contrastes AA dans les deux affichages.
+  *Sources : Norma charte/COQUE.md § 1 bis, Décision du propriétaire du 16 déc. 2026 (« validé pour le bleu nuit »)*
 
 Faits : VE-N01 Coque commune Norma 2.0 (langue et affichage à la même place) ; VE-N02 Tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4) ; VE-N03 Suite Atrium et cookie atrium-theme (Norma 3.0) ; VE-N04 Barre latérale à un niveau (Norma 3.4).
 
@@ -1450,7 +1486,7 @@ Faits : VE-D1 Pièces de rechange par Modulus et numéro du chrono des projets (
 
 ## Ingenium
 
-15 faits, 7 en cours, 4 à faire. Source : Yhumiii27/ingenium, `docs/PLAN.md` ; reprise : une livraison du plan = un point ; points ouverts de Keystone qui suivraient l'ingénierie (ING-03), gardés aussi dans keystone.json tant qu'ING-03 n'est pas décidée. Effort : S ≤ 2 jours de session, M 3 à 5, L 6 à 10, XL > 10.
+15 faits, 7 en cours, 5 à faire. Source : Yhumiii27/ingenium, `docs/PLAN.md` ; reprise : une livraison du plan = un point ; points ouverts de Keystone qui suivraient l'ingénierie (ING-03), gardés aussi dans keystone.json tant qu'ING-03 n'est pas décidée. Effort : S ≤ 2 jours de session, M 3 à 5, L 6 à 10, XL > 10.
 
 ### Livraisons du plan (2 restants, 4 faits)
 
@@ -1504,7 +1540,11 @@ Faits : IN-R101 Trancher qui est maître du référentiel articles ; IN-S05 Vues
 
 Faits : IN-D1 Bêta sur données fictives : entreprise Orvane Industries (P-10) ; IN-D2 Le directeur de portefeuille de Keystone voit les projets confidentiels (ING-29 ter) ; IN-A1 Dépôt Codex : propriétaire par le matricule lu dans Clavis ; IN-A2 Article périmé ou obsolète : ECO vérifié dans vigie.pub_ordres_modification.
 
-### Alignement Norma (0 restants, 1 faits)
+### Alignement Norma (1 restants, 1 faits)
+
+- **IN-N02 · Couleurs 60/30/10 (Norma 3.5)** — *Prochaine étape · non commencé · effort S*  
+  Norma 3.5 (COQUE.md § 1 bis) : reprendre la copie (ton secondaire bleu nuit, accent plein) et aligner ce que l’outil colore lui-même : bouton principal plein, onglets et segments choisis pleins, en-têtes de tableau sur le ton secondaire, tuiles avec filet d’accent et une tuile principale (KpiTile lead) sur l’accueil ; aucune couleur en dur ; contrastes AA dans les deux affichages.
+  *Sources : Norma charte/COQUE.md § 1 bis, Décision du propriétaire du 16 déc. 2026 (« validé pour le bleu nuit »)*
 
 Faits : IN-N01 Barre latérale à un niveau (Norma 3.4).
 
@@ -1544,26 +1584,37 @@ Faits : NO-005 Arche, Crucible et Modulus passent au questionnaire commun ; NO-0
 
 - 2026-12-16 — **Keystone** : R-N08 ajouté : barre latérale à un niveau (Norma 3.4.0).
 - 2026-12-16 — **Keystone** : R-N08 fait : barre latérale à un niveau (Norma 3.4.1, Yhumiii27/Keystone#103).
+- 2026-12-16 — **Keystone** : Ajout de R-N09 : couleurs 60/30/10 (Norma 3.5).
 - 2026-12-16 — **Codex** : CX-N11 ajouté : barre latérale à un niveau (Norma 3.4.0).
 - 2026-12-16 — **Codex** : CX-N11 fait : barre latérale à un niveau (Norma 3.4.1, Yhumiii27/Codex#53).
+- 2026-12-16 — **Codex** : Ajout de CX-N12 : couleurs 60/30/10 (Norma 3.5).
 - 2026-12-16 — **Vigie** : VG-N12 ajouté : barre latérale à un niveau (Norma 3.4.0).
 - 2026-12-16 — **Vigie** : VG-N12 fait : barre latérale à un niveau (Norma 3.4.1, Yhumiii27/Vigie#61).
+- 2026-12-16 — **Vigie** : Ajout de VG-N13 : couleurs 60/30/10 (Norma 3.5).
 - 2026-12-16 — **Cursus** : CU-N09 ajouté : barre latérale à un niveau (Norma 3.4.0).
 - 2026-12-16 — **Cursus** : CU-N09 fait : barre latérale à un niveau (Norma 3.4.1, Yhumiii27/Cursus#68).
+- 2026-12-16 — **Cursus** : Ajout de CU-N10 : couleurs 60/30/10 (Norma 3.5).
 - 2026-12-16 — **Arche** : AR-N08 ajouté : barre latérale à un niveau (Norma 3.4.0).
 - 2026-12-16 — **Arche** : AR-N08 fait : barre latérale à un niveau (Norma 3.4.1, Yhumiii27/Arche#76).
+- 2026-12-16 — **Arche** : Ajout de AR-N09 : couleurs 60/30/10 (Norma 3.5).
 - 2026-12-16 — **Crucible** : CR-N09 ajouté : barre latérale à un niveau (Norma 3.4.0).
 - 2026-12-16 — **Crucible** : CR-N09 fait : barre latérale à un niveau (Norma 3.4.1, Yhumiii27/Crucible#56).
+- 2026-12-16 — **Crucible** : Ajout de CR-N10 : couleurs 60/30/10 (Norma 3.5).
 - 2026-12-16 — **Clavis** : CL-N11 ajouté : barre latérale à un niveau (Norma 3.4.0).
 - 2026-12-16 — **Clavis** : CL-N11 fait : barre latérale à un niveau (Norma 3.4.1, Yhumiii27/Clavis#26).
+- 2026-12-16 — **Clavis** : Ajout de CL-N12 : couleurs 60/30/10 (Norma 3.5).
 - 2026-12-16 — **Matrix** : MX-N12 ajouté : barre latérale à un niveau (Norma 3.4.0).
 - 2026-12-16 — **Matrix** : MX-N12 fait : barre latérale à un niveau (Norma 3.4.1, Yhumiii27/Matrix#123).
+- 2026-12-16 — **Matrix** : Ajout de MX-N13 : couleurs 60/30/10 (Norma 3.5).
 - 2026-12-16 — **Modulus** : MO-N04 ajouté : barre latérale à un niveau (Norma 3.4.0).
 - 2026-12-16 — **Modulus** : MO-N04 fait : barre latérale à un niveau (Norma 3.4.1, Yhumiii27/Modulus#22).
+- 2026-12-16 — **Modulus** : Ajout de MO-N05 : couleurs 60/30/10 (Norma 3.5).
 - 2026-12-16 — **Vector** : VE-N04 ajouté : barre latérale à un niveau (Norma 3.4.0).
 - 2026-12-16 — **Vector** : VE-N04 fait : barre latérale à un niveau (Norma 3.4.1, Yhumiii27/Vector#14).
+- 2026-12-16 — **Vector** : Ajout de VE-N05 : couleurs 60/30/10 (Norma 3.5).
 - 2026-12-16 — **Ingenium** : IN-N01 ajouté : barre latérale à un niveau (Norma 3.4.0).
 - 2026-12-16 — **Ingenium** : IN-N01 fait : barre latérale à un niveau (Norma 3.4.1, Yhumiii27/Ingenium#18).
+- 2026-12-16 — **Ingenium** : Ajout de IN-N02 : couleurs 60/30/10 (Norma 3.5).
 - 2026-12-16 — **Norma (socle)** : Charte 3.4.0 : barre fixe dans les trois réglages, barre à un niveau (une icône par section, volet, accordéon), onglets d’un objet, règle des 12 lignes ; validé par le propriétaire (réponses par défaut Q1 à Q5).
 - 2026-12-16 — **Norma (socle)** : Charte 3.4.1 (volet ouvert au clavier gardé dans un état, react-hooks/refs, relevé par Vector). Barre à un niveau fusionnée dans les onze outils.
 - 2026-12-15 — **Keystone** : R-N05 fait : tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4, Yhumiii27/Keystone#101).
@@ -1591,14 +1642,3 @@ Faits : NO-005 Arche, Crucible et Modulus passent au questionnaire commun ; NO-0
 - 2026-12-03 — **Vector** : VE-N02 en cours : vector.pub_taches publiée par requête de référence (Vector#11).
 - 2026-12-01 — **Keystone** : R-217 (K-4, clients lus dans Modulus) et R-218 (DK-3, numéros du chrono réservés) faits (Keystone#94, #95, #96) et activés sur le serveur (MODULUS_SOURCE=server, PROJECT_NUMBERS_KEYS, KEYSTONE_JOBS=inprocess) ; R-219 en cours (DI-K2, DI-K3 d’Ingenium, Keystone#97 en brouillon) ; R-220 ajouté : sauvegardes propres de Keystone éteintes sur le serveur (KEYSTONE_BACKUP_DIR non posée).
 - 2026-12-01 — **Keystone** : R-220 fait (sauvegardes propres rallumées sur le serveur : KEYSTONE_BACKUP_DIR=/data/backups sur le volume persistant, premier instantané le 1er déc. à 12:54) ; R-221 ajouté (copie hors de l’hôte) ; R-219 fait (DI-K2, DI-K3 : Keystone#97 fusionnée, vues appliquées par Matrix, M-32).
-- 2026-12-01 — **Keystone** : R-221 précisé : la copie hors de l’hôte demande une destination extérieure (stockage S3 ou autre serveur) choisie par le propriétaire, copie chiffrée (REGLES § 9).
-- 2026-12-01 — **Keystone** : Audit du 1er déc. 2026 (Keystone#98) : R-222 et R-223 faits (connecteur Codex aligné sur POST /api/documents et les vues de Codex, confidentialite en fin des publications de projet) ; R-224 (brouillons CK-1 à CK-4) et R-225 (activation après accord) ajoutés ; R-033 et R-216 complétés.
-- 2026-12-01 — **Codex** : Migrations 0007 à 0010 appliquées sur le serveur (CX-134, CX-020, CX-R07) ; CODEX_MIGRATION_BACKUP retirée (CX-048) ; DPE-2 décidée, chiffrement au repos à construire (CX-135).
-- 2026-12-01 — **Codex** : Audit du 1er déc. 2026 (Codex#48) : CX-136 à CX-139 faits (domaines des états, gel en base, un jeton par outil, cross-spawn) ; CX-140 ajouté (jetons et migration 0011 à activer après accord).
-- 2026-12-01 — **Cursus** : CU-192 : la reprise des pièces OPCO est refusée tant que le stockage n’est pas « Codex » ; question CU-192-Q1 ajoutée.
-- 2026-12-01 — **Arche** : AR-055 fait : M-20 traitée par Matrix (M-30, Matrix#114) et appliquée sur le serveur.
-- 2026-12-01 — **Arche** : Audit du 1er déc. 2026 : AR-056 fait (Arche#71) — versions de dossier figées gelées en base par déclencheur.
-- 2026-12-01 — **Matrix** : MX-R15 (M-30 : M-3, M-20, DM-3) et MX-R16 (M-31 : M-4, DK-3) faits et appliqués sur le serveur ; référentiels zones, filiales et sites remis en cohérence (site smc réactivé) ; MX-R17 (DI-M2 d’Ingenium, Matrix#117) en cours.
-- 2026-12-01 — **Matrix** : MX-R17 fait (DI-M2 d’Ingenium, décision M-32, Matrix#118) : vues keystone.pub_reprise_* et pub_equipements_projet appliquées sur le serveur, lisibles par ingenium_app.
-- 2026-12-01 — **Matrix** : Audit du 1er déc. 2026 (M-33, Matrix#119) : MX-A01 et MX-A02 faits (jetons par outil, liens préparés), MX-N09 en cours (matrix.pub_taches préparée, aucune source publiée) ; MX-S03 ajouté (activation sur le serveur après accord).
-- 2026-12-01 — **Modulus** : MO-C7 fait (Modulus#12, #13, #14 : pièces de rechange DMO-1, M-4 et DV-1 envoyées ; branché sur le serveur, commande de test AF-2026-0052 → SR-2026-0075 chez Vector) ; MO-C8 fait (Modulus#15, db:demo-topup) ; MO-C2 en cours (K-4 fait et activé dans Keystone, M-3 publiée ; reste la reprise des clients de Keystone) ; DMO-1-a à DMO-1-d ajoutées.
