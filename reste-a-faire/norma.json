@@ -87,6 +87,10 @@
     {
       "date": "2026-12-16",
       "text": "Charte 3.4.0 : barre fixe dans les trois réglages, barre à un niveau (une icône par section, volet, accordéon), onglets d’un objet, règle des 12 lignes ; validé par le propriétaire (réponses par défaut Q1 à Q5)."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Charte 3.4.1 (volet ouvert au clavier gardé dans un état, react-hooks/refs, relevé par Vector). Barre à un niveau fusionnée dans les onze outils."
     }
   ],
   "items": [

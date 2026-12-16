@@ -75,6 +75,10 @@
     {
       "date": "2026-12-16",
       "text": "VE-N04 ajouté : barre latérale à un niveau (Norma 3.4.0)."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "VE-N04 fait : barre latérale à un niveau (Norma 3.4.1, Yhumiii27/Vector#14)."
     }
   ],
   "items": [
@@ -545,9 +549,9 @@
         "Décision du propriétaire du 16 déc. 2026 (réponses par défaut Q1 à Q5)"
       ],
       "progress": {
-        "state": "a_faire",
-        "delivery": "",
-        "note": ""
+        "state": "fait",
+        "delivery": "Yhumiii27/Vector#14",
+        "note": "Fusionné le 16 déc. 2026 : barre fixe, une icône par section (volet / accordéon), pied = la personne, test railProblem (12 lignes au plus)."
       }
     }
   ]
