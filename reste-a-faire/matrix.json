@@ -1,7 +1,7 @@
 {
   "outil": "matrix",
   "generated": "2026-10-26",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/Matrix",
@@ -93,6 +93,10 @@
     {
       "date": "2026-12-15",
       "text": "MX-N08 fait : tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4, Yhumiii27/Matrix#121)."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "MX-N12 ajouté : barre latérale à un niveau (Norma 3.4.0)."
     }
   ],
   "items": [
@@ -1284,6 +1288,27 @@
         "state": "a_faire",
         "delivery": null,
         "note": "Rien n’est appliqué sur le serveur en service (1er déc. 2026)."
+      }
+    },
+    {
+      "description": "Norma 3.4 (COQUE.md § 2 quater) : barre fixe, un seul niveau d’icônes (RailSections / RailSection), pages d’un objet en onglets (ObjectTabs), pied = la personne seule, 12 lignes au plus (railProblem dans un test). Répartition retenue : Catalogue, Échanges, Suivi, Administration ; les onze applications reliées dans le menu de la personne ; écrire les classes `coque-rail-*` et `coque-flyout` dans `maquette/source.html` ; 10 lignes.",
+      "kind": "alignement_norma",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "M",
+      "evidence": [],
+      "id": "MX-N12",
+      "title": "Barre latérale à un niveau (Norma 3.4)",
+      "category": "alignement_norma",
+      "sources": [
+        "Norma charte/COQUE.md § 2 quater",
+        "Décision du propriétaire du 16 déc. 2026 (réponses par défaut Q1 à Q5)"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": "",
+        "note": ""
       }
     }
   ]

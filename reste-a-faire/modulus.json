@@ -1,7 +1,7 @@
 {
   "outil": "modulus",
   "generated": "2026-11-24",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/Modulus",
@@ -67,6 +67,10 @@
     {
       "date": "2026-12-15",
       "text": "MO-N02 fait : tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4, Yhumiii27/Modulus#20)."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "MO-N04 ajouté : barre latérale à un niveau (Norma 3.4.0)."
     }
   ],
   "items": [
@@ -499,6 +503,27 @@
         "state": "fait",
         "delivery": "Modulus#16",
         "note": "Fusionnée et activée sur le serveur le 1er déc. 2026 (MODULUS_KEYSTONE_NUMBERS=api). Client sans code court : commande refusée (DMO-1-e, défaut)."
+      }
+    },
+    {
+      "description": "Norma 3.4 (COQUE.md § 2 quater) : barre fixe, un seul niveau d’icônes (RailSections / RailSection), pages d’un objet en onglets (ObjectTabs), pied = la personne seule, 12 lignes au plus (railProblem dans un test). Répartition retenue : Commerce, Savoir-faire, Administration ; « Machines standard » retirée (doublon du catalogue), mention bêta dans le menu de la personne ; 10 lignes.",
+      "kind": "alignement_norma",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "M",
+      "evidence": [],
+      "id": "MO-N04",
+      "title": "Barre latérale à un niveau (Norma 3.4)",
+      "category": "alignement_norma",
+      "sources": [
+        "Norma charte/COQUE.md § 2 quater",
+        "Décision du propriétaire du 16 déc. 2026 (réponses par défaut Q1 à Q5)"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": "",
+        "note": ""
       }
     }
   ]

@@ -1,7 +1,7 @@
 {
   "outil": "crucible",
   "generated": "2026-10-22",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "branch": "claude/lucid-dirac-7bdq6x",
   "origine": {
     "depot": "Yhumiii27/Crucible",
@@ -222,6 +222,10 @@
     {
       "date": "2026-12-15",
       "text": "CR-N07 fait : tronc commun des menus, Mes tâches et Mes approbations de la suite (Crucible#54)."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "CR-N09 ajouté : barre latérale à un niveau (Norma 3.4.0)."
     }
   ],
   "items": [
@@ -1097,6 +1101,27 @@
         "state": "fait",
         "delivery": "Crucible#52",
         "note": "Suite Atrium adoptée : copie de Norma 3.1.0, cookie atrium-theme (ancien nom lu à défaut), plus aucune appellation de l'ancienne suite ni de l'entreprise (Crucible#52, 27 nov. 2026). Entité partenaire « Filiale partenaire » (PARTENAIRE), base et hôte du serveur commun en variables."
+      }
+    },
+    {
+      "description": "Norma 3.4 (COQUE.md § 2 quater) : barre fixe, un seul niveau d’icônes (RailSections / RailSection), pages d’un objet en onglets (ObjectTabs), pied = la personne seule, 12 lignes au plus (railProblem dans un test). Répartition retenue : Planification, Installations (liste puis fiche à 10 onglets), Référentiel, Pilotage, Administration ; 11 lignes.",
+      "kind": "alignement_norma",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "M",
+      "evidence": [],
+      "id": "CR-N09",
+      "title": "Barre latérale à un niveau (Norma 3.4)",
+      "category": "alignement_norma",
+      "sources": [
+        "Norma charte/COQUE.md § 2 quater",
+        "Décision du propriétaire du 16 déc. 2026 (réponses par défaut Q1 à Q5)"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": "",
+        "note": ""
       }
     }
   ]

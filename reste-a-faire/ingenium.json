@@ -1,7 +1,7 @@
 {
   "outil": "ingenium",
   "generated": "2026-11-27",
-  "updated": "2026-12-01",
+  "updated": "2026-12-16",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/ingenium",
@@ -14,7 +14,8 @@
     "livraisons": "Livraisons du plan",
     "mise_en_service": "Mise en service",
     "reprise_keystone": "Points repris de Keystone (selon ING-03)",
-    "beta": "Bêta : décisions appliquées et données"
+    "beta": "Bêta : décisions appliquées et données",
+    "alignement_norma": "Alignement Norma"
   },
   "history": [
     {
@@ -48,6 +49,10 @@
     {
       "date": "2026-12-01",
       "text": "Audit du 1er déc. 2026 (Ingenium#16) : IN-A1 et IN-A2 faits (matricule du propriétaire lu dans Clavis pour le dépôt Codex, ECO vérifié dans Vigie) ; IN-S11 ajouté (brouillon DI-X2 à Codex, non envoyé)."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "IN-N01 ajouté : barre latérale à un niveau (Norma 3.4.0)."
     }
   ],
   "items": [
@@ -589,6 +594,27 @@
         "state": "a_faire",
         "delivery": null,
         "note": "Brouillon écrit le 1er déc. 2026, non envoyé."
+      }
+    },
+    {
+      "description": "Norma 3.4 (COQUE.md § 2 quater) : barre fixe, un seul niveau d’icônes (RailSections / RailSection), pages d’un objet en onglets (ObjectTabs), pied = la personne seule, 12 lignes au plus (railProblem dans un test). Répartition retenue : Projet (12 pages en onglets), Administration ; la section Référentiel technique part : l’entrée du tronc commun ouvre /reference et ses pages en onglets ; mention bêta dans le menu de la personne ; 8 lignes.",
+      "kind": "alignement_norma",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "M",
+      "evidence": [],
+      "id": "IN-N01",
+      "title": "Barre latérale à un niveau (Norma 3.4)",
+      "category": "alignement_norma",
+      "sources": [
+        "Norma charte/COQUE.md § 2 quater",
+        "Décision du propriétaire du 16 déc. 2026 (réponses par défaut Q1 à Q5)"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": "",
+        "note": ""
       }
     }
   ]

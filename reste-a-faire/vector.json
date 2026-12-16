@@ -1,7 +1,7 @@
 {
   "outil": "vector",
   "generated": "2026-11-24",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "branch": "main",
   "origine": {
     "depot": "Yhumiii27/vector",
@@ -71,6 +71,10 @@
     {
       "date": "2026-12-15",
       "text": "VE-N02 fait : tronc commun des menus et Mes tâches / Mes approbations (Norma 2.4, Yhumiii27/Vector#12)."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "VE-N04 ajouté : barre latérale à un niveau (Norma 3.4.0)."
     }
   ],
   "items": [
@@ -523,6 +527,27 @@
         "state": "a_faire",
         "delivery": null,
         "note": "En attente de l’accord du propriétaire (1er déc. 2026)."
+      }
+    },
+    {
+      "description": "Norma 3.4 (COQUE.md § 2 quater) : barre fixe, un seul niveau d’icônes (RailSections / RailSection), pages d’un objet en onglets (ObjectTabs), pied = la personne seule, 12 lignes au plus (railProblem dans un test). Répartition retenue : Expéditions, Suivi, Partenaires et douane, Administration ; 10 lignes.",
+      "kind": "alignement_norma",
+      "priority": "prochaine_etape",
+      "status": "non_commence",
+      "waiting_on": "",
+      "effort": "M",
+      "evidence": [],
+      "id": "VE-N04",
+      "title": "Barre latérale à un niveau (Norma 3.4)",
+      "category": "alignement_norma",
+      "sources": [
+        "Norma charte/COQUE.md § 2 quater",
+        "Décision du propriétaire du 16 déc. 2026 (réponses par défaut Q1 à Q5)"
+      ],
+      "progress": {
+        "state": "a_faire",
+        "delivery": "",
+        "note": ""
       }
     }
   ]
