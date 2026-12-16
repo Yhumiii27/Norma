@@ -113,6 +113,10 @@
     {
       "date": "2026-12-16",
       "text": "Ajout de VG-N13 : couleurs 60/30/10 (Norma 3.5)."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "VG-N13 fait : couleurs 60/30/10 (Yhumiii27/Vigie#62)."
     }
   ],
   "items": [
@@ -10089,9 +10093,9 @@
         "Décision du propriétaire du 16 déc. 2026 (« validé pour le bleu nuit »)"
       ],
       "progress": {
-        "state": "a_faire",
-        "delivery": "",
-        "note": ""
+        "state": "fait",
+        "delivery": "Yhumiii27/Vigie#62",
+        "note": "Fusionné le 16 déc. 2026 : copie de Norma 3.5, ton secondaire bleu nuit, accent plein, tuile principale, contrastes AA."
       }
     }
   ]

@@ -288,6 +288,10 @@
     {
       "date": "2026-12-16",
       "text": "Ajout de AR-N09 : couleurs 60/30/10 (Norma 3.5)."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "AR-N09 fait : couleurs 60/30/10 (Yhumiii27/Arche#77)."
     }
   ],
   "items": [
@@ -1721,9 +1725,9 @@
         "Décision du propriétaire du 16 déc. 2026 (« validé pour le bleu nuit »)"
       ],
       "progress": {
-        "state": "a_faire",
-        "delivery": "",
-        "note": ""
+        "state": "fait",
+        "delivery": "Yhumiii27/Arche#77",
+        "note": "Fusionné le 16 déc. 2026 : copie de Norma 3.5, ton secondaire bleu nuit, accent plein, tuile principale, contrastes AA."
       }
     }
   ]
