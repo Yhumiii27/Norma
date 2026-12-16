@@ -226,6 +226,10 @@
     {
       "date": "2026-12-16",
       "text": "CR-N09 ajouté : barre latérale à un niveau (Norma 3.4.0)."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "CR-N09 fait : barre latérale à un niveau (Norma 3.4.1, Yhumiii27/Crucible#56)."
     }
   ],
   "items": [
@@ -1119,9 +1123,9 @@
         "Décision du propriétaire du 16 déc. 2026 (réponses par défaut Q1 à Q5)"
       ],
       "progress": {
-        "state": "a_faire",
-        "delivery": "",
-        "note": ""
+        "state": "fait",
+        "delivery": "Yhumiii27/Crucible#56",
+        "note": "Fusionné le 16 déc. 2026 : barre fixe, une icône par section (volet / accordéon), pied = la personne, test railProblem (12 lignes au plus)."
       }
     }
   ]
