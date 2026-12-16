@@ -58,5 +58,6 @@ test('zones du ton secondaire (≈ 30 %) et de l’accent plein (≈ 10 %) dans 
   assert.match(nocturne, /\.btn-primary \{ color: var\(--color-on-accent\); background: var\(--color-accent\);/);
   // Gris discrets ramenés à -400 dans les zones secondaires (AA).
   assert.match(coque, /--color-neutral-500: var\(--color-neutral-400\);/);
+  assert.match(coque, /\.coque-crumb a \{ color: var\(--color-neutral-300\); \}/);
   assert.match(lire('charte/COQUE.md'), /## 1 bis\. Couleurs : règle 60\/30\/10/);
 });
